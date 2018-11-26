@@ -1,0 +1,63 @@
+# temp files
+*.sh~
+*.*~
+.DS_Store
+
+# Byte-compiled / optimized 
+__pycache__/
+*.pyc
+*.pyo
+*.cache/
+
+# coverage files
+.coverage
+.coverage.*
+
+# google drive settings
+*desktop.ini
+
+# PyCharm settings
+.idea/
+
+# Microsoft installers
+*.msi
+
+# Windows executable
+*.exe
+
+# Mac OS X installers
+*.dmg
+
+# C extensions
+*.so
+*.pyd
+
+# Distribution / packaging
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+py/docs/_build/*
+specs/_build/*
+
+# notebooks checkpoint
+examples/.ipynb_checkpoints/
+
+# Downloaded/Created data
+tests/downloaded/
+tests/created/
+py/hyo/iso8211/iso8211.cpp
+py/hyo/iso8211/iso8211.html
+py/hyo/s57/s57.cpp
+py/hyo/s57/s57.html

@@ -1,0 +1,7 @@
+../../../cxx/include/*.h
+../../../cxx/include/iso8211/*.h
+../../../cxx/include/iso8211/data/*.h
+../../../cxx/include/iso8211/interface/*.h
+../../../cxx/src/iso8211/*.cpp
+../../../cxx/src/iso8211/data/*.cpp
+../../../cxx/src/iso8211/interface/*.cpp

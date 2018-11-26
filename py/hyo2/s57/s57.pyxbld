@@ -1,0 +1,59 @@
+import os
+import sys
+
+here = os.path.abspath(os.path.dirname(__file__))
+include_dir = os.path.abspath(os.path.join(here, os.pardir, os.pardir, os.pardir, "cxx", "include"))
+if not os.path.exists(include_dir):
+    raise RuntimeError('unable to find include folder: %s' % include_dir)
+src_dir = os.path.abspath(os.path.join(here, os.pardir, os.pardir, os.pardir, "cxx", "src"))
+if not os.path.exists(src_dir):
+    raise RuntimeError('unable to find source folder: %s' % src_dir)
+
+
+def iso8211_src_files():
+    src_list = list()
+    # /iso8211 sources
+    iso8211_folder = os.path.join(src_dir, 'iso8211')
+    for item in os.listdir(iso8211_folder):
+        if os.path.splitext(item)[-1] == '.cpp':
+            src_list.append(os.path.join(iso8211_folder, item))
+    # /iso8211/data sources
+    iso8211_data_folder = os.path.join(src_dir, 'iso8211', 'data')
+    for item in os.listdir(iso8211_data_folder):
+        if os.path.splitext(item)[-1] == '.cpp':
+            src_list.append(os.path.join(iso8211_data_folder, item))
+    # /iso8211/interface sources
+    iso8211_interface_folder = os.path.join(src_dir, 'iso8211', 'interface')
+    for item in os.listdir(iso8211_interface_folder):
+        if os.path.splitext(item)[-1] == '.cpp':
+            src_list.append(os.path.join(iso8211_interface_folder, item))
+    # print("%s" % src_list)
+    return src_list
+
+
+def s57_src_files():
+    src_list = iso8211_src_files()
+    iso8211_folder = os.path.join(src_dir, 's57')
+    for item in os.listdir(iso8211_folder):
+        if os.path.splitext(item)[-1] == '.cpp':
+            src_list.append(os.path.join(iso8211_folder, item))
+    iso8211_data_folder = os.path.join(src_dir, 's57', 'data')
+    for item in os.listdir(iso8211_data_folder):
+        if os.path.splitext(item)[-1] == '.cpp':
+            src_list.append(os.path.join(iso8211_data_folder, item))
+    iso8211_interface_folder = os.path.join(src_dir, 's57', 'interface')
+    for item in os.listdir(iso8211_interface_folder):
+        if os.path.splitext(item)[-1] == '.cpp':
+            src_list.append(os.path.join(iso8211_interface_folder, item))
+    return src_list
+
+
+def make_ext(modname, pyxfilename):
+    from distutils.extension import Extension
+    return Extension(modname,
+            sources=[pyxfilename, ] + s57_src_files(),
+            include_dirs = [include_dir],
+            language='c++',)
+
+# def make_setup_args():
+#     return dict(script_args=['--verbose'])

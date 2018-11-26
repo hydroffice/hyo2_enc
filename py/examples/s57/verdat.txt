@@ -1,0 +1,30 @@
+1 : Mean low water springs
+2 : Mean lower low water springs
+3 : Mean sea level
+4 : Lowest low water
+5 : Mean low water
+6 : Lowest low water springs
+7 : Approximate mean low water springs
+8 : Indian spring low water
+9 : Low water springs
+10 : Approximate lowest astronomical tide
+11 : Nearly lowest low water
+12 : Mean lower low water
+13 : Low water
+14 : Approximate mean low water
+15 : Approximate mean lower low water
+16 : Mean high water
+17 : Mean high water springs
+18 : High water
+19 : Approximate mean sea level
+20 : High water springs
+21 : Mean higher high water
+22 : Equinoctial spring low water
+23 : Lowest astronomical tide
+24 : Local datum
+25 : International Great Lakes Datum 1985
+26 : Mean water level
+27 : Lower low water large tide
+28 : Higher high water large tide
+29 : Nearly highest high water
+30 : Highest astronomical tide (HAT)
