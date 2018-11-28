@@ -1,35 +1,31 @@
-import os
-import sys
-
-from PySide import QtGui
-from PySide import QtCore
+from PySide2 import QtGui, QtCore, QtWidgets
 
 import logging
 logger = logging.getLogger(__name__)
 
-from .iso_tree import IsoTree
+from hyo2.encx.iso_tree import IsoTree
 from hyo2.iso8211.iso8211 import Iso8211
 
 
-class IsoTab(QtGui.QMainWindow):
+class IsoTab(QtWidgets.QMainWindow):
 
     def __init__(self, par_win=None):
-        QtGui.QMainWindow.__init__(self)
+        QtWidgets.QMainWindow.__init__(self)
         self.par_win = par_win
         self.ddf = None
         self.iso = None
 
-        frame = QtGui.QFrame()
+        frame = QtWidgets.QFrame()
         self.setCentralWidget(frame)
 
         # -- add an horizontal layout
-        hbox = QtGui.QHBoxLayout()
+        hbox = QtWidgets.QHBoxLayout()
         hbox.setSpacing(0)
         hbox.setContentsMargins(0, 0, 0, 0)
         frame.setLayout(hbox)
 
         # -- add a splitter
-        self.h_splitter = QtGui.QSplitter(self)
+        self.h_splitter = QtWidgets.QSplitter(self)
         self.h_splitter.setOrientation(QtCore.Qt.Horizontal)
         self.h_splitter.setContentsMargins(0, 0, 0, 0)
         hbox.addWidget(self.h_splitter)
@@ -39,7 +35,7 @@ class IsoTab(QtGui.QMainWindow):
         self.h_splitter.addWidget(self.tree)
 
         # --- add a text viewer
-        self.viewer = QtGui.QTextEdit()
+        self.viewer = QtWidgets.QTextEdit()
         # create a monospace font
         font = QtGui.QFont()
         font.setFamily("Courier")
@@ -48,7 +44,7 @@ class IsoTab(QtGui.QMainWindow):
         font.setPointSize(9)
         metrics = QtGui.QFontMetrics(font)
         self.viewer.setFont(font)
-        self.viewer.setLineWrapMode(QtGui.QTextEdit.NoWrap)
+        self.viewer.setLineWrapMode(QtWidgets.QTextEdit.NoWrap)
         # set the tab size
         self.viewer.setTabStopWidth(2 * metrics.width(' '))
         self.h_splitter.addWidget(self.viewer)
@@ -71,7 +67,8 @@ class IsoTab(QtGui.QMainWindow):
             logger.debug('successfully parsed')
         except RuntimeError as e:
             msg = 'Error reading the byte content of %s: %s' % (iso_path, e)
-            QtGui.QMessageBox.critical(self, "Reading Error", msg, QtGui.QMessageBox.Ok)
+            # noinspection PyCallByClass
+            QtWidgets.QMessageBox.critical(self, "Reading Error", msg, QtWidgets.QMessageBox.Ok)
             return False
 
         # pass the ddf to the tree after having set the viewer
@@ -79,7 +76,8 @@ class IsoTab(QtGui.QMainWindow):
         success = self.tree.show_iso8211(iso8211=self.iso)
         if not success:
             msg = 'Error loading tree for %s' % iso_path
-            QtGui.QMessageBox.critical(self, "Loading Tree Error", msg, QtGui.QMessageBox.Ok)
+            # noinspection PyCallByClass
+            QtWidgets.QMessageBox.critical(self, "Loading Tree Error", msg, QtWidgets.QMessageBox.Ok)
             return False
 
         return True

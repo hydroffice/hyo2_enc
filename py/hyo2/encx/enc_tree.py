@@ -1,13 +1,14 @@
 import os
 
-from PySide import QtGui
-from PySide import QtCore
+from PySide2 import QtWidgets, QtGui, QtCore
 
 import logging
 logger = logging.getLogger(__name__)
 
+from hyo2.abc.app.qt_progress import QtProgress
 
-class ENCTree(QtGui.QTreeWidget):
+
+class ENCTree(QtWidgets.QTreeWidget):
 
     here = os.path.abspath(os.path.join(os.path.dirname(__file__)))  # to be overloaded
     media = os.path.join(here, "media")
@@ -26,7 +27,7 @@ class ENCTree(QtGui.QTreeWidget):
     }
 
     def __init__(self, par_win=None):
-        QtGui.QTreeWidget.__init__(self)
+        QtWidgets.QTreeWidget.__init__(self)
         self.par_win = par_win
         self.enc = None
 
@@ -54,20 +55,19 @@ class ENCTree(QtGui.QTreeWidget):
         self.header().close()
 
         self.setIndentation(8)
-        self.setSelectionBehavior(QtGui.QAbstractItemView.SelectRows)
-        self.setSelectionMode(QtGui.QAbstractItemView.SingleSelection)
+        self.setSelectionBehavior(QtWidgets.QAbstractItemView.SelectRows)
+        self.setSelectionMode(QtWidgets.QAbstractItemView.SingleSelection)
         self.setFocus()
         self.setContextMenuPolicy(QtCore.Qt.CustomContextMenu)
         self.currentModelItem = None
+        # noinspection PyUnresolvedReferences
         self.customContextMenuRequested.connect(self.make_context_menu)
 
+        # noinspection PyUnresolvedReferences
         self.itemSelectionChanged.connect(self.new_selection)
 
         # add a progress dialog
-        self.progress = QtGui.QProgressDialog(self)
-        self.progress.setWindowTitle("Processing")
-        self.progress.setCancelButtonText("Abort")
-        self.progress.setWindowModality(QtCore.Qt.WindowModal)
+        self.progress = QtProgress(parent=self)
 
     def set_viewer(self, viewer):
         self._viewer = viewer
@@ -81,7 +81,7 @@ class ENCTree(QtGui.QTreeWidget):
             return False
 
         # create root tree item
-        self.root = QtGui.QTreeWidgetItem(None)
+        self.root = QtWidgets.QTreeWidgetItem(None)
         self.root.setText(1, self.enc_dict['ENC_FILE'])
         self.root.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'file.png')))
         self.addTopLevelItem(self.root)
@@ -105,9 +105,9 @@ class ENCTree(QtGui.QTreeWidget):
             logger.error('passed empty root item')
             return False
 
-        success = self._show_meta_objects()
-        success = self._show_collections()
-        success = self._show_features()
+        _ = self._show_meta_objects()
+        _ = self._show_collections()
+        _ = self._show_features()
 
         return True
 
@@ -116,13 +116,13 @@ class ENCTree(QtGui.QTreeWidget):
             logger.error('passed empty meta object list')
             return False
 
-        self.colls_i = QtGui.QTreeWidgetItem()
+        self.colls_i = QtWidgets.QTreeWidgetItem()
         self.colls_i.setText(1, self.enc_dict['COLL_OBJS'])
         self.colls_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'coll.png')))
         self.root.addChild(self.colls_i)
 
         for i, obj in enumerate(self.enc.collections):
-            obj_i = QtGui.QTreeWidgetItem()
+            obj_i = QtWidgets.QTreeWidgetItem()
             obj_i.setText(1, '%s' % obj.name)
             obj_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'obj.png')))
             self.colls_i.addChild(obj_i)
@@ -134,13 +134,13 @@ class ENCTree(QtGui.QTreeWidget):
             logger.error('passed empty collection list')
             return False
 
-        self.metas_i = QtGui.QTreeWidgetItem()
+        self.metas_i = QtWidgets.QTreeWidgetItem()
         self.metas_i.setText(1, self.enc_dict['META_OBJS'])
         self.metas_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'meta.png')))
         self.root.addChild(self.metas_i)
 
         for i, obj in enumerate(self.enc.meta_objects):
-            rec_i = QtGui.QTreeWidgetItem()
+            rec_i = QtWidgets.QTreeWidgetItem()
             rec_i.setText(1, '%s' % obj.name)
             rec_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'obj.png')))
             self.metas_i.addChild(rec_i)
@@ -152,31 +152,31 @@ class ENCTree(QtGui.QTreeWidget):
             logger.error('passed empty group 1 and group 2 lists')
             return False
 
-        self.geos_i = QtGui.QTreeWidgetItem()
+        self.geos_i = QtWidgets.QTreeWidgetItem()
         self.geos_i.setText(1, self.enc_dict['GEO_OBJS'])
         self.geos_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'geo.png')))
         self.root.addChild(self.geos_i)
 
         if self.enc.group1:
-            self.group1_i = QtGui.QTreeWidgetItem()
+            self.group1_i = QtWidgets.QTreeWidgetItem()
             self.group1_i.setText(1, self.enc_dict['GROUP1_OBJS'])
             self.group1_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'group1.png')))
             self.geos_i.addChild(self.group1_i)
 
             for i, obj in enumerate(self.enc.group1):
-                rec_i = QtGui.QTreeWidgetItem()
+                rec_i = QtWidgets.QTreeWidgetItem()
                 rec_i.setText(1, '%s' % obj.name)
                 rec_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'obj.png')))
                 self.group1_i.addChild(rec_i)
 
         if self.enc.group2:
-            self.group2_i = QtGui.QTreeWidgetItem()
+            self.group2_i = QtWidgets.QTreeWidgetItem()
             self.group2_i.setText(1, self.enc_dict['GROUP2_OBJS'])
             self.group2_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'group2.png')))
             self.geos_i.addChild(self.group2_i)
 
             for i, obj in enumerate(self.enc.group2):
-                rec_i = QtGui.QTreeWidgetItem()
+                rec_i = QtWidgets.QTreeWidgetItem()
                 rec_i.setText(1, '%s' % obj.name)
                 rec_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'obj.png')))
                 self.group2_i.addChild(rec_i)
@@ -188,43 +188,43 @@ class ENCTree(QtGui.QTreeWidget):
             logger.error('passed empty vectors')
             return False
 
-        self.vecs_i = QtGui.QTreeWidgetItem()
+        self.vecs_i = QtWidgets.QTreeWidgetItem()
         self.vecs_i.setText(1, self.enc_dict['VEC_OBJS'])
         self.vecs_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'vec.png')))
         self.root.addChild(self.vecs_i)
 
         if self.enc.isolated_nodes:
-            self.isol_nodes_i = QtGui.QTreeWidgetItem()
+            self.isol_nodes_i = QtWidgets.QTreeWidgetItem()
             self.isol_nodes_i.setText(1, self.enc_dict['ISOL_NODES'])
             self.isol_nodes_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'isol_node.png')))
             self.vecs_i.addChild(self.isol_nodes_i)
 
             for i, obj in enumerate(self.enc.isolated_nodes):
-                rec_i = QtGui.QTreeWidgetItem()
+                rec_i = QtWidgets.QTreeWidgetItem()
                 rec_i.setText(1, '%s' % obj.id)
                 rec_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'obj.png')))
                 self.isol_nodes_i.addChild(rec_i)
 
         if self.enc.connected_nodes:
-            self.conn_nodes_i = QtGui.QTreeWidgetItem()
+            self.conn_nodes_i = QtWidgets.QTreeWidgetItem()
             self.conn_nodes_i.setText(1, self.enc_dict['CONN_NODES'])
             self.conn_nodes_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'conn_node.png')))
             self.vecs_i.addChild(self.conn_nodes_i)
 
             for i, obj in enumerate(self.enc.connected_nodes):
-                rec_i = QtGui.QTreeWidgetItem()
+                rec_i = QtWidgets.QTreeWidgetItem()
                 rec_i.setText(1, '%s' % obj.id)
                 rec_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'obj.png')))
                 self.conn_nodes_i.addChild(rec_i)
 
         if self.enc.edges:
-            self.edges_i = QtGui.QTreeWidgetItem()
+            self.edges_i = QtWidgets.QTreeWidgetItem()
             self.edges_i.setText(1, self.enc_dict['EDGES'])
             self.edges_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'edge.png')))
             self.vecs_i.addChild(self.edges_i)
 
             for i, obj in enumerate(self.enc.edges):
-                rec_i = QtGui.QTreeWidgetItem()
+                rec_i = QtWidgets.QTreeWidgetItem()
                 rec_i.setText(1, '%s' % obj.id)
                 rec_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'obj.png')))
                 self.edges_i.addChild(rec_i)
@@ -237,7 +237,8 @@ class ENCTree(QtGui.QTreeWidget):
             self._viewer.append("%s %s" % (info_tag, info[1]))
 
     def new_selection(self):
-        self.progress.setValue(30)
+        self.progress.start()
+        self.progress.update(30)
 
         try:
             sel_item = self.selectedItems()[0]
@@ -318,7 +319,7 @@ class ENCTree(QtGui.QTreeWidget):
             else:
                 logger.warning('invalid selection')
 
-        self.progress.setValue(100)
+        self.progress.end()
 
     def make_context_menu(self):
         logger.debug('context menu')

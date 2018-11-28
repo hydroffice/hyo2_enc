@@ -1,15 +1,15 @@
 import os
 
-from PySide import QtGui
-from PySide import QtCore
+from PySide2 import QtWidgets, QtGui, QtCore
 
 import logging
 logger = logging.getLogger(__name__)
 
-from hyo.s57.s57 import S57
+from hyo2.s57.s57 import S57
+from hyo2.abc.app.qt_progress import QtProgress
 
 
-class S57FeaturesTree(QtGui.QTreeWidget):
+class S57FeaturesTree(QtWidgets.QTreeWidget):
 
     here = os.path.abspath(os.path.join(os.path.dirname(__file__)))  # to be overloaded
     media = os.path.join(here, "media")
@@ -19,7 +19,7 @@ class S57FeaturesTree(QtGui.QTreeWidget):
     }
 
     def __init__(self, par_win=None):
-        QtGui.QTreeWidget.__init__(self)
+        QtWidgets.QTreeWidget.__init__(self)
         self.par_win = par_win
         self.s57 = None
         self.s57file = None
@@ -40,20 +40,19 @@ class S57FeaturesTree(QtGui.QTreeWidget):
         self.header().close()
 
         self.setIndentation(8)
-        self.setSelectionBehavior(QtGui.QAbstractItemView.SelectRows)
-        self.setSelectionMode(QtGui.QAbstractItemView.SingleSelection)
+        self.setSelectionBehavior(QtWidgets.QAbstractItemView.SelectRows)
+        self.setSelectionMode(QtWidgets.QAbstractItemView.SingleSelection)
         self.setFocus()
         self.setContextMenuPolicy(QtCore.Qt.CustomContextMenu)
         self.currentModelItem = None
+        # noinspection PyUnresolvedReferences
         self.customContextMenuRequested.connect(self.make_context_menu)
 
+        # noinspection PyUnresolvedReferences
         self.itemSelectionChanged.connect(self.new_selection)
 
         # add a progress dialog
-        self.progress = QtGui.QProgressDialog(self)
-        self.progress.setWindowTitle("Processing")
-        self.progress.setCancelButtonText("Abort")
-        self.progress.setWindowModality(QtCore.Qt.WindowModal)
+        self.progress = QtProgress(parent=self)
 
     def set_viewer(self, viewer):
         self._viewer = viewer
@@ -77,7 +76,7 @@ class S57FeaturesTree(QtGui.QTreeWidget):
             logger.error('passed empty REC10s')
 
         # create root tree item
-        self.root = QtGui.QTreeWidgetItem(None)
+        self.root = QtWidgets.QTreeWidgetItem(None)
         self.root.setText(1, self.s57_dict['S57_FILE'])
         self.root.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'file.png')))
         self.addTopLevelItem(self.root)
@@ -97,7 +96,7 @@ class S57FeaturesTree(QtGui.QTreeWidget):
             return False
 
         for rec in self.rec10s:
-            rec_i = QtGui.QTreeWidgetItem()
+            rec_i = QtWidgets.QTreeWidgetItem()
             rec_i.setText(1, '%s' % rec.acronym)
             rec_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'obj.png')))
             self.root.addChild(rec_i)
@@ -105,6 +104,7 @@ class S57FeaturesTree(QtGui.QTreeWidget):
         return True
 
     def new_selection(self):
+        self.progress.start()
 
         try:
             sel_item = self.selectedItems()[0]
@@ -142,7 +142,7 @@ class S57FeaturesTree(QtGui.QTreeWidget):
                 rec_nr = par_item.indexOfChild(sel_item)
                 self._viewer.append("%s" % self.rec10s[rec_nr].feature_info())
 
-        self.progress.setValue(100)
+        self.progress.end()
 
     def make_context_menu(self):
         logger.debug('context menu')

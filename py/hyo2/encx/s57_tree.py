@@ -1,15 +1,15 @@
 import os
 
-from PySide import QtGui
-from PySide import QtCore
+from PySide2 import QtWidgets, QtGui, QtCore
 
 import logging
 logger = logging.getLogger(__name__)
 
-from hyo.s57.s57 import S57
+from hyo2.s57.s57 import S57
+from hyo2.abc.app.qt_progress import QtProgress
 
 
-class S57Tree(QtGui.QTreeWidget):
+class S57Tree(QtWidgets.QTreeWidget):
 
     here = os.path.abspath(os.path.join(os.path.dirname(__file__)))  # to be overloaded
     media = os.path.join(here, "media")
@@ -25,7 +25,7 @@ class S57Tree(QtGui.QTreeWidget):
     }
 
     def __init__(self, par_win=None):
-        QtGui.QTreeWidget.__init__(self)
+        QtWidgets.QTreeWidget.__init__(self)
         self.par_win = par_win
         self.s57 = None
         self.s57file = None
@@ -65,20 +65,19 @@ class S57Tree(QtGui.QTreeWidget):
         self.header().close()
 
         self.setIndentation(8)
-        self.setSelectionBehavior(QtGui.QAbstractItemView.SelectRows)
-        self.setSelectionMode(QtGui.QAbstractItemView.SingleSelection)
+        self.setSelectionBehavior(QtWidgets.QAbstractItemView.SelectRows)
+        self.setSelectionMode(QtWidgets.QAbstractItemView.SingleSelection)
         self.setFocus()
         self.setContextMenuPolicy(QtCore.Qt.CustomContextMenu)
         self.currentModelItem = None
+        # noinspection PyUnresolvedReferences
         self.customContextMenuRequested.connect(self.make_context_menu)
 
+        # noinspection PyUnresolvedReferences
         self.itemSelectionChanged.connect(self.new_selection)
 
         # add a progress dialog
-        self.progress = QtGui.QProgressDialog(self)
-        self.progress.setWindowTitle("Processing")
-        self.progress.setCancelButtonText("Abort")
-        self.progress.setWindowModality(QtCore.Qt.WindowModal)
+        self.progress = QtProgress(parent=self)
 
     def set_viewer(self, viewer):
         self._viewer = viewer
@@ -97,7 +96,7 @@ class S57Tree(QtGui.QTreeWidget):
             return False
 
         # create root tree item
-        self.root = QtGui.QTreeWidgetItem(None)
+        self.root = QtWidgets.QTreeWidgetItem(None)
         self.root.setText(1, self.s57_dict['S57_FILE'])
         self.root.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'file.png')))
         self.addTopLevelItem(self.root)
@@ -121,7 +120,7 @@ class S57Tree(QtGui.QTreeWidget):
         if len(self.rec01s) == 0:
             logger.error('passed empty REC01s')
         else:
-            self.rec01s_i = QtGui.QTreeWidgetItem()
+            self.rec01s_i = QtWidgets.QTreeWidgetItem()
             self.rec01s_i.setText(1, self.s57_dict['S57_REC01S'])
             self.rec01s_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'rec.png')))
             self.root.addChild(self.rec01s_i)
@@ -131,7 +130,7 @@ class S57Tree(QtGui.QTreeWidget):
         if len(self.rec02s) == 0:
             logger.error('passed empty REC02s')
         else:
-            self.rec02s_i = QtGui.QTreeWidgetItem()
+            self.rec02s_i = QtWidgets.QTreeWidgetItem()
             self.rec02s_i.setText(1, self.s57_dict['S57_REC02S'])
             self.rec02s_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'rec.png')))
             self.root.addChild(self.rec02s_i)
@@ -141,13 +140,13 @@ class S57Tree(QtGui.QTreeWidget):
         if len(self.rec10s) == 0:
             logger.error('passed empty REC10s')
         else:
-            self.rec10s_i = QtGui.QTreeWidgetItem()
+            self.rec10s_i = QtWidgets.QTreeWidgetItem()
             self.rec10s_i.setText(1, self.s57_dict['S57_REC10S'])
             self.rec10s_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'recs.png')))
             self.root.addChild(self.rec10s_i)
 
             for i, rec in enumerate(self.rec10s):
-                rec_i = QtGui.QTreeWidgetItem()
+                rec_i = QtWidgets.QTreeWidgetItem()
                 rec_i.setText(1, '#%05d' % i)
                 rec_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'rec.png')))
                 self.rec10s_i.addChild(rec_i)
@@ -157,13 +156,13 @@ class S57Tree(QtGui.QTreeWidget):
         if len(self.rec11s) == 0:
             logger.error('passed empty REC11s')
         else:
-            self.rec11s_i = QtGui.QTreeWidgetItem()
+            self.rec11s_i = QtWidgets.QTreeWidgetItem()
             self.rec11s_i.setText(1, self.s57_dict['S57_REC11S'])
             self.rec11s_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'recs.png')))
             self.root.addChild(self.rec11s_i)
 
             for i, rec in enumerate(self.rec11s):
-                rec_i = QtGui.QTreeWidgetItem()
+                rec_i = QtWidgets.QTreeWidgetItem()
                 rec_i.setText(1, '#%05d' % i)
                 rec_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'rec.png')))
                 self.rec11s_i.addChild(rec_i)
@@ -173,13 +172,13 @@ class S57Tree(QtGui.QTreeWidget):
         if len(self.rec12s) == 0:
             logger.error('passed empty REC12s')
         else:
-            self.rec12s_i = QtGui.QTreeWidgetItem()
+            self.rec12s_i = QtWidgets.QTreeWidgetItem()
             self.rec12s_i.setText(1, self.s57_dict['S57_REC12S'])
             self.rec12s_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'recs.png')))
             self.root.addChild(self.rec12s_i)
 
             for i, rec in enumerate(self.rec12s):
-                rec_i = QtGui.QTreeWidgetItem()
+                rec_i = QtWidgets.QTreeWidgetItem()
                 rec_i.setText(1, '#%05d' % i)
                 rec_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'rec.png')))
                 self.rec12s_i.addChild(rec_i)
@@ -189,13 +188,13 @@ class S57Tree(QtGui.QTreeWidget):
         if len(self.rec13s) == 0:
             logger.error('passed empty REC13s')
         else:
-            self.rec13s_i = QtGui.QTreeWidgetItem()
+            self.rec13s_i = QtWidgets.QTreeWidgetItem()
             self.rec13s_i.setText(1, self.s57_dict['S57_REC13S'])
             self.rec13s_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'recs.png')))
             self.root.addChild(self.rec13s_i)
 
             for i, rec in enumerate(self.rec13s):
-                rec_i = QtGui.QTreeWidgetItem()
+                rec_i = QtWidgets.QTreeWidgetItem()
                 rec_i.setText(1, '#%05d' % i)
                 rec_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'rec.png')))
                 self.rec13s_i.addChild(rec_i)
@@ -209,6 +208,7 @@ class S57Tree(QtGui.QTreeWidget):
             self._viewer.append("%s %s" % (info_tag, info[1]))
 
     def new_selection(self):
+        self.progress.start()
 
         try:
             sel_item = self.selectedItems()[0]
@@ -266,7 +266,7 @@ class S57Tree(QtGui.QTreeWidget):
             elif par_name == self.s57_dict['S57_REC13S']:
                 self._viewer.append("%s" % self.rec13s[rec_nr])
 
-        self.progress.setValue(100)
+        self.progress.end()
 
     def make_context_menu(self):
         logger.debug('context menu')

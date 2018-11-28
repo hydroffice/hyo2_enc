@@ -1,31 +1,27 @@
-import os
-import sys
-
-from PySide import QtGui
-from PySide import QtCore
+from PySide2 import QtGui, QtWidgets, QtCore
 
 import logging
 logger = logging.getLogger(__name__)
 
 
-class HCellTab(QtGui.QMainWindow):
+class HCellTab(QtWidgets.QMainWindow):
 
     def __init__(self, par_win=None):
-        QtGui.QMainWindow.__init__(self)
+        QtWidgets.QMainWindow.__init__(self)
         self.par_win = par_win
         self.ddf = None
 
-        frame = QtGui.QFrame()
+        frame = QtWidgets.QFrame()
         self.setCentralWidget(frame)
 
         # -- add an horizontal layout
-        hbox = QtGui.QHBoxLayout()
+        hbox = QtWidgets.QHBoxLayout()
         hbox.setSpacing(0)
         hbox.setContentsMargins(0, 0, 0, 0)
         frame.setLayout(hbox)
 
         # -- add a splitter
-        self.h_splitter = QtGui.QSplitter(self)
+        self.h_splitter = QtWidgets.QSplitter(self)
         self.h_splitter.setOrientation(QtCore.Qt.Horizontal)
         self.h_splitter.setContentsMargins(0, 0, 0, 0)
         hbox.addWidget(self.h_splitter)

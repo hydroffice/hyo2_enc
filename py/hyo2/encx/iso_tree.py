@@ -1,16 +1,14 @@
 import os
-import sys
-
-from hyo2.iso8211.iso8211 import Iso8211
-
-from PySide import QtGui
-from PySide import QtCore
+from PySide2 import QtWidgets, QtGui, QtCore
 
 import logging
 logger = logging.getLogger(__name__)
 
+from hyo2.iso8211.iso8211 import Iso8211
+from hyo2.abc.app.qt_progress import QtProgress
 
-class IsoTree(QtGui.QTreeWidget):
+
+class IsoTree(QtWidgets.QTreeWidget):
 
     here = os.path.abspath(os.path.join(os.path.dirname(__file__)))  # to be overloaded
     media = os.path.join(here, "media")
@@ -29,7 +27,7 @@ class IsoTree(QtGui.QTreeWidget):
     }
 
     def __init__(self, par_win=None):
-        QtGui.QTreeWidget.__init__(self)
+        QtWidgets.QTreeWidget.__init__(self)
         self.par_win = par_win
         self.iso = None
         self.ddf = None
@@ -54,20 +52,19 @@ class IsoTree(QtGui.QTreeWidget):
         self.header().close()
 
         self.setIndentation(8)
-        self.setSelectionBehavior(QtGui.QAbstractItemView.SelectRows)
-        self.setSelectionMode(QtGui.QAbstractItemView.SingleSelection)
+        self.setSelectionBehavior(QtWidgets.QAbstractItemView.SelectRows)
+        self.setSelectionMode(QtWidgets.QAbstractItemView.SingleSelection)
         self.setFocus()
         self.setContextMenuPolicy(QtCore.Qt.CustomContextMenu)
         self.currentModelItem = None
+        # noinspection PyUnresolvedReferences
         self.customContextMenuRequested.connect(self.make_context_menu)
 
+        # noinspection PyUnresolvedReferences
         self.itemSelectionChanged.connect(self.new_selection)
 
         # add a progress dialog
-        self.progress = QtGui.QProgressDialog(self)
-        self.progress.setWindowTitle("Processing")
-        self.progress.setCancelButtonText("Abort")
-        self.progress.setWindowModality(QtCore.Qt.WindowModal)
+        self.progress = QtProgress(parent=self)
 
     def set_viewer(self, viewer):
         self._viewer = viewer
@@ -82,7 +79,7 @@ class IsoTree(QtGui.QTreeWidget):
         self.ddf = iso8211.input_ddf
 
         # create root tree item
-        self.root = QtGui.QTreeWidgetItem(None)
+        self.root = QtWidgets.QTreeWidgetItem(None)
         self.root.setText(1, self.iso_dict['DDF'])
         self.root.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'ddf.png')))
         self.addTopLevelItem(self.root)
@@ -110,7 +107,7 @@ class IsoTree(QtGui.QTreeWidget):
             logger.error('passed invalid DDR')
             return False
 
-        self.ddr_i = QtGui.QTreeWidgetItem()
+        self.ddr_i = QtWidgets.QTreeWidgetItem()
         self.ddr_i.setText(1, self.iso_dict['DDR'])
         self.ddr_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'ddr.png')))
         self.root.addChild(self.ddr_i)
@@ -119,7 +116,7 @@ class IsoTree(QtGui.QTreeWidget):
         if not ldr.is_valid:
             logger.error('passed invalid DDR leader')
             return False
-        item = QtGui.QTreeWidgetItem()
+        item = QtWidgets.QTreeWidgetItem()
         item.setText(1, self.iso_dict['DDR_LDR'])
         item.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'ldr.png')))
         self.ddr_i.addChild(item)
@@ -128,7 +125,7 @@ class IsoTree(QtGui.QTreeWidget):
         if not directory.is_valid:
             logger.error('passed invalid DDR leader')
             return False
-        item = QtGui.QTreeWidgetItem()
+        item = QtWidgets.QTreeWidgetItem()
         item.setText(1, self.iso_dict['DDR_DIR'])
         item.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'dir.png')))
         self.ddr_i.addChild(item)
@@ -137,7 +134,7 @@ class IsoTree(QtGui.QTreeWidget):
         if not dda.is_valid:
             logger.error('passed invalid DDR DDA')
             return False
-        dda_item = QtGui.QTreeWidgetItem()
+        dda_item = QtWidgets.QTreeWidgetItem()
         dda_item.setText(1, self.iso_dict['DDA'])
         dda_item.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'dda.png')))
         self.ddr_i.addChild(dda_item)
@@ -162,13 +159,13 @@ class IsoTree(QtGui.QTreeWidget):
             logger.error('passed empty DRs')
             return False
 
-        self.drs_i = QtGui.QTreeWidgetItem()
+        self.drs_i = QtWidgets.QTreeWidgetItem()
         self.drs_i.setText(1, self.iso_dict['DRs'])
         self.drs_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'drs.png')))
         self.root.addChild(self.drs_i)
 
         for i, dr in enumerate(self.drs):
-            dr_i = QtGui.QTreeWidgetItem()
+            dr_i = QtWidgets.QTreeWidgetItem()
             dr_i.setText(1, '#%05d' % i)
             dr_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'dr.png')))
             self.drs_i.addChild(dr_i)
@@ -176,7 +173,7 @@ class IsoTree(QtGui.QTreeWidget):
             if not dr.leader.is_valid:
                 logger.error('passed invalid DR #%d Leader' % i)
                 return False
-            item = QtGui.QTreeWidgetItem()
+            item = QtWidgets.QTreeWidgetItem()
             item.setText(1, self.iso_dict['DR_LDR'])
             item.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'ldr.png')))
             dr_i.addChild(item)
@@ -184,7 +181,7 @@ class IsoTree(QtGui.QTreeWidget):
             if not dr.directory.is_valid:
                 logger.error('passed invalid DR #%d Directory' % i)
                 return False
-            item = QtGui.QTreeWidgetItem()
+            item = QtWidgets.QTreeWidgetItem()
             item.setText(1, self.iso_dict['DR_DIR'])
             item.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'dir.png')))
             dr_i.addChild(item)
@@ -192,7 +189,7 @@ class IsoTree(QtGui.QTreeWidget):
             if not dr.uda.is_valid:
                 logger.error('passed invalid DR #%d UDA' % i)
                 return False
-            uda_i = QtGui.QTreeWidgetItem()
+            uda_i = QtWidgets.QTreeWidgetItem()
             uda_i.setText(1, self.iso_dict['UDA'])
             uda_i.setIcon(0, QtGui.QIcon(os.path.join(self.media, 'uda.png')))
             dr_i.addChild(uda_i)
@@ -212,6 +209,8 @@ class IsoTree(QtGui.QTreeWidget):
             self._viewer.append("%s %s" % (info_tag, info[1]))
 
     def new_selection(self):
+
+        self.progress.start()
 
         try:
             sel_item = self.selectedItems()[0]
@@ -289,7 +288,7 @@ class IsoTree(QtGui.QTreeWidget):
         else:
             logger.warning('invalid selection')
 
-        self.progress.setValue(100)
+        self.progress.end()
 
     def make_context_menu(self):
         logger.debug('context menu')

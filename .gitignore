@@ -1,3 +1,5 @@
+syntax: glob
+
 # temp files
 *.sh~
 *.*~
@@ -12,6 +14,7 @@ __pycache__/
 # coverage files
 .coverage
 .coverage.*
+htmlcov/
 
 # google drive settings
 *desktop.ini
@@ -61,3 +64,6 @@ py/hyo/iso8211/iso8211.cpp
 py/hyo/iso8211/iso8211.html
 py/hyo/s57/s57.cpp
 py/hyo/s57/s57.html
+
+# resources folder
+resources/~$icons.pptx
