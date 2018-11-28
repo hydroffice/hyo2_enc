@@ -17,10 +17,6 @@ __license__ = "LGPLv3 license"
 __copyright__ = "Copyright 2019 University of New Hampshire, Center for Coastal and Ocean Mapping"
 
 
-from hyo2.ca import name
-from hyo2.ca import __version__
-
-
 app_info = AppInfo()
 
 app_info.app_name = name
