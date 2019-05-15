@@ -12,7 +12,7 @@ logger.addHandler(logging.NullHandler())
 from hyo2.abc.lib.lib_info import LibInfo
 
 name = "S57"
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __author__ = "gmasetti@ccom.unh.edu"
 __license__ = "LGPLv3 license"
 __copyright__ = "Copyright 2019 University of New Hampshire, Center for Coastal and Ocean Mapping"

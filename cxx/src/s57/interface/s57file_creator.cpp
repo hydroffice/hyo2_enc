@@ -83,7 +83,7 @@ namespace hyo {
 		rec.dspm.puni = 1;
 		rec.dspm.coun = 1;
 		rec.dspm.comf = 10000000;
-		rec.dspm.somf = 10;
+		rec.dspm.somf = 1000;
 		rec.dspm.comt = "HydrOffice ENC";
 
 		this->s57file.rec02s.push_back( rec );
