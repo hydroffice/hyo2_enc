@@ -24,4 +24,3 @@ logger.addHandler(ch)
 
 from hyo2.encx.gui import gui
 gui()
-
