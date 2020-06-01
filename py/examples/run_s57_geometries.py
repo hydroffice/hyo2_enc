@@ -2,7 +2,7 @@ import pyximport
 
 pyximport.install()
 
-from hyo.s57.s57 import Geo2, Geo3
+from hyo2.s57.s57 import Geo2, Geo3
 
 
 #  @profile
