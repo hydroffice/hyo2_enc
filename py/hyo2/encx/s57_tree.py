@@ -230,10 +230,13 @@ class S57Tree(QtWidgets.QTreeWidget):
         self._viewer.clear()
 
         item_name = sel_item.text(1)
-        if par_item:
+        # logger.debug('item name: %s' % item_name)
+        # if par_item:
             par_name = par_item.text(1)
         else:
             par_name = None
+        # logger.debug('par name: %s' % par_name)
+
         if grand_par_item:
             grand_par_name = grand_par_item.text(1)
         else:
@@ -254,8 +257,9 @@ class S57Tree(QtWidgets.QTreeWidget):
         elif item_name == self.s57_dict['S57_REC13S']:
             self._viewer.append("records: %s" % len(self.rec13s))
 
-        elif item_name[:1] == b'#':
+        elif item_name[:1] == '#':
             rec_nr = int(item_name[1:])
+            logger.debug('rec nr: %s' % rec_nr)
 
             if par_name == self.s57_dict['S57_REC10S']:
                 self._viewer.append("%s" % self.rec10s[rec_nr])
