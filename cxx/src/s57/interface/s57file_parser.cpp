@@ -461,7 +461,33 @@ namespace hyo {
 			case 130:  // Edge
 				if(this->s57file.rec13s_has_rcid( rec.fspt[i].rcid ))
 				{
-					rec.fspt[i].rec13s.push_back( this->s57file.get_rec13( rec.fspt[i].rcid ) );
+					S57Record13 rec13 = this->s57file.get_rec13( rec.fspt[i].rcid );
+
+					// the following code retrieves the first and the last node of the edge
+					if(rec13.vrpt.size() != 2)
+					{
+						std::cout << "Warning: unexpcted number of VRPT entries for an edge: " << rec13.vrpt.size() << std::endl;
+					}
+					for(int ii = 0; ii < int( rec13.vrpt.size() ); ii++)
+					{
+						S57Record12 rec12 = this->s57file.get_rec12( rec13.vrpt[ii].rcid );
+						if(rec13.vrpt[ii].topi == 1)
+						{
+							// std::cout << "beginning node: " << rec12.sg2d.geo2s[0].get<0>() << ", " << rec12.sg2d.geo2s[0].get<1>() << std::endl;
+							rec13.sg2d.geo2s.insert( rec13.sg2d.geo2s.begin(), rec12.sg2d.geo2s[0] );
+						}
+						else if(rec13.vrpt[ii].topi == 2)
+						{
+							// std::cout << "end node: " << rec12.sg2d.geo2s[0].get<0>() << ", " << rec12.sg2d.geo2s[0].get<1>() << std::endl;
+							rec13.sg2d.geo2s.push_back( rec12.sg2d.geo2s[0] );
+						}
+						else
+						{
+							std::cout << "Warning: unexpcted node an edge with TOPI: " << rec13.vrpt[ii].topi << std::endl;
+						}
+					}
+
+					rec.fspt[i].rec13s.push_back( rec13 );
 				}
 				break;
 

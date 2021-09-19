@@ -231,7 +231,7 @@ class S57Tree(QtWidgets.QTreeWidget):
 
         item_name = sel_item.text(1)
         # logger.debug('item name: %s' % item_name)
-        # if par_item:
+        if par_item:
             par_name = par_item.text(1)
         else:
             par_name = None
