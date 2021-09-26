@@ -7,8 +7,8 @@ HydrOffice ENC
 General Info
 ------------
 
-.. image:: https://api.codacy.com/project/badge/Grade/66a8acfc4d914ca8bd5c53a52e0e1ba7
-    :target: https://www.codacy.com/app/hydroffice/hyo2_enc
+.. image:: https://app.codacy.com/project/badge/Grade/1262260c41c644ce885e3e0ac6fc9845
+    :target: https://app.codacy.com/gh/hydroffice/hyo2_enc/dashboard
     :alt: Codacy
 
 HydrOffice is a research development environment for ocean mapping. It provides a collection of hydro-packages, each of them dealing with a specific issue of the field.
