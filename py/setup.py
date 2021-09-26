@@ -94,6 +94,11 @@ setup(
     install_requires=[
         "hyo2.abc",
     ],
+    extras_require={
+        "encx": [
+            "PySide2"
+        ],
+    },
     ext_modules=cythonize([
         Extension("hyo2.iso8211.iso8211",
                   sources=["hyo2/iso8211/iso8211.pyx"] + iso8211_src_files(),
@@ -106,10 +111,9 @@ setup(
                   language='c++',
                   ),
     ], annotate=True),
-    python_requires='>=3.5',
+    python_requires='>=3.6',
     entry_points={
         "gui_scripts": [
-            'ENCX = hyo2.encx.__main__'
         ],
         "console_scripts": [
         ],

@@ -4,7 +4,7 @@ HydrOffice ENC
 General Info
 ------------
 
-.. image:: https://github.com/hydroffice/hyo2_enc/blob/master/py/media/favicon.png
+.. image:: https://www.hydroffice.org/static/mycommon/img/logo_labeled.png
     :alt: logo
 
 HydrOffice is a research development environment for ocean mapping. It provides a collection of hydro-packages, each of them dealing with a specific issue of the field.
