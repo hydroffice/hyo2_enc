@@ -89,6 +89,7 @@ setup(
     setup_requires=[
         "setuptools",
         "wheel",
+        "Cython"
     ],
     install_requires=[
         "hyo2.abc",
