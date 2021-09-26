@@ -1,5 +1,4 @@
 Development notes
 =================
 
-
-
+N/A
