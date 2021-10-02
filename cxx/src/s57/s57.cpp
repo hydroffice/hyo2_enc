@@ -136,6 +136,11 @@ namespace hyo {
 		this->creator.add_blue_note( pnt, note );
 	}
 
+	void S57::add_blue_note( geo2& pnt, const std::string& note, const std::string& info )
+	{
+		this->creator.add_blue_note( pnt, note, info );
+	}
+
 	void S57::create_blue_notes_file( std::string filename, std::vector<geo2>& geo2s, std::vector<std::string>& notes )
 	{
 		// data creation
@@ -147,6 +152,25 @@ namespace hyo {
 			this->add_blue_note( geo2s[i], notes[i] );
 		}
 		
+		S57File s57file = this->created_s57file();
+		// std::cout << "s57file geo3s: " << s57file.rec11s[0].sg3d.geo3s.size() << std::endl;
+
+		// data saving
+		this->set_output_s57file( s57file );
+		this->write();
+	}
+
+	void S57::create_blue_notes_file( std::string filename, std::vector<geo2>& geo2s, std::vector<std::string>& notes, std::vector<std::string>& infos )
+	{
+		// data creation
+		this->set_output_filename( filename );
+		this->init_creation();
+		// blue notes looping
+		for(int i = 0; i < int( geo2s.size() ); ++i)
+		{
+			this->add_blue_note( geo2s[i], notes[i], infos[i] );
+		}
+
 		S57File s57file = this->created_s57file();
 		// std::cout << "s57file geo3s: " << s57file.rec11s[0].sg3d.geo3s.size() << std::endl;
 

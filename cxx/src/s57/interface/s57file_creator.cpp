@@ -145,7 +145,7 @@ namespace hyo {
 		this->s57file.rec10s.push_back( ftr );
 	}
 
-	void S57FileCreator::add_blue_note( geo2& pnt, const std::string& note )
+	void S57FileCreator::add_blue_note( geo2& pnt, const std::string& note, const std::string& info )
 	{
 		// first we add the isolated node
 		S57Record11 vec;
@@ -183,8 +183,13 @@ namespace hyo {
 		ftr.foid.fids = 1;
 		// - ATTF
 		ftr.attf.attl.clear();
-		ftr.attf.attl.push_back( 300 );
 		ftr.attf.atvl.clear();
+		if(!info.empty())
+		{
+			ftr.attf.attl.push_back( 102 );
+			ftr.attf.atvl.push_back( info );
+		}
+		ftr.attf.attl.push_back( 300 );
 		ftr.attf.atvl.push_back( note );
 		// - NATF
 		ftr.natf.attl.clear();

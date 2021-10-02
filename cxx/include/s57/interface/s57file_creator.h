@@ -25,7 +25,7 @@ public:
 	void create_rec02();
 
 	void add_soundings( std::vector<geo3>& geo3s );
-	void add_blue_note( geo2& pnt, const std::string& note );
+	void add_blue_note( geo2& pnt, const std::string& note, const std::string& info = "");
 	void add_tin_edge(geo2& pnt_a, geo2& pnt_b);
 
 	S57File s57file;

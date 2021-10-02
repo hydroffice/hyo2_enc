@@ -10,6 +10,6 @@
 
 #define PROJECT_VERS_MAJ 1
 #define PROJECT_VERS_MIN 2
-#define PROJECT_VERS_FIX 1
+#define PROJECT_VERS_FIX 2
 
 #endif

@@ -47,13 +47,16 @@ namespace hyo {
 		void init_creation();
 		void add_soundings( std::vector<geo3>& geo3s, bool splitting = false );
 		void add_blue_note( geo2& pnt, const std::string& note );
+		void add_blue_note( geo2& pnt, const std::string& note, const std::string& info );
 		void add_tin_edge(geo2& pnt_a, geo2& pnt_b);
 
 		// create s57 soundings file
 		void create_soundings_file( std::string filename, std::vector<geo3>& geo3s, bool splitting = false );
 
 		// create s57 blue notes file
-		void create_blue_notes_file( std::string filename, std::vector<geo2>& geo2s, std::vector<std::string>& notes);
+		void create_blue_notes_file( std::string filename, std::vector<geo2>& geo2s, std::vector<std::string>& notes );
+		void create_blue_notes_file( std::string filename, std::vector<geo2>& geo2s, std::vector<std::string>& notes, std::vector<std::string>& infos );
+
 
 		// create s57 tin file
 		void create_tin_file(std::string filename, std::vector<geo2>& geo2s_a, std::vector<geo2>& geo2s_b);

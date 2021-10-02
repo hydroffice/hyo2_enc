@@ -49,6 +49,7 @@ parts/
 sdist/
 var/
 *.egg-info/
+pip-wheel-metadata/
 .installed.cfg
 *.egg
 py/docs/_build/*

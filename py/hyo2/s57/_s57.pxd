@@ -239,6 +239,7 @@ cdef extern from "s57/s57.h" namespace "hyo":
 
         void create_soundings_file(string filename, vector[_Geo3] geo3s, bint splitting) except +
         void create_blue_notes_file(string filename, vector[_Geo2] geo2s, vector[string] notes) except +
+        void create_blue_notes_file(string filename, vector[_Geo2] geo2s, vector[string] notes, vector[string] infos) except +
         void create_tin_file(string filename, vector[_Geo2] geo2s_a, vector[_Geo2] geo2s_b) except +
         void depth_truncate(string filename, int precision) except +
 

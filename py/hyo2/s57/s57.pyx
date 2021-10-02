@@ -789,23 +789,35 @@ cdef class S57:
     def create_blue_notes_file(self, str filename, geo2notes, bint list_of_list=True ):
         cdef vector[_Geo2] vec_geo2
         cdef vector[string] vec_note
+        cdef vector[string] vec_info
+        cdef bint has_info
 
         if list_of_list:
+            has_info = len(geo2notes) == 4
             for m in range(len(geo2notes[0])):
                 pnt = Geo2()
                 pnt.x = geo2notes[0][m]
                 pnt.y = geo2notes[1][m]
                 vec_geo2.push_back(deref(pnt._p))
                 vec_note.push_back(geo2notes[2][m].encode())
+                if has_info:
+                    vec_info.push_back(geo2notes[3][m].encode())
         else:
-            for m in range(len(geo2notes)):
+            has_info = len(geo2notes) == 4
+            for m in range(len(geo2notes[0])):
                 pnt = Geo2()
                 pnt.x = geo2notes[m][0]
                 pnt.y = geo2notes[m][1]
                 vec_geo2.push_back(deref(pnt._p))
                 vec_note.push_back(geo2notes[m][2].encode())
+                if has_info:
+                    vec_info.push_back(geo2notes[m][3].encode())
 
-        deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note)
+        if has_info:
+            deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note,
+                                                  infos=vec_info)
+        else:
+            deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note)
 
     def create_tin_file(self, str filename, geo2edges_a, geo2edges_b, bint list_of_list=True ):
         cdef vector[_Geo2] vec_geo2_a
