@@ -803,8 +803,8 @@ cdef class S57:
                 if has_info:
                     vec_info.push_back(geo2notes[3][m].encode())
         else:
-            has_info = len(geo2notes) == 4
-            for m in range(len(geo2notes[0])):
+            has_info = len(geo2notes[0]) == 4
+            for m in range(len(geo2notes)):
                 pnt = Geo2()
                 pnt.x = geo2notes[m][0]
                 pnt.y = geo2notes[m][1]
