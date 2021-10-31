@@ -385,7 +385,11 @@ cdef class S57Attribute:
 
     property value:
         def __get__(self):
-            return self.value.decode()
+            try:
+                return self.value.decode()
+            except UnicodeDecodeError as e:
+                print("Back-slashing a decoding issue: %s -> %s (%s)" % (self.acronym, self.value, e))
+                return self.value.decode(errors="backslashreplace")
 
 
 cdef class S57Record10:
