@@ -1,9 +1,6 @@
 /// \file structs.h
 /// \brief HydrOffice ISO 8211 interface structs
 /// \author: gmasetti@ccom.unh.edu
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
 
 #ifndef _HYDROFFICE_ISO8211_INTERFACE_STRUCTS_H_
 #define _HYDROFFICE_ISO8211_INTERFACE_STRUCTS_H_

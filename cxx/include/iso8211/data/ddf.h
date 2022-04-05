@@ -16,8 +16,6 @@
 /// * directory field position
 /// BUT the library assumes the numeric form( that is prescribed for IHO S57 )
 ///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
 
 #ifndef _HYDROFFICE_ISO8211_DDF_H_
 #define _HYDROFFICE_ISO8211_DDF_H_

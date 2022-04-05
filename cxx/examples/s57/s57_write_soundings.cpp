@@ -1,9 +1,3 @@
-/// \file s57_write_soundings.cpp
-/// \brief Example that create a S57 file with DDR + Record 10 + Record 20 + a few soundings
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
-
 #include <iostream>
 #include <iomanip>
 #include <sstream>

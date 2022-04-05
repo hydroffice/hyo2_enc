@@ -7,8 +7,6 @@
 /// - Data Descriptive Area( DDA ) for DDR
 /// - User Data Area( UDA ) for DR
 ///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
 
 #ifndef _HYDROFFICE_ISO8211_DR_H_
 #define _HYDROFFICE_ISO8211_DR_H_

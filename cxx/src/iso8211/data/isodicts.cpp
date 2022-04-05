@@ -1,9 +1,6 @@
 /// \file isodicts.cpp
 /// \brief HydrOffice ISO 8211 dicts
 /// \author: gmasetti@ccom.unh.edu
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
  
 #include "iso8211/data/isodicts.h"
 

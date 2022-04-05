@@ -1,7 +1,6 @@
 # \file			CMakeLists.txt
 # \brief		Top-level CMake configuration for HydrOffice ENC
 # \author		gmasetti@ccom.unh.edu 
-# \copyright	Copyright &copy; 2019, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
 
 
 option(                 PROJECT_DEBUG_CMAKE "Debug the CMake files" ON )       # CMake file debugging

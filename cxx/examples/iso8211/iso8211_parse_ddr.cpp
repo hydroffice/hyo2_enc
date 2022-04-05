@@ -1,9 +1,3 @@
-/// \file iso8211_read.cpp
-/// \brief Example that reads only the DDR of a .000 file
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
-
 #include <iostream>
 #include <iomanip>
 #include <string>

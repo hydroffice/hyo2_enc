@@ -1,9 +1,3 @@
-/// \file iso8211_write.cpp
-/// \brief Example read and write the content of a .000 file, checking if they exactly match at a byte level
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
-
 #include <iostream>
 #include <iomanip>
 #include <sstream>

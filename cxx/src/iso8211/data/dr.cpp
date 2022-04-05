@@ -7,8 +7,6 @@
 /// - Data Descriptive Area( DDA ) for DDR
 /// - User Data Area( UDA ) for DR
 ///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
  
 #include <sstream>
 #include <fstream>

@@ -1,9 +1,6 @@
 /// \file record04.cpp
 /// \brief HydrOffice S57 record 04
 /// \author: gmasetti@ccom.unh.edu
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
  
 #include <sstream>
 #include <fstream>

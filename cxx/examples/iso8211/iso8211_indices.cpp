@@ -1,9 +1,3 @@
-/// \file iso8211_indices.cpp
-/// \brief Example that read the bytes, then makes indices for all the records in a .000 file
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
-
 #include <iostream>
 #include <iomanip>
 #include <sstream>

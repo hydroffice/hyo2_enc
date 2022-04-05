@@ -8,8 +8,6 @@
 /// - the length of the field control in the data area
 /// - the length of the entries in the directory
 ///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
 
 #ifndef _HYDROFFICE_ISO8211_LEADER_H_
 #define _HYDROFFICE_ISO8211_LEADER_H_

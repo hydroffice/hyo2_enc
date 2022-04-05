@@ -1,9 +1,6 @@
 /// \file helper.h
 /// \brief HydrOffice ISO 8211 helper
 /// \author: gmasetti@ccom.unh.edu
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
  
 #ifndef _HYDROFFICE_ISO8211_HELPER_H_
 #define _HYDROFFICE_ISO8211_HELPER_H_

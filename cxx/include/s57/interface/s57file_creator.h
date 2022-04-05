@@ -1,9 +1,6 @@
 /// \file s57file_creator.h
 /// \brief HydrOffice S57 File creator
 /// \author: gmasetti@ccom.unh.edu
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
  
 #ifndef _HYDROFFICE_S57FILE_CREATOR_H_
 #define _HYDROFFICE_S57FILE_CREATOR_H_

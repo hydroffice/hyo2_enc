@@ -1,9 +1,3 @@
-/// \file iso8211_00_open.cpp
-/// \brief Example
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
-
 #include <iostream>
 #include <iomanip>
 #include <sstream>

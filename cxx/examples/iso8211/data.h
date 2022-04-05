@@ -1,9 +1,6 @@
 /// \file data.h
 /// \brief HydrOffice ENC data
 /// \author: gmasetti@ccom.unh.edu
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
  
 #ifndef _HYDROFFICE_ISO8211_DATA_H_
 #define _HYDROFFICE_ISO8211_DATA_H_

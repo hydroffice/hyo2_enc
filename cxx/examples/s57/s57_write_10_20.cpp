@@ -1,9 +1,3 @@
-/// \file s57_write_10_20.cpp
-/// \brief Example that create a S57 file with DDR + Record 10 + Record 20 (but not features!)
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
-
 #include <iostream>
 #include <iomanip>
 #include <sstream>

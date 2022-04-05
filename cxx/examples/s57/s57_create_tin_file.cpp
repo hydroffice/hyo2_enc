@@ -1,9 +1,3 @@
-/// \file s57_write_soundings.cpp
-/// \brief Example to directly call a function that create a .000 file with the passed points as soundings
-///
-/// Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
-///
-
 #include <iostream>
 #include <iomanip>
 #include <sstream>
