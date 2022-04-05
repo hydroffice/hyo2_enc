@@ -16,6 +16,12 @@ if not os.path.exists(include_dir):
 src_dir = os.path.abspath(os.path.join(here, os.pardir, "cxx", "src"))
 if not os.path.exists(src_dir):
     raise RuntimeError('unable to find source folder: %s' % src_dir)
+conda_include_dir = os.path.abspath(os.path.join(os.environ['CONDA_PREFIX'], "Library", "include"))
+if not os.path.exists(conda_include_dir):
+    raise RuntimeError('unable to find Conda include folder: %s' % conda_include_dir)
+boost_dir = os.path.join(conda_include_dir, "boost")
+if not os.path.exists(boost_dir):
+    raise RuntimeError('unable to find Boost folder: %s' % conda_include_dir)
 
 
 def read(*parts):
@@ -102,12 +108,12 @@ setup(
     ext_modules=cythonize([
         Extension("hyo2.iso8211.iso8211",
                   sources=["hyo2/iso8211/iso8211.pyx"] + iso8211_src_files(),
-                  include_dirs=[include_dir],
+                  include_dirs=[include_dir, conda_include_dir],
                   language='c++',
                   ),
         Extension("hyo2.s57.s57",
                   sources=["hyo2/s57/s57.pyx"] + s57_src_files(),
-                  include_dirs=[include_dir],
+                  include_dirs=[include_dir, conda_include_dir],
                   language='c++',
                   ),
     ], annotate=True),

@@ -11,10 +11,10 @@ logger.addHandler(logging.NullHandler())
 from hyo2.abc.app.app_info import AppInfo
 
 name = "ENCX"
-__version__ = "1.2.4"
+__version__ = "1.2.5"
 __author__ = "gmasetti@ccom.unh.edu"
 __license__ = "LGPLv3 license"
-__copyright__ = "Copyright 2021 University of New Hampshire, Center for Coastal and Ocean Mapping"
+__copyright__ = "Copyright 2022 University of New Hampshire, Center for Coastal and Ocean Mapping"
 
 
 app_info = AppInfo()
