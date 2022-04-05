@@ -1,8 +1,6 @@
 # \file SetOptions.cmake
 # \brief CMake script that sets the options
 # \author: gmasetti@ccom.unh.edu
-#
-# Copyright( c ) 2016, University of New Hampshire, Center for Coastal and Ocean Mapping. All rights reserved.
 
 # __________________________________________________________________________________________________________________________
 #                                                   General options                                                          
@@ -47,7 +45,6 @@ option(                 PROJECT_WITH_TESTS "Build tests" 					   ON )
 option(                 PROJECT_WITH_EXAMPLES "Build examples" 			       ON )
 DEBUG(                  ${CMAKE_CURRENT_LIST_LINE}                             "build examples: ${PROJECT_WITH_EXAMPLES}, tests: ${PROJECT_WITH_TESTS}")
 
-option(                 PROJECT_PACKAGE "Build the package installer"  	       ON )
 
 
 # __________________________________________________________________________________________________________________________

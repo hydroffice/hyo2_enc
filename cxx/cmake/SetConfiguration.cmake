@@ -31,3 +31,10 @@ if(CMAKE_GENERATOR MATCHES "Xcode|Visual Studio")
 else()
     DEBUG(              ${CMAKE_CURRENT_LIST_LINE}                             "configuration: ${CMAKE_BUILD_TYPE})")			
 endif()
+
+# Search for Boost
+find_package(Boost REQUIRED)
+if(Boost_FOUND)
+    include_directories(${BOOST_INCLUDE_DIRS})
+	add_definitions(${Boost_DEFINITIONS})
+endif()
