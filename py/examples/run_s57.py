@@ -2,7 +2,7 @@ import pyximport
 
 pyximport.install()
 
-from hyo2.s57.s57 import S57
+from hyo2.enc.lib.s57.s57 import S57
 
 
 def test_iso():

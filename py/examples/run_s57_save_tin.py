@@ -3,7 +3,7 @@ import pyximport
 pyximport.install()
 
 import random
-from hyo2.s57.s57 import S57
+from hyo2.enc.lib.s57.s57 import S57
 
 
 def run():

@@ -1,21 +1,19 @@
+import logging
 import os
 
-from PySide2 import QtGui, QtCore, QtWidgets
+from PySide6 import QtGui, QtCore, QtWidgets
 
-import logging
+from hyo2.abc2.app.qt_progress import QtProgress
+from hyo2.enc.app.encx.enc_tab import EncTab
+from hyo2.enc.app.encx.hcell_tab import HCellTab
+from hyo2.enc.app.encx.iso_tab import IsoTab
+from hyo2.enc.app.encx.s57_tab import S57Tab
+from hyo2.enc.app.encx.s57features_tab import S57FeaturesTab
+
 logger = logging.getLogger(__name__)
-
-from hyo2.abc.app.qt_progress import QtProgress
-
-from hyo2.encx.iso_tab import IsoTab
-from hyo2.encx.s57_tab import S57Tab
-from hyo2.encx.s57features_tab import S57FeaturesTab
-from hyo2.encx.enc_tab import EncTab
-from hyo2.encx.hcell_tab import HCellTab
 
 
 class ENCX(QtWidgets.QMainWindow):
-
     here = os.path.abspath(os.path.join(os.path.dirname(__file__)))  # to be overloaded
     media = os.path.join(here, "media")
 

@@ -1,12 +1,12 @@
 import os
 
-from PySide2 import QtWidgets, QtGui, QtCore
+from PySide6 import QtWidgets, QtGui, QtCore
 
 import logging
 logger = logging.getLogger(__name__)
 
 from hyo2.s57.s57 import S57
-from hyo2.abc.app.qt_progress import QtProgress
+from hyo2.abc2.app.qt_progress import QtProgress
 
 
 class S57FeaturesTree(QtWidgets.QTreeWidget):

@@ -4,7 +4,7 @@ pyximport.install()
 
 import numpy as np
 import random
-from hyo2.s57.s57 import S57
+from hyo2.enc.lib.s57.s57 import S57
 
 
 #  @profile

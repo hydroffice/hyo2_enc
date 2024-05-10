@@ -1,17 +1,12 @@
 import os
 import sys
 import traceback
-
-from PySide2 import QtCore, QtGui, QtWidgets
-
 import logging
 
-from hyo2.s57 import lib_info
-from hyo2.encx import app_info
-from hyo2.encx import __version__ as app_version
-from hyo2.encx import name as app_name
+from PySide6 import QtCore, QtGui, QtWidgets
 
-from hyo2.abc.app.dialogs.exception.exception_dialog import ExceptionDialog
+from hyo2.enc.app.encx import app_info
+from hyo2.abc2.app.pkg_info.pkg_exception.pkg_exception_dialog import PkgExceptionDialog
 
 logger = logging.getLogger(__name__)
 
@@ -24,7 +19,7 @@ class MainWin(QtWidgets.QMainWindow):
     def __init__(self):
         QtWidgets.QMainWindow.__init__(self)
 
-        self.setWindowTitle('HydrOffice %s %s' % (app_name, app_version))
+        self.setWindowTitle('HydrOffice %s %s' % (app_info.app_name, app_info.app_version))
         self.setMinimumSize(400, 250)
         self.resize(800, 600)
         # set icons
@@ -34,7 +29,7 @@ class MainWin(QtWidgets.QMainWindow):
             try:
                 # This is needed to display the app icon on the taskbar on Windows 7
                 import ctypes
-                app_id = '%s v.%s' % (app_name, app_version)
+                app_id = '%s v.%s' % (app_info.app_name, app_info.app_version)
                 ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID(app_id)
             except AttributeError as e:
                 logger.debug("Unable to change app icon: %s" % e)
@@ -51,7 +46,7 @@ class MainWin(QtWidgets.QMainWindow):
             self.close()
             return
 
-        dlg = ExceptionDialog(app_info=app_info, lib_info=lib_info, ex_type=ex_type, ex_value=ex_value, tb=tb)
+        dlg = PkgExceptionDialog(app_info=app_info, ex_type=ex_type, ex_value=ex_value, tb=tb)
         ret = dlg.exec_()
         if ret == QtWidgets.QDialog.Rejected:
             if not dlg.user_triggered:

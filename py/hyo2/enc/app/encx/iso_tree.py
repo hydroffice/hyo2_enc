@@ -1,15 +1,15 @@
-import os
-from PySide2 import QtWidgets, QtGui, QtCore
-
 import logging
-logger = logging.getLogger(__name__)
+import os
 
-from hyo2.iso8211.iso8211 import Iso8211
-from hyo2.abc.app.qt_progress import QtProgress
+from PySide6 import QtWidgets, QtGui, QtCore
+from hyo2.enc.lib.iso8211.iso8211 import Iso8211
+
+from hyo2.abc2.app.qt_progress import QtProgress
+
+logger = logging.getLogger(__name__)
 
 
 class IsoTree(QtWidgets.QTreeWidget):
-
     here = os.path.abspath(os.path.join(os.path.dirname(__file__)))  # to be overloaded
     media = os.path.join(here, "media")
 
@@ -20,7 +20,7 @@ class IsoTree(QtWidgets.QTreeWidget):
         'DDR_DIR': 'DDR Directory',
         'DDA': 'Data Descriptive Area',
         'DRs': 'Data Records',
-        'DR': 'Data Record',   # unused -> DR index in place
+        'DR': 'Data Record',  # unused -> DR index in place
         'DR_LDR': 'DR Leader',
         'DR_DIR': 'DR Directory',
         'UDA': 'User Data Area',

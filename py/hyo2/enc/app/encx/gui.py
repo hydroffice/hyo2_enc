@@ -1,17 +1,16 @@
 import os
 import sys
 import traceback
-from PySide2 import QtCore, QtWidgets
+from PySide6 import QtCore, QtWidgets
 
 import logging
 
-logger = logging.getLogger(__name__)
+from hyo2.abc2.app.app_style.app_style import AppStyle
+from hyo2.enc.app.encx import app_info
+from hyo2.enc.app.encx.mainwin import MainWin
+from hyo2.enc.app.encx.encx import ENCX
 
-from hyo2.encx import __version__ as app_version
-from hyo2.encx import name as app_name
-from hyo2.abc.app.app_style import AppStyle
-from hyo2.encx.mainwin import MainWin
-from hyo2.encx.encx import ENCX
+logger = logging.getLogger(__name__)
 
 
 def qt_custom_handler(error_type: QtCore.QtMsgType, error_context: QtCore.QMessageLogContext, message: str):
@@ -26,17 +25,17 @@ QtCore.qInstallMessageHandler(qt_custom_handler)
 
 
 def gui():
-    """Run the CA Tools gui"""
+    """Run the ENCX gui"""
 
     here = os.path.abspath(os.path.dirname(__file__))  # to be overloaded
     media = os.path.join(here, "media")
 
     # app
     app = QtWidgets.QApplication(sys.argv)
-    app.setStyleSheet(AppStyle.load_stylesheet())
-    app.setApplicationName('%s %s' % (app_name, app_version))
+    app.setApplicationName('%s %s' % (app_info.app_name, app_info.app_version))
     app.setOrganizationName("HydrOffice")
     app.setOrganizationDomain("hyo.org")
+    AppStyle.apply(app=app)
 
     # main window
     main_win = MainWin()

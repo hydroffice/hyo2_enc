@@ -2,7 +2,7 @@ import pyximport
 
 pyximport.install()
 
-from hyo2.iso8211.iso8211 import Iso8211
+from hyo2.enc.lib.iso8211.iso8211 import Iso8211
 
 
 def test_iso():

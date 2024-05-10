@@ -1,18 +1,19 @@
-from PySide2 import QtWidgets, QtGui, QtCore
+from PySide6 import QtGui, QtCore, QtWidgets
 
 import logging
 logger = logging.getLogger(__name__)
 
-from hyo2.encx.s57_tree import S57Tree
-from hyo2.s57.s57 import S57
+from hyo2.enc.app.encx.iso_tree import IsoTree
+from hyo2.iso8211.iso8211 import Iso8211
 
 
-class S57Tab(QtWidgets.QMainWindow):
+class IsoTab(QtWidgets.QMainWindow):
 
     def __init__(self, par_win=None):
         QtWidgets.QMainWindow.__init__(self)
         self.par_win = par_win
-        self.s57 = None
+        self.ddf = None
+        self.iso = None
 
         frame = QtWidgets.QFrame()
         self.setCentralWidget(frame)
@@ -30,7 +31,7 @@ class S57Tab(QtWidgets.QMainWindow):
         hbox.addWidget(self.h_splitter)
 
         # --- add a tree
-        self.tree = S57Tree(par_win=self)
+        self.tree = IsoTree(par_win=self)
         self.h_splitter.addWidget(self.tree)
 
         # --- add a text viewer
@@ -45,7 +46,7 @@ class S57Tab(QtWidgets.QMainWindow):
         self.viewer.setFont(font)
         self.viewer.setLineWrapMode(QtWidgets.QTextEdit.NoWrap)
         # set the tab size
-        self.viewer.setTabStopWidth(2 * metrics.width(' '))
+        self.viewer.setTabStopDistance(2 * metrics.horizontalAdvance(' '))
         self.h_splitter.addWidget(self.viewer)
         self.viewer.setReadOnly(True)
 
@@ -53,27 +54,29 @@ class S57Tab(QtWidgets.QMainWindow):
         self.h_splitter.setStretchFactor(0, 2)
         self.h_splitter.setStretchFactor(1, 4)
 
-    def load_s57(self, s57_path):
+    def load_iso(self, iso_path):
         # reset
         self.clear_data()
-        self.s57 = S57()
-        self.s57.set_input_filename(s57_path)
+        self.iso = Iso8211()
+        self.iso.set_input_filename(iso_path)
 
         # read and parse the content
         try:
-            self.s57.read()
-            logger.debug('byte-content read: %sB' % self.s57.input_blob_size())
+            self.iso.read()
+            logger.debug('byte-content read: %sB' % self.iso.blob_size())
             logger.debug('successfully parsed')
         except RuntimeError as e:
-            msg = 'Error reading the byte content of %s: %s' % (s57_path, e)
+            msg = 'Error reading the byte content of %s: %s' % (iso_path, e)
+            # noinspection PyCallByClass
             QtWidgets.QMessageBox.critical(self, "Reading Error", msg, QtWidgets.QMessageBox.Ok)
             return False
 
         # pass the ddf to the tree after having set the viewer
         self.tree.set_viewer(self.viewer)
-        success = self.tree.show_s57(s57=self.s57)
+        success = self.tree.show_iso8211(iso8211=self.iso)
         if not success:
-            msg = 'Error loading tree for %s' % s57_path
+            msg = 'Error loading tree for %s' % iso_path
+            # noinspection PyCallByClass
             QtWidgets.QMessageBox.critical(self, "Loading Tree Error", msg, QtWidgets.QMessageBox.Ok)
             return False
 
@@ -81,6 +84,7 @@ class S57Tab(QtWidgets.QMainWindow):
 
     def clear_data(self):
         logger.debug('clear data')
-        self.s57 = None
+        if self.ddf:
+            self.ddf.close()
         self.tree.clear_data()
         self.viewer.clear()

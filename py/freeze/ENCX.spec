@@ -13,7 +13,7 @@
 # - Uninstall PyQt and sip
 # - For QtWebEngine:
 #   . copy QtWebEngineProcess.exe in the root
-#   . copy in PySide2 both "resources" and "translations" folder
+#   . copy in PySide6 both "resources" and "translations" folder
 # - For PyProj:
 #   . copy Share folder
 
@@ -94,9 +94,9 @@ def collect_folder_data(folder: str, visit_sub_folders=True, include_py_files=Fa
 encx_data = collect_pkg_data('hyo2.encx')
 iso8211_data = collect_pkg_data('hyo2.iso8211')
 s57_data = collect_pkg_data('hyo2.s57')
-abc_data = collect_pkg_data('hyo2.abc')
+abc_data = collect_pkg_data('hyo2.abc2')
 proj4_data = collect_folder_data(folder=os.path.join("Library", "share"))
-pyside2_data = collect_pkg_data('PySide2')
+pyside2_data = collect_pkg_data('PySide6')
 
 icon_file = 'freeze\ENCX.ico'
 if is_darwin:

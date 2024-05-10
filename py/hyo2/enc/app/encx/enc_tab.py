@@ -1,4 +1,4 @@
-from PySide2 import QtWidgets, QtGui, QtCore
+from PySide6 import QtWidgets, QtGui, QtCore
 
 import logging
 logger = logging.getLogger(__name__)
@@ -54,7 +54,7 @@ class EncTab(QtWidgets.QMainWindow):
         self.viewer.setFont(font)
         self.viewer.setLineWrapMode(QtWidgets.QTextEdit.NoWrap)
         # set the tab size
-        self.viewer.setTabStopWidth(2 * metrics.width(' '))
+        self.viewer.setTabStopDistance(2 * metrics.horizontalAdvance(' '))
         vbox.addWidget(self.viewer)
         self.viewer.setReadOnly(True)
 

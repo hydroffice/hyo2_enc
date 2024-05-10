@@ -1,10 +1,11 @@
-from PySide2 import QtWidgets, QtGui, QtCore
-
 import logging
-logger = logging.getLogger(__name__)
 
-from hyo2.encx.s57features_tree import S57FeaturesTree
-from hyo2.s57.s57 import S57
+from PySide6 import QtWidgets, QtGui, QtCore
+from hyo2.enc.lib.s57.s57 import S57
+
+from hyo2.enc.app.encx.s57features_tree import S57FeaturesTree
+
+logger = logging.getLogger(__name__)
 
 
 class S57FeaturesTab(QtWidgets.QMainWindow):
@@ -45,7 +46,7 @@ class S57FeaturesTab(QtWidgets.QMainWindow):
         self.viewer.setFont(font)
         self.viewer.setLineWrapMode(QtWidgets.QTextEdit.NoWrap)
         # set the tab size
-        self.viewer.setTabStopWidth(2 * metrics.width(' '))
+        self.viewer.setTabStopDistance(2 * metrics.horizontalAdvance(' '))
         self.h_splitter.addWidget(self.viewer)
         self.viewer.setReadOnly(True)
 
