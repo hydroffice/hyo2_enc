@@ -5,7 +5,7 @@
 
 option(                 PROJECT_DEBUG_CMAKE "Debug the CMake files" ON )       # CMake file debugging
 include(                cmake/GenericFunctions.cmake )	                       # Add some generic useful functions
-cmake_minimum_required( VERSION 3.0.0 )
+cmake_minimum_required( VERSION 3.10.0 )
 DEBUG(                  ${CMAKE_CURRENT_LIST_LINE}                             "CMake version: ${CMAKE_VERSION}" )
 DEBUG(                  ${CMAKE_CURRENT_LIST_LINE}                             "CMake generator: ${CMAKE_GENERATOR}" )
 

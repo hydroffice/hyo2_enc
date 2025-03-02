@@ -24,7 +24,7 @@ if( PROJECT_MODE_VERBOSE )
     endif()
 endif()
 
-option(                 PROJECT_LEAKHUNTER "Build with leak hunter"		       ON )
+option(                 PROJECT_LEAKHUNTER "Build with leak hunter"		       OFF )
 DEBUG(                  ${CMAKE_CURRENT_LIST_LINE}                             "leakhunter: ${PROJECT_LEAKHUNTER}")
 if( PROJECT_LEAKHUNTER )
     if(MSVC)
