@@ -21,7 +21,7 @@ int main( int argc, char** argv )
 	VLDEnable();
 #endif
 
-	string output_enc = "C:/code/hyo/basics/enc/tests/created/test.000";
+	string output_enc = "C:/code/hyo2/hyo2_features/data/output/test.000";
 	S57 s57;
 
 	try
