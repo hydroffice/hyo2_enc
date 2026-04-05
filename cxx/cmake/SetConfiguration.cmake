@@ -35,6 +35,5 @@ endif()
 # Search for Boost
 find_package(Boost REQUIRED NO_MODULE)
 if(Boost_FOUND)
-    include_directories(${Boost_INCLUDE_DIR})
-	add_definitions(${Boost_DEFINITIONS})
+    include_directories(${Boost_INCLUDE_DIRS})
 endif()

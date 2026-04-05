@@ -4,53 +4,53 @@
 {
     "distutils": {
         "depends": [
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\dda.h",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\ddf.h",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\ddr.h",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\directory.h",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\dr.h",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\leader.h",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\uda.h",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\interface\\ddf_dumper.h",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\interface\\ddf_parser.h",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\interface\\structs.h",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\iso8211.h"
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\dda.h",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\ddf.h",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\ddr.h",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\directory.h",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\dr.h",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\leader.h",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\data\\uda.h",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\interface\\ddf_dumper.h",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\interface\\ddf_parser.h",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\interface\\structs.h",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include\\iso8211\\iso8211.h"
         ],
         "include_dirs": [
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\include",
-            "C:\\Users\\gmasetti\\AppData\\Local\\HyOc\\Pydro24_Dev\\envs\\pydro3_11\\Library\\include"
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\include",
+            "D:\\HyOc\\Pydro24_Dev\\envs\\pydro3_11\\Library\\include"
         ],
         "language": "c++",
-        "name": "hyo2.iso8211.iso8211",
+        "name": "hyo2.enc.lib.iso8211.iso8211",
         "sources": [
-            "hyo2/iso8211/iso8211.pyx",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\iso8211.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\dda.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\ddf.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\ddr.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\directory.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\dr.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\isodicts.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\leader.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\structs.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\uda.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\dda_dumper.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\dda_parser.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\ddf_dumper.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\ddf_parser.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\ddr_parser.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\directory_dumper.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\directory_parser.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\dr_parser.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\helper.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\leader_dumper.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\leader_parser.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\structs.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\uda_dumper.cpp",
-            "C:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\uda_parser.cpp"
+            "hyo2/enc/lib/iso8211/iso8211.pyx",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\iso8211.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\dda.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\ddf.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\ddr.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\directory.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\dr.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\isodicts.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\leader.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\structs.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\data\\uda.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\dda_dumper.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\dda_parser.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\ddf_dumper.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\ddf_parser.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\ddr_parser.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\directory_dumper.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\directory_parser.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\dr_parser.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\helper.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\leader_dumper.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\leader_parser.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\structs.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\uda_dumper.cpp",
+            "D:\\code\\hyo2\\hyo2_enc\\cxx\\src\\iso8211\\interface\\uda_parser.cpp"
         ]
     },
-    "module_name": "hyo2.iso8211.iso8211"
+    "module_name": "hyo2.enc.lib.iso8211.iso8211"
 }
 END: Cython Metadata */
 
@@ -1252,8 +1252,8 @@ static CYTHON_INLINE float __PYX_NAN() {
     #define __PYX_EXTERN_C extern "C++"
 #endif
 
-#define __PYX_HAVE__hyo2__iso8211__iso8211
-#define __PYX_HAVE_API__hyo2__iso8211__iso8211
+#define __PYX_HAVE__hyo2__enc__lib__iso8211__iso8211
+#define __PYX_HAVE_API__hyo2__enc__lib__iso8211__iso8211
 /* Early includes */
 #include <string.h>
 #include <string>
@@ -1523,7 +1523,7 @@ static const char *__pyx_filename;
 
 static const char *__pyx_f[] = {
   "<stringsource>",
-  "hyo2\\\\iso8211\\\\iso8211.pyx",
+  "hyo2\\\\enc\\\\lib\\\\iso8211\\\\iso8211.pyx",
 };
 /* #### Code section: utility_code_proto_before_types ### */
 /* ForceInitThreads.proto */
@@ -1536,142 +1536,142 @@ static const char *__pyx_f[] = {
 /* #### Code section: type_declarations ### */
 
 /*--- Type declarations ---*/
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader;
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory;
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda;
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda;
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr;
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr;
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf;
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index;
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211;
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader;
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory;
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda;
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda;
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr;
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr;
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf;
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index;
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211;
 
-/* "hyo2/iso8211/iso8211.pxd":5
+/* "hyo2/enc/lib/iso8211/iso8211.pxd":5
  * from .memory cimport shared_ptr
  * 
  * cdef class Leader:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_Leader] _p
  *     cdef clone(self, _Leader* ptr)
  */
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader {
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader {
   PyObject_HEAD
-  struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Leader *__pyx_vtab;
+  struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_vtab;
   std::tr1::shared_ptr<hyo::Leader>  _p;
 };
 
 
-/* "hyo2/iso8211/iso8211.pxd":9
+/* "hyo2/enc/lib/iso8211/iso8211.pxd":9
  *     cdef clone(self, _Leader* ptr)
  * 
  * cdef class Directory:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_Directory] _p
  *     cdef clone(self, _Directory* ptr)
  */
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory {
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory {
   PyObject_HEAD
-  struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Directory *__pyx_vtab;
+  struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_vtab;
   std::tr1::shared_ptr<hyo::Directory>  _p;
 };
 
 
-/* "hyo2/iso8211/iso8211.pxd":13
+/* "hyo2/enc/lib/iso8211/iso8211.pxd":13
  *     cdef clone(self, _Directory* ptr)
  * 
  * cdef class Uda:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_Uda] _p
  *     cdef clone(self, _Uda* ptr)
  */
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda {
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda {
   PyObject_HEAD
-  struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Uda *__pyx_vtab;
+  struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_vtab;
   std::tr1::shared_ptr<hyo::Uda>  _p;
 };
 
 
-/* "hyo2/iso8211/iso8211.pxd":17
+/* "hyo2/enc/lib/iso8211/iso8211.pxd":17
  *     cdef clone(self, _Uda* ptr)
  * 
  * cdef class Dda:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_Dda] _p
  *     cdef clone(self, _Dda* ptr)
  */
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda {
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda {
   PyObject_HEAD
-  struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dda *__pyx_vtab;
+  struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_vtab;
   std::tr1::shared_ptr<hyo::Dda>  _p;
 };
 
 
-/* "hyo2/iso8211/iso8211.pxd":21
+/* "hyo2/enc/lib/iso8211/iso8211.pxd":21
  *     cdef clone(self, _Dda* ptr)
  * 
  * cdef class Ddr:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_Ddr] _p
  *     cdef clone(self, _Ddr* ptr)
  */
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr {
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr {
   PyObject_HEAD
-  struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddr *__pyx_vtab;
+  struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_vtab;
   std::tr1::shared_ptr<hyo::Ddr>  _p;
 };
 
 
-/* "hyo2/iso8211/iso8211.pxd":25
+/* "hyo2/enc/lib/iso8211/iso8211.pxd":25
  *     cdef clone(self, _Ddr* ptr)
  * 
  * cdef class Dr:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_Dr] _p
  *     cdef clone(self, _Dr* ptr)
  */
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr {
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr {
   PyObject_HEAD
-  struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dr *__pyx_vtab;
+  struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_vtab;
   std::tr1::shared_ptr<hyo::Dr>  _p;
 };
 
 
-/* "hyo2/iso8211/iso8211.pxd":29
+/* "hyo2/enc/lib/iso8211/iso8211.pxd":29
  *     cdef clone(self, _Dr* ptr)
  * 
  * cdef class Ddf:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_Ddf] _p
  *     cdef clone(self, _Ddf* ptr)
  */
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf {
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf {
   PyObject_HEAD
-  struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddf *__pyx_vtab;
+  struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_vtab;
   std::tr1::shared_ptr<hyo::Ddf>  _p;
 };
 
 
-/* "hyo2/iso8211/iso8211.pxd":33
+/* "hyo2/enc/lib/iso8211/iso8211.pxd":33
  *     cdef clone(self, _Ddf* ptr)
  * 
  * cdef class Index:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_Index] _p
  *     cdef clone(self, _Index* ptr)
  */
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index {
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index {
   PyObject_HEAD
-  struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Index *__pyx_vtab;
+  struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_vtab;
   std::tr1::shared_ptr<hyo::Index>  _p;
 };
 
 
-/* "hyo2/iso8211/iso8211.pxd":37
+/* "hyo2/enc/lib/iso8211/iso8211.pxd":37
  *     cdef clone(self, _Index* ptr)
  * 
  * cdef class Iso8211:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_Iso8211] _p
  */
-struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 {
+struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 {
   PyObject_HEAD
   std::tr1::shared_ptr<hyo::Iso8211>  _p;
 };
 
 
 
-/* "hyo2/iso8211/iso8211.pyx":5
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":5
  * 
  * 
  * cdef class Leader:             # <<<<<<<<<<<<<<
@@ -1679,13 +1679,13 @@ struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 {
  *     def __cinit__(self):
  */
 
-struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Leader {
-  PyObject *(*clone)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *, hyo::Leader *);
+struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader {
+  PyObject *(*clone)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *, hyo::Leader *);
 };
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Leader *__pyx_vtabptr_4hyo2_7iso8211_7iso8211_Leader;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader;
 
 
-/* "hyo2/iso8211/iso8211.pyx":26
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":26
  * 
  * 
  * cdef class Directory:             # <<<<<<<<<<<<<<
@@ -1693,13 +1693,13 @@ static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Leader *__pyx_vtabptr_4hy
  *     def __cinit__(self):
  */
 
-struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Directory {
-  PyObject *(*clone)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *, hyo::Directory *);
+struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory {
+  PyObject *(*clone)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *, hyo::Directory *);
 };
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Directory *__pyx_vtabptr_4hyo2_7iso8211_7iso8211_Directory;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory;
 
 
-/* "hyo2/iso8211/iso8211.pyx":47
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":47
  * 
  * 
  * cdef class Uda:             # <<<<<<<<<<<<<<
@@ -1707,13 +1707,13 @@ static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Directory *__pyx_vtabptr_
  *     def __cinit__(self):
  */
 
-struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Uda {
-  PyObject *(*clone)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *, hyo::Uda *);
+struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda {
+  PyObject *(*clone)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *, hyo::Uda *);
 };
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Uda *__pyx_vtabptr_4hyo2_7iso8211_7iso8211_Uda;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda;
 
 
-/* "hyo2/iso8211/iso8211.pyx":68
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":68
  * 
  * 
  * cdef class Dda:             # <<<<<<<<<<<<<<
@@ -1721,13 +1721,13 @@ static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Uda *__pyx_vtabptr_4hyo2_
  *     def __cinit__(self):
  */
 
-struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dda {
-  PyObject *(*clone)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *, hyo::Dda *);
+struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda {
+  PyObject *(*clone)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *, hyo::Dda *);
 };
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dda *__pyx_vtabptr_4hyo2_7iso8211_7iso8211_Dda;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda;
 
 
-/* "hyo2/iso8211/iso8211.pyx":89
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":89
  * 
  * 
  * cdef class Ddr:             # <<<<<<<<<<<<<<
@@ -1735,13 +1735,13 @@ static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dda *__pyx_vtabptr_4hyo2_
  *     def __cinit__(self):
  */
 
-struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddr {
-  PyObject *(*clone)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *, hyo::Ddr *);
+struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr {
+  PyObject *(*clone)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *, hyo::Ddr *);
 };
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddr *__pyx_vtabptr_4hyo2_7iso8211_7iso8211_Ddr;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr;
 
 
-/* "hyo2/iso8211/iso8211.pyx":128
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":128
  * 
  * 
  * cdef class Dr:             # <<<<<<<<<<<<<<
@@ -1749,13 +1749,13 @@ static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddr *__pyx_vtabptr_4hyo2_
  *     def __cinit__(self):
  */
 
-struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dr {
-  PyObject *(*clone)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *, hyo::Dr *);
+struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr {
+  PyObject *(*clone)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *, hyo::Dr *);
 };
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dr *__pyx_vtabptr_4hyo2_7iso8211_7iso8211_Dr;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr;
 
 
-/* "hyo2/iso8211/iso8211.pyx":167
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":167
  * 
  * 
  * cdef class Ddf:             # <<<<<<<<<<<<<<
@@ -1763,13 +1763,13 @@ static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dr *__pyx_vtabptr_4hyo2_7
  *     def __cinit__(self):
  */
 
-struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddf {
-  PyObject *(*clone)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *, hyo::Ddf *);
+struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf {
+  PyObject *(*clone)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *, hyo::Ddf *);
 };
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddf *__pyx_vtabptr_4hyo2_7iso8211_7iso8211_Ddf;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf;
 
 
-/* "hyo2/iso8211/iso8211.pyx":203
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":203
  * 
  * 
  * cdef class Index:             # <<<<<<<<<<<<<<
@@ -1777,10 +1777,10 @@ static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddf *__pyx_vtabptr_4hyo2_
  *     def __cinit__(self):
  */
 
-struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Index {
-  PyObject *(*clone)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *, hyo::Index *);
+struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Index {
+  PyObject *(*clone)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *, hyo::Index *);
 };
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Index *__pyx_vtabptr_4hyo2_7iso8211_7iso8211_Index;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Index;
 /* #### Code section: utility_code_proto ### */
 
 /* --- Runtime support code (head) --- */
@@ -2517,14 +2517,14 @@ static int __Pyx_check_binary_version(unsigned long ct_version, unsigned long rt
 static int __Pyx_InitStrings(__Pyx_StringTabEntry *t);
 
 /* #### Code section: module_declarations ### */
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_6Leader_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self, hyo::Leader *__pyx_v_ptr); /* proto*/
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_9Directory_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self, hyo::Directory *__pyx_v_ptr); /* proto*/
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Uda_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self, hyo::Uda *__pyx_v_ptr); /* proto*/
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Dda_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self, hyo::Dda *__pyx_v_ptr); /* proto*/
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Ddr_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self, hyo::Ddr *__pyx_v_ptr); /* proto*/
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_2Dr_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self, hyo::Dr *__pyx_v_ptr); /* proto*/
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Ddf_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self, hyo::Ddf *__pyx_v_ptr); /* proto*/
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_5Index_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self, hyo::Index *__pyx_v_ptr); /* proto*/
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self, hyo::Leader *__pyx_v_ptr); /* proto*/
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self, hyo::Directory *__pyx_v_ptr); /* proto*/
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self, hyo::Uda *__pyx_v_ptr); /* proto*/
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self, hyo::Dda *__pyx_v_ptr); /* proto*/
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self, hyo::Ddr *__pyx_v_ptr); /* proto*/
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self, hyo::Dr *__pyx_v_ptr); /* proto*/
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self, hyo::Ddf *__pyx_v_ptr); /* proto*/
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self, hyo::Index *__pyx_v_ptr); /* proto*/
 
 /* Module declarations from "libc.string" */
 
@@ -2532,13 +2532,13 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_5Index_clone(struct __pyx_obj_4
 
 /* Module declarations from "libcpp.vector" */
 
-/* Module declarations from "hyo2.iso8211._iso8211" */
+/* Module declarations from "hyo2.enc.lib.iso8211._iso8211" */
 
 /* Module declarations from "libcpp" */
 
-/* Module declarations from "hyo2.iso8211.memory" */
+/* Module declarations from "hyo2.enc.lib.iso8211.memory" */
 
-/* Module declarations from "hyo2.iso8211.iso8211" */
+/* Module declarations from "hyo2.enc.lib.iso8211.iso8211" */
 static CYTHON_INLINE PyObject *__pyx_convert_PyObject_string_to_py_6libcpp_6string_std__in_string(std::string const &); /*proto*/
 static CYTHON_INLINE PyObject *__pyx_convert_PyUnicode_string_to_py_6libcpp_6string_std__in_string(std::string const &); /*proto*/
 static CYTHON_INLINE PyObject *__pyx_convert_PyStr_string_to_py_6libcpp_6string_std__in_string(std::string const &); /*proto*/
@@ -2547,11 +2547,11 @@ static CYTHON_INLINE PyObject *__pyx_convert_PyByteArray_string_to_py_6libcpp_6s
 static std::string __pyx_convert_string_from_py_6libcpp_6string_std__in_string(PyObject *); /*proto*/
 /* #### Code section: typeinfo ### */
 /* #### Code section: before_global_var ### */
-#define __Pyx_MODULE_NAME "hyo2.iso8211.iso8211"
-extern int __pyx_module_is_main_hyo2__iso8211__iso8211;
-int __pyx_module_is_main_hyo2__iso8211__iso8211 = 0;
+#define __Pyx_MODULE_NAME "hyo2.enc.lib.iso8211.iso8211"
+extern int __pyx_module_is_main_hyo2__enc__lib__iso8211__iso8211;
+int __pyx_module_is_main_hyo2__enc__lib__iso8211__iso8211 = 0;
 
-/* Implementation of "hyo2.iso8211.iso8211" */
+/* Implementation of "hyo2.enc.lib.iso8211.iso8211" */
 /* #### Code section: global_var ### */
 static PyObject *__pyx_builtin_TypeError;
 static PyObject *__pyx_builtin_enumerate;
@@ -2622,7 +2622,6 @@ static const char __pyx_k_Ddr___reduce_cython[] = "Ddr.__reduce_cython__";
 static const char __pyx_k_Uda___reduce_cython[] = "Uda.__reduce_cython__";
 static const char __pyx_k_set_output_filename[] = "set_output_filename";
 static const char __pyx_k_Dr___setstate_cython[] = "Dr.__setstate_cython__";
-static const char __pyx_k_hyo2_iso8211_iso8211[] = "hyo2.iso8211.iso8211";
 static const char __pyx_k_Dda___setstate_cython[] = "Dda.__setstate_cython__";
 static const char __pyx_k_Ddf___setstate_cython[] = "Ddf.__setstate_cython__";
 static const char __pyx_k_Ddr___setstate_cython[] = "Ddr.__setstate_cython__";
@@ -2635,102 +2634,103 @@ static const char __pyx_k_Index___setstate_cython[] = "Index.__setstate_cython__
 static const char __pyx_k_Iso8211___reduce_cython[] = "Iso8211.__reduce_cython__";
 static const char __pyx_k_Iso8211_output_filename[] = "Iso8211.output_filename";
 static const char __pyx_k_Leader___setstate_cython[] = "Leader.__setstate_cython__";
-static const char __pyx_k_hyo2_iso8211_iso8211_pyx[] = "hyo2\\iso8211\\iso8211.pyx";
 static const char __pyx_k_Directory___reduce_cython[] = "Directory.__reduce_cython__";
 static const char __pyx_k_Iso8211___setstate_cython[] = "Iso8211.__setstate_cython__";
 static const char __pyx_k_Iso8211_set_input_filename[] = "Iso8211.set_input_filename";
 static const char __pyx_k_Directory___setstate_cython[] = "Directory.__setstate_cython__";
 static const char __pyx_k_Iso8211_set_output_filename[] = "Iso8211.set_output_filename";
+static const char __pyx_k_hyo2_enc_lib_iso8211_iso8211[] = "hyo2.enc.lib.iso8211.iso8211";
+static const char __pyx_k_hyo2_enc_lib_iso8211_iso8211_pyx[] = "hyo2\\enc\\lib\\iso8211\\iso8211.pyx";
 static const char __pyx_k_no_default___reduce___due_to_non[] = "no default __reduce__ due to non-trivial __cinit__";
 /* #### Code section: decls ### */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self, int __pyx_v_value); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self, struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_ldr); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self, int __pyx_v_value); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self, int __pyx_v_value); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self, int __pyx_v_value); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self, int __pyx_v_value); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6leader___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_9directory___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_3dda___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self, int __pyx_v_value); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6leader___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_9directory___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_3uda___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self, int __pyx_v_value); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3ddr___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_5Index___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2id___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_3idx___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6offset___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_7rec_len___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_4__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_2set_input_filename(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_filename); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_4input_filename(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_6set_output_filename(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_filename); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_8output_filename(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_10set_input_blob(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_blob); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_12read(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_14write(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_16blob_size(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_18__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_20__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_22__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Leader(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Directory(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Uda(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Dda(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Ddr(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Dr(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Ddf(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Index(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Iso8211(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self, int __pyx_v_value); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self, struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_ldr); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self, int __pyx_v_value); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self, int __pyx_v_value); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self, int __pyx_v_value); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self, int __pyx_v_value); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_6leader___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9directory___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3dda___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self, int __pyx_v_value); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_6leader___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9directory___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3uda___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self, int __pyx_v_value); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3ddr___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_2id___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_3idx___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_6offset___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7rec_len___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_2__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_4__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_6__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13input_indices___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_2set_input_filename(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_filename); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_4input_filename(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_6set_output_filename(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_filename); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_8output_filename(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_10set_input_blob(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_blob); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_12read(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_14write(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_16blob_size(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_18__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_20__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_22__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Index(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
 /* #### Code section: late_includes ### */
 /* #### Code section: module_state ### */
 typedef struct {
@@ -2771,25 +2771,25 @@ typedef struct {
   #if CYTHON_USE_MODULE_STATE
   #endif
   #if CYTHON_USE_MODULE_STATE
-  PyObject *__pyx_type_4hyo2_7iso8211_7iso8211_Leader;
-  PyObject *__pyx_type_4hyo2_7iso8211_7iso8211_Directory;
-  PyObject *__pyx_type_4hyo2_7iso8211_7iso8211_Uda;
-  PyObject *__pyx_type_4hyo2_7iso8211_7iso8211_Dda;
-  PyObject *__pyx_type_4hyo2_7iso8211_7iso8211_Ddr;
-  PyObject *__pyx_type_4hyo2_7iso8211_7iso8211_Dr;
-  PyObject *__pyx_type_4hyo2_7iso8211_7iso8211_Ddf;
-  PyObject *__pyx_type_4hyo2_7iso8211_7iso8211_Index;
-  PyObject *__pyx_type_4hyo2_7iso8211_7iso8211_Iso8211;
+  PyObject *__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader;
+  PyObject *__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory;
+  PyObject *__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda;
+  PyObject *__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda;
+  PyObject *__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr;
+  PyObject *__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr;
+  PyObject *__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf;
+  PyObject *__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index;
+  PyObject *__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211;
   #endif
-  PyTypeObject *__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader;
-  PyTypeObject *__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory;
-  PyTypeObject *__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda;
-  PyTypeObject *__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda;
-  PyTypeObject *__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr;
-  PyTypeObject *__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr;
-  PyTypeObject *__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf;
-  PyTypeObject *__pyx_ptype_4hyo2_7iso8211_7iso8211_Index;
-  PyTypeObject *__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211;
+  PyTypeObject *__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader;
+  PyTypeObject *__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory;
+  PyTypeObject *__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda;
+  PyTypeObject *__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda;
+  PyTypeObject *__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr;
+  PyTypeObject *__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr;
+  PyTypeObject *__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf;
+  PyTypeObject *__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index;
+  PyTypeObject *__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211;
   PyObject *__pyx_kp_u_;
   PyObject *__pyx_kp_u_03d;
   PyObject *__pyx_n_s_Dda;
@@ -2849,8 +2849,8 @@ typedef struct {
   PyObject *__pyx_n_s_filename;
   PyObject *__pyx_kp_u_gc;
   PyObject *__pyx_n_s_getstate;
-  PyObject *__pyx_n_s_hyo2_iso8211_iso8211;
-  PyObject *__pyx_kp_s_hyo2_iso8211_iso8211_pyx;
+  PyObject *__pyx_n_s_hyo2_enc_lib_iso8211_iso8211;
+  PyObject *__pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx;
   PyObject *__pyx_n_s_input_filename;
   PyObject *__pyx_n_s_input_indices;
   PyObject *__pyx_n_s_is_coroutine;
@@ -2958,24 +2958,24 @@ static int __pyx_m_clear(PyObject *m) {
   #ifdef __Pyx_FusedFunction_USED
   Py_CLEAR(clear_module_state->__pyx_FusedFunctionType);
   #endif
-  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader);
-  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Leader);
-  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory);
-  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Directory);
-  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda);
-  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Uda);
-  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda);
-  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Dda);
-  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr);
-  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Ddr);
-  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr);
-  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Dr);
-  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf);
-  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Ddf);
-  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Index);
-  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Index);
-  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211);
-  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Iso8211);
+  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader);
+  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader);
+  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory);
+  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory);
+  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda);
+  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda);
+  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda);
+  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda);
+  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr);
+  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr);
+  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr);
+  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr);
+  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf);
+  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf);
+  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index);
+  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index);
+  Py_CLEAR(clear_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
+  Py_CLEAR(clear_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
   Py_CLEAR(clear_module_state->__pyx_kp_u_);
   Py_CLEAR(clear_module_state->__pyx_kp_u_03d);
   Py_CLEAR(clear_module_state->__pyx_n_s_Dda);
@@ -3035,8 +3035,8 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_n_s_filename);
   Py_CLEAR(clear_module_state->__pyx_kp_u_gc);
   Py_CLEAR(clear_module_state->__pyx_n_s_getstate);
-  Py_CLEAR(clear_module_state->__pyx_n_s_hyo2_iso8211_iso8211);
-  Py_CLEAR(clear_module_state->__pyx_kp_s_hyo2_iso8211_iso8211_pyx);
+  Py_CLEAR(clear_module_state->__pyx_n_s_hyo2_enc_lib_iso8211_iso8211);
+  Py_CLEAR(clear_module_state->__pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx);
   Py_CLEAR(clear_module_state->__pyx_n_s_input_filename);
   Py_CLEAR(clear_module_state->__pyx_n_s_input_indices);
   Py_CLEAR(clear_module_state->__pyx_n_s_is_coroutine);
@@ -3122,24 +3122,24 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   #ifdef __Pyx_FusedFunction_USED
   Py_VISIT(traverse_module_state->__pyx_FusedFunctionType);
   #endif
-  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader);
-  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Leader);
-  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory);
-  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Directory);
-  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda);
-  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Uda);
-  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda);
-  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Dda);
-  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr);
-  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Ddr);
-  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr);
-  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Dr);
-  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf);
-  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Ddf);
-  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Index);
-  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Index);
-  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211);
-  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_7iso8211_7iso8211_Iso8211);
+  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader);
+  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader);
+  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory);
+  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory);
+  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda);
+  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda);
+  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda);
+  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda);
+  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr);
+  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr);
+  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr);
+  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr);
+  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf);
+  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf);
+  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index);
+  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index);
+  Py_VISIT(traverse_module_state->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
+  Py_VISIT(traverse_module_state->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
   Py_VISIT(traverse_module_state->__pyx_kp_u_);
   Py_VISIT(traverse_module_state->__pyx_kp_u_03d);
   Py_VISIT(traverse_module_state->__pyx_n_s_Dda);
@@ -3199,8 +3199,8 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_n_s_filename);
   Py_VISIT(traverse_module_state->__pyx_kp_u_gc);
   Py_VISIT(traverse_module_state->__pyx_n_s_getstate);
-  Py_VISIT(traverse_module_state->__pyx_n_s_hyo2_iso8211_iso8211);
-  Py_VISIT(traverse_module_state->__pyx_kp_s_hyo2_iso8211_iso8211_pyx);
+  Py_VISIT(traverse_module_state->__pyx_n_s_hyo2_enc_lib_iso8211_iso8211);
+  Py_VISIT(traverse_module_state->__pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx);
   Py_VISIT(traverse_module_state->__pyx_n_s_input_filename);
   Py_VISIT(traverse_module_state->__pyx_n_s_input_indices);
   Py_VISIT(traverse_module_state->__pyx_n_s_is_coroutine);
@@ -3307,25 +3307,25 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #if CYTHON_USE_MODULE_STATE
 #endif
 #if CYTHON_USE_MODULE_STATE
-#define __pyx_type_4hyo2_7iso8211_7iso8211_Leader __pyx_mstate_global->__pyx_type_4hyo2_7iso8211_7iso8211_Leader
-#define __pyx_type_4hyo2_7iso8211_7iso8211_Directory __pyx_mstate_global->__pyx_type_4hyo2_7iso8211_7iso8211_Directory
-#define __pyx_type_4hyo2_7iso8211_7iso8211_Uda __pyx_mstate_global->__pyx_type_4hyo2_7iso8211_7iso8211_Uda
-#define __pyx_type_4hyo2_7iso8211_7iso8211_Dda __pyx_mstate_global->__pyx_type_4hyo2_7iso8211_7iso8211_Dda
-#define __pyx_type_4hyo2_7iso8211_7iso8211_Ddr __pyx_mstate_global->__pyx_type_4hyo2_7iso8211_7iso8211_Ddr
-#define __pyx_type_4hyo2_7iso8211_7iso8211_Dr __pyx_mstate_global->__pyx_type_4hyo2_7iso8211_7iso8211_Dr
-#define __pyx_type_4hyo2_7iso8211_7iso8211_Ddf __pyx_mstate_global->__pyx_type_4hyo2_7iso8211_7iso8211_Ddf
-#define __pyx_type_4hyo2_7iso8211_7iso8211_Index __pyx_mstate_global->__pyx_type_4hyo2_7iso8211_7iso8211_Index
-#define __pyx_type_4hyo2_7iso8211_7iso8211_Iso8211 __pyx_mstate_global->__pyx_type_4hyo2_7iso8211_7iso8211_Iso8211
+#define __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader __pyx_mstate_global->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader
+#define __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory __pyx_mstate_global->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory
+#define __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda __pyx_mstate_global->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda
+#define __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda __pyx_mstate_global->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda
+#define __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr __pyx_mstate_global->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr
+#define __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr __pyx_mstate_global->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr
+#define __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf __pyx_mstate_global->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf
+#define __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index __pyx_mstate_global->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index
+#define __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 __pyx_mstate_global->__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211
 #endif
-#define __pyx_ptype_4hyo2_7iso8211_7iso8211_Leader __pyx_mstate_global->__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader
-#define __pyx_ptype_4hyo2_7iso8211_7iso8211_Directory __pyx_mstate_global->__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory
-#define __pyx_ptype_4hyo2_7iso8211_7iso8211_Uda __pyx_mstate_global->__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda
-#define __pyx_ptype_4hyo2_7iso8211_7iso8211_Dda __pyx_mstate_global->__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda
-#define __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr __pyx_mstate_global->__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr
-#define __pyx_ptype_4hyo2_7iso8211_7iso8211_Dr __pyx_mstate_global->__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr
-#define __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf __pyx_mstate_global->__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf
-#define __pyx_ptype_4hyo2_7iso8211_7iso8211_Index __pyx_mstate_global->__pyx_ptype_4hyo2_7iso8211_7iso8211_Index
-#define __pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211 __pyx_mstate_global->__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211
+#define __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader __pyx_mstate_global->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader
+#define __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory __pyx_mstate_global->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory
+#define __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda __pyx_mstate_global->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda
+#define __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda __pyx_mstate_global->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda
+#define __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr __pyx_mstate_global->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr
+#define __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr __pyx_mstate_global->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr
+#define __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf __pyx_mstate_global->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf
+#define __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index __pyx_mstate_global->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index
+#define __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 __pyx_mstate_global->__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211
 #define __pyx_kp_u_ __pyx_mstate_global->__pyx_kp_u_
 #define __pyx_kp_u_03d __pyx_mstate_global->__pyx_kp_u_03d
 #define __pyx_n_s_Dda __pyx_mstate_global->__pyx_n_s_Dda
@@ -3385,8 +3385,8 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_n_s_filename __pyx_mstate_global->__pyx_n_s_filename
 #define __pyx_kp_u_gc __pyx_mstate_global->__pyx_kp_u_gc
 #define __pyx_n_s_getstate __pyx_mstate_global->__pyx_n_s_getstate
-#define __pyx_n_s_hyo2_iso8211_iso8211 __pyx_mstate_global->__pyx_n_s_hyo2_iso8211_iso8211
-#define __pyx_kp_s_hyo2_iso8211_iso8211_pyx __pyx_mstate_global->__pyx_kp_s_hyo2_iso8211_iso8211_pyx
+#define __pyx_n_s_hyo2_enc_lib_iso8211_iso8211 __pyx_mstate_global->__pyx_n_s_hyo2_enc_lib_iso8211_iso8211
+#define __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx __pyx_mstate_global->__pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx
 #define __pyx_n_s_input_filename __pyx_mstate_global->__pyx_n_s_input_filename
 #define __pyx_n_s_input_indices __pyx_mstate_global->__pyx_n_s_input_indices
 #define __pyx_n_s_is_coroutine __pyx_mstate_global->__pyx_n_s_is_coroutine
@@ -3772,7 +3772,7 @@ static std::string __pyx_convert_string_from_py_6libcpp_6string_std__in_string(P
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":7
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":7
  * cdef class Leader:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -3781,8 +3781,8 @@ static std::string __pyx_convert_string_from_py_6libcpp_6string_std__in_string(P
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_r;
@@ -3797,17 +3797,17 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_1__cinit__(PyObject *__pyx_v
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 0, 0, __pyx_nargs); return -1;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_VARARGS(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__cinit__", 0))) return -1;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader___cinit__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader___cinit__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":8
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":8
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _Leader())             # <<<<<<<<<<<<<<
@@ -3816,7 +3816,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader___cinit__(struct __pyx_obj_4
  */
   __pyx_v_self->_p.reset(new hyo::Leader());
 
-  /* "hyo2/iso8211/iso8211.pyx":7
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":7
  * cdef class Leader:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -3829,7 +3829,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader___cinit__(struct __pyx_obj_4
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":10
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":10
  *         self._p.reset(new _Leader())
  * 
  *     cdef clone(self, _Leader* ptr):             # <<<<<<<<<<<<<<
@@ -3837,12 +3837,12 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader___cinit__(struct __pyx_obj_4
  * 
  */
 
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_6Leader_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self, hyo::Leader *__pyx_v_ptr) {
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self, hyo::Leader *__pyx_v_ptr) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":11
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":11
  * 
  *     cdef clone(self, _Leader* ptr):
  *         self._p.reset(new _Leader(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -3851,7 +3851,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_6Leader_clone(struct __pyx_obj_
  */
   __pyx_v_self->_p.reset(new hyo::Leader((*__pyx_v_ptr)));
 
-  /* "hyo2/iso8211/iso8211.pyx":10
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":10
  *         self._p.reset(new _Leader())
  * 
  *     cdef clone(self, _Leader* ptr):             # <<<<<<<<<<<<<<
@@ -3866,7 +3866,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_6Leader_clone(struct __pyx_obj_
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":13
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":13
  *         self._p.reset(new _Leader(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -3875,15 +3875,15 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_6Leader_clone(struct __pyx_obj_
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_3validate(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_6Leader_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_3validate(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -3908,14 +3908,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("validate", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "validate", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_2validate(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_2validate(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -3923,7 +3923,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_2validate(struct __pyx
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":14
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":14
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -3937,7 +3937,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_2validate(struct __pyx
     __PYX_ERR(1, 14, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":13
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":13
  *         self._p.reset(new _Leader(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -3949,7 +3949,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_2validate(struct __pyx
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Leader.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Leader.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -3957,7 +3957,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_2validate(struct __pyx
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":17
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":17
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -3966,21 +3966,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_2validate(struct __pyx
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -3989,7 +3989,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid___get__(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":18
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":18
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -4003,7 +4003,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid___get__(stru
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":17
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":17
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -4014,7 +4014,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid___get__(stru
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Leader.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Leader.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -4022,7 +4022,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid___get__(stru
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":19
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":19
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -4031,8 +4031,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid___get__(stru
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
   int __pyx_v_value;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_lineno = 0;
@@ -4047,21 +4047,21 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_3__set__(PyObject 
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Leader.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Leader.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return -1;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_2__set__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)__pyx_v_self), ((int)__pyx_v_value));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid_2__set__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)__pyx_v_self), ((int)__pyx_v_value));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self, int __pyx_v_value) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":20
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":20
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -4070,7 +4070,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_2__set__(struct __
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/iso8211/iso8211.pyx":19
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":19
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -4083,7 +4083,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_2__set__(struct __
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":22
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":22
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -4092,21 +4092,21 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_2__set__(struct __
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_5__str__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_5__str__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_5__str__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_5__str__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__str__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_4__str__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_4__str__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   std::string __pyx_t_1;
@@ -4116,7 +4116,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_4__str__(struct __pyx_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":23
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":23
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -4136,7 +4136,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_4__str__(struct __pyx_
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":22
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":22
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -4147,7 +4147,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_4__str__(struct __pyx_
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_2);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Leader.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Leader.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -4162,15 +4162,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_4__str__(struct __pyx_
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_6Leader_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -4195,14 +4195,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__reduce_cython__", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__reduce_cython__", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_6__reduce_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_6__reduce_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -4227,7 +4227,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_6__reduce_cython__(CYT
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Leader.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Leader.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
@@ -4242,15 +4242,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_6__reduce_cython__(CYT
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_6Leader_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -4320,11 +4320,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Leader.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Leader.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8__setstate_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)__pyx_v_self), __pyx_v___pyx_state);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8__setstate_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)__pyx_v_self), __pyx_v___pyx_state);
 
   /* function exit code */
   {
@@ -4337,7 +4337,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -4362,14 +4362,14 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8__setstate_cython__(C
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Leader.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Leader.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":28
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":28
  * cdef class Directory:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -4378,8 +4378,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_6Leader_8__setstate_cython__(C
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_r;
@@ -4394,17 +4394,17 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_1__cinit__(PyObject *__py
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 0, 0, __pyx_nargs); return -1;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_VARARGS(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__cinit__", 0))) return -1;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory___cinit__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory___cinit__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":29
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":29
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _Directory())             # <<<<<<<<<<<<<<
@@ -4413,7 +4413,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory___cinit__(struct __pyx_ob
  */
   __pyx_v_self->_p.reset(new hyo::Directory());
 
-  /* "hyo2/iso8211/iso8211.pyx":28
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":28
  * cdef class Directory:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -4426,7 +4426,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory___cinit__(struct __pyx_ob
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":31
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":31
  *         self._p.reset(new _Directory())
  * 
  *     cdef clone(self, _Directory* ptr):             # <<<<<<<<<<<<<<
@@ -4434,12 +4434,12 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory___cinit__(struct __pyx_ob
  * 
  */
 
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_9Directory_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self, hyo::Directory *__pyx_v_ptr) {
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self, hyo::Directory *__pyx_v_ptr) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":32
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":32
  * 
  *     cdef clone(self, _Directory* ptr):
  *         self._p.reset(new _Directory(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -4448,7 +4448,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_9Directory_clone(struct __pyx_o
  */
   __pyx_v_self->_p.reset(new hyo::Directory((*__pyx_v_ptr)));
 
-  /* "hyo2/iso8211/iso8211.pyx":31
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":31
  *         self._p.reset(new _Directory())
  * 
  *     cdef clone(self, _Directory* ptr):             # <<<<<<<<<<<<<<
@@ -4463,7 +4463,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_9Directory_clone(struct __pyx_o
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":34
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":34
  *         self._p.reset(new _Directory(deref(ptr)))
  * 
  *     def validate(self, Leader ldr):             # <<<<<<<<<<<<<<
@@ -4472,22 +4472,22 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_9Directory_clone(struct __pyx_o
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_3validate(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_9Directory_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_3validate(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_ldr = 0;
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_ldr = 0;
   #if !CYTHON_METH_FASTCALL
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   #endif
@@ -4536,7 +4536,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
     } else {
       values[0] = __Pyx_Arg_FASTCALL(__pyx_args, 0);
     }
-    __pyx_v_ldr = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)values[0]);
+    __pyx_v_ldr = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)values[0]);
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
@@ -4550,12 +4550,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Directory.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Directory.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_ldr), __pyx_ptype_4hyo2_7iso8211_7iso8211_Leader, 1, "ldr", 0))) __PYX_ERR(1, 34, __pyx_L1_error)
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_2validate(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *)__pyx_v_self), __pyx_v_ldr);
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_ldr), __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader, 1, "ldr", 0))) __PYX_ERR(1, 34, __pyx_L1_error)
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_2validate(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)__pyx_v_self), __pyx_v_ldr);
 
   /* function exit code */
   goto __pyx_L0;
@@ -4572,7 +4572,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self, struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_ldr) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self, struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_ldr) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -4580,7 +4580,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_2validate(struct __
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":35
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":35
  * 
  *     def validate(self, Leader ldr):
  *         deref(self._p).validate(deref(ldr._p))             # <<<<<<<<<<<<<<
@@ -4594,7 +4594,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_2validate(struct __
     __PYX_ERR(1, 35, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":34
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":34
  *         self._p.reset(new _Directory(deref(ptr)))
  * 
  *     def validate(self, Leader ldr):             # <<<<<<<<<<<<<<
@@ -4606,7 +4606,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_2validate(struct __
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Directory.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Directory.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -4614,7 +4614,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_2validate(struct __
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":38
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":38
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -4623,21 +4623,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_2validate(struct __
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -4646,7 +4646,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid___get__(s
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":39
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":39
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -4660,7 +4660,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid___get__(s
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":38
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":38
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -4671,7 +4671,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid___get__(s
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Directory.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Directory.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -4679,7 +4679,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid___get__(s
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":40
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":40
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -4688,8 +4688,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid___get__(s
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
   int __pyx_v_value;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_lineno = 0;
@@ -4704,21 +4704,21 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_3__set__(PyObje
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Directory.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Directory.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return -1;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_2__set__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *)__pyx_v_self), ((int)__pyx_v_value));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid_2__set__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)__pyx_v_self), ((int)__pyx_v_value));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self, int __pyx_v_value) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":41
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":41
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -4727,7 +4727,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_2__set__(struct
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/iso8211/iso8211.pyx":40
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":40
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -4740,7 +4740,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_2__set__(struct
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":43
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":43
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -4749,21 +4749,21 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_2__set__(struct
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_5__str__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_5__str__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_5__str__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_5__str__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__str__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_4__str__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_4__str__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   std::string __pyx_t_1;
@@ -4773,7 +4773,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_4__str__(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":44
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":44
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -4793,7 +4793,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_4__str__(struct __p
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":43
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":43
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -4804,7 +4804,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_4__str__(struct __p
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_2);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Directory.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Directory.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -4819,15 +4819,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_4__str__(struct __p
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_9Directory_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -4852,14 +4852,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__reduce_cython__", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__reduce_cython__", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_6__reduce_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_6__reduce_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -4884,7 +4884,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_6__reduce_cython__(
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Directory.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Directory.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
@@ -4899,15 +4899,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_6__reduce_cython__(
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_9Directory_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -4977,11 +4977,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Directory.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Directory.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8__setstate_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *)__pyx_v_self), __pyx_v___pyx_state);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8__setstate_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)__pyx_v_self), __pyx_v___pyx_state);
 
   /* function exit code */
   {
@@ -4994,7 +4994,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -5019,14 +5019,14 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8__setstate_cython_
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Directory.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Directory.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":49
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":49
  * cdef class Uda:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -5035,8 +5035,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_9Directory_8__setstate_cython_
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_r;
@@ -5051,17 +5051,17 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_1__cinit__(PyObject *__pyx_v_se
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 0, 0, __pyx_nargs); return -1;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_VARARGS(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__cinit__", 0))) return -1;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda___cinit__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda___cinit__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":50
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":50
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _Uda())             # <<<<<<<<<<<<<<
@@ -5070,7 +5070,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda___cinit__(struct __pyx_obj_4hyo
  */
   __pyx_v_self->_p.reset(new hyo::Uda());
 
-  /* "hyo2/iso8211/iso8211.pyx":49
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":49
  * cdef class Uda:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -5083,7 +5083,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda___cinit__(struct __pyx_obj_4hyo
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":52
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":52
  *         self._p.reset(new _Uda())
  * 
  *     cdef clone(self, _Uda* ptr):             # <<<<<<<<<<<<<<
@@ -5091,12 +5091,12 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda___cinit__(struct __pyx_obj_4hyo
  * 
  */
 
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Uda_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self, hyo::Uda *__pyx_v_ptr) {
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self, hyo::Uda *__pyx_v_ptr) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":53
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":53
  * 
  *     cdef clone(self, _Uda* ptr):
  *         self._p.reset(new _Uda(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -5105,7 +5105,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Uda_clone(struct __pyx_obj_4hy
  */
   __pyx_v_self->_p.reset(new hyo::Uda((*__pyx_v_ptr)));
 
-  /* "hyo2/iso8211/iso8211.pyx":52
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":52
  *         self._p.reset(new _Uda())
  * 
  *     cdef clone(self, _Uda* ptr):             # <<<<<<<<<<<<<<
@@ -5120,7 +5120,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Uda_clone(struct __pyx_obj_4hy
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":55
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":55
  *         self._p.reset(new _Uda(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -5129,15 +5129,15 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Uda_clone(struct __pyx_obj_4hy
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_3validate(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Uda_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_3validate(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -5162,14 +5162,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("validate", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "validate", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_2validate(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_2validate(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -5177,7 +5177,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_2validate(struct __pyx_ob
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":56
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":56
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -5191,7 +5191,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_2validate(struct __pyx_ob
     __PYX_ERR(1, 56, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":55
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":55
  *         self._p.reset(new _Uda(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -5203,7 +5203,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_2validate(struct __pyx_ob
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Uda.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Uda.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -5211,7 +5211,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_2validate(struct __pyx_ob
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":59
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":59
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -5220,21 +5220,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_2validate(struct __pyx_ob
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -5243,7 +5243,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid___get__(struct 
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":60
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":60
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -5257,7 +5257,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid___get__(struct 
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":59
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":59
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -5268,7 +5268,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid___get__(struct 
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Uda.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Uda.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -5276,7 +5276,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid___get__(struct 
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":61
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":61
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -5285,8 +5285,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid___get__(struct 
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
   int __pyx_v_value;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_lineno = 0;
@@ -5301,21 +5301,21 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_3__set__(PyObject *__
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Uda.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Uda.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return -1;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_2__set__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *)__pyx_v_self), ((int)__pyx_v_value));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid_2__set__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *)__pyx_v_self), ((int)__pyx_v_value));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self, int __pyx_v_value) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":62
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":62
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -5324,7 +5324,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_2__set__(struct __pyx
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/iso8211/iso8211.pyx":61
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":61
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -5337,7 +5337,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_2__set__(struct __pyx
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":64
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":64
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -5346,21 +5346,21 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_2__set__(struct __pyx
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_5__str__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_5__str__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_5__str__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_5__str__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__str__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_4__str__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_4__str__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   std::string __pyx_t_1;
@@ -5370,7 +5370,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_4__str__(struct __pyx_obj
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":65
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":65
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -5390,7 +5390,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_4__str__(struct __pyx_obj
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":64
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":64
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -5401,7 +5401,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_4__str__(struct __pyx_obj
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_2);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Uda.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Uda.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -5416,15 +5416,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_4__str__(struct __pyx_obj
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Uda_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -5449,14 +5449,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__reduce_cython__", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__reduce_cython__", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_6__reduce_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_6__reduce_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -5481,7 +5481,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_6__reduce_cython__(CYTHON
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Uda.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Uda.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
@@ -5496,15 +5496,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_6__reduce_cython__(CYTHON
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Uda_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -5574,11 +5574,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Uda.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Uda.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8__setstate_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *)__pyx_v_self), __pyx_v___pyx_state);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8__setstate_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *)__pyx_v_self), __pyx_v___pyx_state);
 
   /* function exit code */
   {
@@ -5591,7 +5591,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -5616,14 +5616,14 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8__setstate_cython__(CYTH
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Uda.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Uda.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":70
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":70
  * cdef class Dda:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -5632,8 +5632,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Uda_8__setstate_cython__(CYTH
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_r;
@@ -5648,17 +5648,17 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_1__cinit__(PyObject *__pyx_v_se
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 0, 0, __pyx_nargs); return -1;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_VARARGS(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__cinit__", 0))) return -1;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda___cinit__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda___cinit__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":71
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":71
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _Dda())             # <<<<<<<<<<<<<<
@@ -5667,7 +5667,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda___cinit__(struct __pyx_obj_4hyo
  */
   __pyx_v_self->_p.reset(new hyo::Dda());
 
-  /* "hyo2/iso8211/iso8211.pyx":70
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":70
  * cdef class Dda:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -5680,7 +5680,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda___cinit__(struct __pyx_obj_4hyo
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":73
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":73
  *         self._p.reset(new _Dda())
  * 
  *     cdef clone(self, _Dda* ptr):             # <<<<<<<<<<<<<<
@@ -5688,12 +5688,12 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda___cinit__(struct __pyx_obj_4hyo
  * 
  */
 
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Dda_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self, hyo::Dda *__pyx_v_ptr) {
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self, hyo::Dda *__pyx_v_ptr) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":74
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":74
  * 
  *     cdef clone(self, _Dda* ptr):
  *         self._p.reset(new _Dda(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -5702,7 +5702,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Dda_clone(struct __pyx_obj_4hy
  */
   __pyx_v_self->_p.reset(new hyo::Dda((*__pyx_v_ptr)));
 
-  /* "hyo2/iso8211/iso8211.pyx":73
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":73
  *         self._p.reset(new _Dda())
  * 
  *     cdef clone(self, _Dda* ptr):             # <<<<<<<<<<<<<<
@@ -5717,7 +5717,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Dda_clone(struct __pyx_obj_4hy
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":76
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":76
  *         self._p.reset(new _Dda(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -5726,15 +5726,15 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Dda_clone(struct __pyx_obj_4hy
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_3validate(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Dda_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_3validate(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -5759,14 +5759,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("validate", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "validate", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_2validate(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_2validate(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -5774,7 +5774,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_2validate(struct __pyx_ob
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":77
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":77
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -5788,7 +5788,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_2validate(struct __pyx_ob
     __PYX_ERR(1, 77, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":76
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":76
  *         self._p.reset(new _Dda(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -5800,7 +5800,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_2validate(struct __pyx_ob
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dda.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dda.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -5808,7 +5808,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_2validate(struct __pyx_ob
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":80
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":80
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -5817,21 +5817,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_2validate(struct __pyx_ob
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -5840,7 +5840,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid___get__(struct 
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":81
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":81
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -5854,7 +5854,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid___get__(struct 
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":80
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":80
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -5865,7 +5865,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid___get__(struct 
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dda.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dda.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -5873,7 +5873,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid___get__(struct 
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":82
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":82
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -5882,8 +5882,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid___get__(struct 
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
   int __pyx_v_value;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_lineno = 0;
@@ -5898,21 +5898,21 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_3__set__(PyObject *__
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dda.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dda.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return -1;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_2__set__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *)__pyx_v_self), ((int)__pyx_v_value));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid_2__set__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *)__pyx_v_self), ((int)__pyx_v_value));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self, int __pyx_v_value) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":83
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":83
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -5921,7 +5921,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_2__set__(struct __pyx
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/iso8211/iso8211.pyx":82
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":82
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -5934,7 +5934,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_2__set__(struct __pyx
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":85
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":85
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -5943,21 +5943,21 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_2__set__(struct __pyx
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_5__str__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_5__str__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_5__str__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_5__str__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__str__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_4__str__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_4__str__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   std::string __pyx_t_1;
@@ -5967,7 +5967,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_4__str__(struct __pyx_obj
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":86
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":86
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -5987,7 +5987,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_4__str__(struct __pyx_obj
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":85
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":85
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -5998,7 +5998,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_4__str__(struct __pyx_obj
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_2);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dda.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dda.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -6013,15 +6013,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_4__str__(struct __pyx_obj
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Dda_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -6046,14 +6046,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__reduce_cython__", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__reduce_cython__", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_6__reduce_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_6__reduce_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -6078,7 +6078,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_6__reduce_cython__(CYTHON
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dda.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dda.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
@@ -6093,15 +6093,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_6__reduce_cython__(CYTHON
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Dda_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -6171,11 +6171,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dda.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dda.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8__setstate_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *)__pyx_v_self), __pyx_v___pyx_state);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8__setstate_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *)__pyx_v_self), __pyx_v___pyx_state);
 
   /* function exit code */
   {
@@ -6188,7 +6188,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -6213,14 +6213,14 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8__setstate_cython__(CYTH
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dda.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dda.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":91
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":91
  * cdef class Ddr:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -6229,8 +6229,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Dda_8__setstate_cython__(CYTH
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_r;
@@ -6245,17 +6245,17 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_1__cinit__(PyObject *__pyx_v_se
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 0, 0, __pyx_nargs); return -1;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_VARARGS(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__cinit__", 0))) return -1;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr___cinit__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr___cinit__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":92
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":92
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _Ddr())             # <<<<<<<<<<<<<<
@@ -6264,7 +6264,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr___cinit__(struct __pyx_obj_4hyo
  */
   __pyx_v_self->_p.reset(new hyo::Ddr());
 
-  /* "hyo2/iso8211/iso8211.pyx":91
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":91
  * cdef class Ddr:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -6277,7 +6277,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr___cinit__(struct __pyx_obj_4hyo
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":94
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":94
  *         self._p.reset(new _Ddr())
  * 
  *     cdef clone(self, _Ddr* ptr):             # <<<<<<<<<<<<<<
@@ -6285,12 +6285,12 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr___cinit__(struct __pyx_obj_4hyo
  * 
  */
 
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Ddr_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self, hyo::Ddr *__pyx_v_ptr) {
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self, hyo::Ddr *__pyx_v_ptr) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":95
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":95
  * 
  *     cdef clone(self, _Ddr* ptr):
  *         self._p.reset(new _Ddr(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -6299,7 +6299,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Ddr_clone(struct __pyx_obj_4hy
  */
   __pyx_v_self->_p.reset(new hyo::Ddr((*__pyx_v_ptr)));
 
-  /* "hyo2/iso8211/iso8211.pyx":94
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":94
  *         self._p.reset(new _Ddr())
  * 
  *     cdef clone(self, _Ddr* ptr):             # <<<<<<<<<<<<<<
@@ -6314,7 +6314,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Ddr_clone(struct __pyx_obj_4hy
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":97
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":97
  *         self._p.reset(new _Ddr(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -6323,15 +6323,15 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Ddr_clone(struct __pyx_obj_4hy
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_3validate(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddr_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_3validate(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -6356,14 +6356,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("validate", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "validate", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_2validate(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_2validate(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -6371,7 +6371,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_2validate(struct __pyx_ob
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":98
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":98
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -6385,7 +6385,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_2validate(struct __pyx_ob
     __PYX_ERR(1, 98, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":97
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":97
  *         self._p.reset(new _Ddr(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -6397,7 +6397,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_2validate(struct __pyx_ob
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddr.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddr.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -6405,7 +6405,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_2validate(struct __pyx_ob
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":101
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":101
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6414,21 +6414,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_2validate(struct __pyx_ob
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -6437,7 +6437,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid___get__(struct 
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":102
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":102
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -6451,7 +6451,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid___get__(struct 
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":101
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":101
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6462,7 +6462,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid___get__(struct 
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddr.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddr.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -6470,7 +6470,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid___get__(struct 
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":103
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":103
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -6479,8 +6479,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid___get__(struct 
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
   int __pyx_v_value;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_lineno = 0;
@@ -6495,21 +6495,21 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_3__set__(PyObject *__
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddr.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddr.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return -1;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_2__set__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_v_self), ((int)__pyx_v_value));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid_2__set__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_v_self), ((int)__pyx_v_value));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self, int __pyx_v_value) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":104
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":104
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -6518,7 +6518,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_2__set__(struct __pyx
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/iso8211/iso8211.pyx":103
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":103
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -6531,7 +6531,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_2__set__(struct __pyx
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":107
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":107
  * 
  *     property leader:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6540,22 +6540,22 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_2__set__(struct __pyx
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_6leader_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_6leader_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_6leader_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_6leader_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6leader___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_6leader___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6leader___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_l = NULL;
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_6leader___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_l = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -6564,30 +6564,30 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6leader___get__(struct __
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":108
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":108
  *     property leader:
  *         def __get__(self):
  *             l = Leader()             # <<<<<<<<<<<<<<
  *             l.clone(&deref(self._p).ldr)
  *             return l
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 108, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 108, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_v_l = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)__pyx_t_1);
+  __pyx_v_l = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":109
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":109
  *         def __get__(self):
  *             l = Leader()
  *             l.clone(&deref(self._p).ldr)             # <<<<<<<<<<<<<<
  *             return l
  * 
  */
-  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Leader *)__pyx_v_l->__pyx_vtab)->clone(__pyx_v_l, (&(*__pyx_v_self->_p).ldr)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 109, __pyx_L1_error)
+  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)__pyx_v_l->__pyx_vtab)->clone(__pyx_v_l, (&(*__pyx_v_self->_p).ldr)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 109, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":110
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":110
  *             l = Leader()
  *             l.clone(&deref(self._p).ldr)
  *             return l             # <<<<<<<<<<<<<<
@@ -6599,7 +6599,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6leader___get__(struct __
   __pyx_r = ((PyObject *)__pyx_v_l);
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":107
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":107
  * 
  *     property leader:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6610,7 +6610,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6leader___get__(struct __
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddr.leader.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddr.leader.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF((PyObject *)__pyx_v_l);
@@ -6619,7 +6619,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6leader___get__(struct __
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":113
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":113
  * 
  *     property directory:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6628,22 +6628,22 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6leader___get__(struct __
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_9directory_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_9directory_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9directory_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9directory_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_9directory___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9directory___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_9directory___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_d = NULL;
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9directory___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_d = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -6652,30 +6652,30 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_9directory___get__(struct
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":114
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":114
  *     property directory:
  *         def __get__(self):
  *             d = Directory()             # <<<<<<<<<<<<<<
  *             d.clone(&deref(self._p).dir)
  *             return d
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 114, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 114, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_v_d = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *)__pyx_t_1);
+  __pyx_v_d = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":115
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":115
  *         def __get__(self):
  *             d = Directory()
  *             d.clone(&deref(self._p).dir)             # <<<<<<<<<<<<<<
  *             return d
  * 
  */
-  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Directory *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&(*__pyx_v_self->_p).dir)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 115, __pyx_L1_error)
+  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&(*__pyx_v_self->_p).dir)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 115, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":116
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":116
  *             d = Directory()
  *             d.clone(&deref(self._p).dir)
  *             return d             # <<<<<<<<<<<<<<
@@ -6687,7 +6687,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_9directory___get__(struct
   __pyx_r = ((PyObject *)__pyx_v_d);
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":113
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":113
  * 
  *     property directory:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6698,7 +6698,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_9directory___get__(struct
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddr.directory.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddr.directory.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF((PyObject *)__pyx_v_d);
@@ -6707,7 +6707,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_9directory___get__(struct
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":119
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":119
  * 
  *     property dda:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6716,22 +6716,22 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_9directory___get__(struct
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_3dda_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_3dda_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3dda_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3dda_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_3dda___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3dda___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_3dda___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *__pyx_v_d = NULL;
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3dda___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *__pyx_v_d = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -6740,30 +6740,30 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_3dda___get__(struct __pyx
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":120
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":120
  *     property dda:
  *         def __get__(self):
  *             d = Dda()             # <<<<<<<<<<<<<<
  *             d.clone(&deref(self._p).dda)
  *             return d
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 120, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 120, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_v_d = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *)__pyx_t_1);
+  __pyx_v_d = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":121
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":121
  *         def __get__(self):
  *             d = Dda()
  *             d.clone(&deref(self._p).dda)             # <<<<<<<<<<<<<<
  *             return d
  * 
  */
-  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dda *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&(*__pyx_v_self->_p).dda)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 121, __pyx_L1_error)
+  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&(*__pyx_v_self->_p).dda)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 121, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":122
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":122
  *             d = Dda()
  *             d.clone(&deref(self._p).dda)
  *             return d             # <<<<<<<<<<<<<<
@@ -6775,7 +6775,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_3dda___get__(struct __pyx
   __pyx_r = ((PyObject *)__pyx_v_d);
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":119
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":119
  * 
  *     property dda:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6786,7 +6786,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_3dda___get__(struct __pyx
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddr.dda.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddr.dda.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF((PyObject *)__pyx_v_d);
@@ -6795,7 +6795,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_3dda___get__(struct __pyx
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":124
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":124
  *             return d
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -6804,21 +6804,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_3dda___get__(struct __pyx
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_5__str__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_5__str__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_5__str__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_5__str__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__str__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_4__str__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_4__str__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   std::string __pyx_t_1;
@@ -6828,7 +6828,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_4__str__(struct __pyx_obj
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":125
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":125
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -6848,7 +6848,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_4__str__(struct __pyx_obj
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":124
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":124
  *             return d
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -6859,7 +6859,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_4__str__(struct __pyx_obj
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_2);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddr.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddr.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -6874,15 +6874,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_4__str__(struct __pyx_obj
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddr_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -6907,14 +6907,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__reduce_cython__", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__reduce_cython__", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6__reduce_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_6__reduce_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -6939,7 +6939,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6__reduce_cython__(CYTHON
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddr.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddr.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
@@ -6954,15 +6954,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_6__reduce_cython__(CYTHON
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddr_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -7032,11 +7032,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddr.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddr.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8__setstate_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_v_self), __pyx_v___pyx_state);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8__setstate_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_v_self), __pyx_v___pyx_state);
 
   /* function exit code */
   {
@@ -7049,7 +7049,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -7074,14 +7074,14 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8__setstate_cython__(CYTH
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddr.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddr.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":130
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":130
  * cdef class Dr:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -7090,8 +7090,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddr_8__setstate_cython__(CYTH
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_r;
@@ -7106,17 +7106,17 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_1__cinit__(PyObject *__pyx_v_sel
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 0, 0, __pyx_nargs); return -1;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_VARARGS(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__cinit__", 0))) return -1;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr___cinit__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr___cinit__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":131
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":131
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _Dr())             # <<<<<<<<<<<<<<
@@ -7125,7 +7125,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr___cinit__(struct __pyx_obj_4hyo2
  */
   __pyx_v_self->_p.reset(new hyo::Dr());
 
-  /* "hyo2/iso8211/iso8211.pyx":130
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":130
  * cdef class Dr:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -7138,7 +7138,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr___cinit__(struct __pyx_obj_4hyo2
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":133
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":133
  *         self._p.reset(new _Dr())
  * 
  *     cdef clone(self, _Dr* ptr):             # <<<<<<<<<<<<<<
@@ -7146,12 +7146,12 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr___cinit__(struct __pyx_obj_4hyo2
  * 
  */
 
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_2Dr_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self, hyo::Dr *__pyx_v_ptr) {
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self, hyo::Dr *__pyx_v_ptr) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":134
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":134
  * 
  *     cdef clone(self, _Dr* ptr):
  *         self._p.reset(new _Dr(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -7160,7 +7160,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_2Dr_clone(struct __pyx_obj_4hyo
  */
   __pyx_v_self->_p.reset(new hyo::Dr((*__pyx_v_ptr)));
 
-  /* "hyo2/iso8211/iso8211.pyx":133
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":133
  *         self._p.reset(new _Dr())
  * 
  *     cdef clone(self, _Dr* ptr):             # <<<<<<<<<<<<<<
@@ -7175,7 +7175,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_2Dr_clone(struct __pyx_obj_4hyo
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":136
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":136
  *         self._p.reset(new _Dr(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -7184,15 +7184,15 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_2Dr_clone(struct __pyx_obj_4hyo
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_3validate(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_2Dr_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_3validate(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -7217,14 +7217,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("validate", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "validate", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_2validate(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_2validate(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -7232,7 +7232,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_2validate(struct __pyx_obj
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":137
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":137
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -7246,7 +7246,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_2validate(struct __pyx_obj
     __PYX_ERR(1, 137, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":136
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":136
  *         self._p.reset(new _Dr(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -7258,7 +7258,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_2validate(struct __pyx_obj
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dr.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dr.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -7266,7 +7266,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_2validate(struct __pyx_obj
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":140
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":140
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7275,21 +7275,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_2validate(struct __pyx_obj
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -7298,7 +7298,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":141
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":141
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -7312,7 +7312,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid___get__(struct _
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":140
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":140
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7323,7 +7323,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid___get__(struct _
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dr.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dr.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -7331,7 +7331,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":142
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":142
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -7340,8 +7340,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid___get__(struct _
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
   int __pyx_v_value;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_lineno = 0;
@@ -7356,21 +7356,21 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_3__set__(PyObject *__p
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dr.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dr.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return -1;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_2__set__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)__pyx_v_self), ((int)__pyx_v_value));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid_2__set__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_v_self), ((int)__pyx_v_value));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self, int __pyx_v_value) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":143
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":143
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -7379,7 +7379,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/iso8211/iso8211.pyx":142
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":142
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -7392,7 +7392,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":146
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":146
  * 
  *     property leader:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7401,22 +7401,22 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_2__set__(struct __pyx_
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_6leader_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_6leader_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_6leader_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_6leader_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6leader___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_6leader___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6leader___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *__pyx_v_l = NULL;
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_6leader___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *__pyx_v_l = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -7425,30 +7425,30 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6leader___get__(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":147
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":147
  *     property leader:
  *         def __get__(self):
  *             l = Leader()             # <<<<<<<<<<<<<<
  *             l.clone(&deref(self._p).ldr)
  *             return l
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 147, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 147, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_v_l = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)__pyx_t_1);
+  __pyx_v_l = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":148
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":148
  *         def __get__(self):
  *             l = Leader()
  *             l.clone(&deref(self._p).ldr)             # <<<<<<<<<<<<<<
  *             return l
  * 
  */
-  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Leader *)__pyx_v_l->__pyx_vtab)->clone(__pyx_v_l, (&(*__pyx_v_self->_p).ldr)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 148, __pyx_L1_error)
+  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)__pyx_v_l->__pyx_vtab)->clone(__pyx_v_l, (&(*__pyx_v_self->_p).ldr)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 148, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":149
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":149
  *             l = Leader()
  *             l.clone(&deref(self._p).ldr)
  *             return l             # <<<<<<<<<<<<<<
@@ -7460,7 +7460,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6leader___get__(struct __p
   __pyx_r = ((PyObject *)__pyx_v_l);
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":146
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":146
  * 
  *     property leader:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7471,7 +7471,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6leader___get__(struct __p
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dr.leader.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dr.leader.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF((PyObject *)__pyx_v_l);
@@ -7480,7 +7480,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6leader___get__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":152
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":152
  * 
  *     property directory:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7489,22 +7489,22 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6leader___get__(struct __p
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_9directory_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_9directory_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9directory_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9directory_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_9directory___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9directory___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_9directory___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *__pyx_v_d = NULL;
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9directory___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *__pyx_v_d = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -7513,30 +7513,30 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_9directory___get__(struct 
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":153
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":153
  *     property directory:
  *         def __get__(self):
  *             d = Directory()             # <<<<<<<<<<<<<<
  *             d.clone(&deref(self._p).dir)
  *             return d
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 153, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 153, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_v_d = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *)__pyx_t_1);
+  __pyx_v_d = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":154
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":154
  *         def __get__(self):
  *             d = Directory()
  *             d.clone(&deref(self._p).dir)             # <<<<<<<<<<<<<<
  *             return d
  * 
  */
-  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Directory *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&(*__pyx_v_self->_p).dir)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 154, __pyx_L1_error)
+  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&(*__pyx_v_self->_p).dir)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 154, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":155
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":155
  *             d = Directory()
  *             d.clone(&deref(self._p).dir)
  *             return d             # <<<<<<<<<<<<<<
@@ -7548,7 +7548,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_9directory___get__(struct 
   __pyx_r = ((PyObject *)__pyx_v_d);
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":152
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":152
  * 
  *     property directory:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7559,7 +7559,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_9directory___get__(struct 
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dr.directory.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dr.directory.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF((PyObject *)__pyx_v_d);
@@ -7568,7 +7568,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_9directory___get__(struct 
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":158
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":158
  * 
  *     property uda:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7577,22 +7577,22 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_9directory___get__(struct 
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_3uda_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_3uda_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3uda_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3uda_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_3uda___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3uda___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_3uda___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *__pyx_v_u = NULL;
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3uda___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *__pyx_v_u = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -7601,30 +7601,30 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_3uda___get__(struct __pyx_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":159
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":159
  *     property uda:
  *         def __get__(self):
  *             u = Uda()             # <<<<<<<<<<<<<<
  *             u.clone(&deref(self._p).uda)
  *             return u
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 159, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 159, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_v_u = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *)__pyx_t_1);
+  __pyx_v_u = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":160
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":160
  *         def __get__(self):
  *             u = Uda()
  *             u.clone(&deref(self._p).uda)             # <<<<<<<<<<<<<<
  *             return u
  * 
  */
-  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Uda *)__pyx_v_u->__pyx_vtab)->clone(__pyx_v_u, (&(*__pyx_v_self->_p).uda)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 160, __pyx_L1_error)
+  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *)__pyx_v_u->__pyx_vtab)->clone(__pyx_v_u, (&(*__pyx_v_self->_p).uda)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 160, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":161
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":161
  *             u = Uda()
  *             u.clone(&deref(self._p).uda)
  *             return u             # <<<<<<<<<<<<<<
@@ -7636,7 +7636,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_3uda___get__(struct __pyx_
   __pyx_r = ((PyObject *)__pyx_v_u);
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":158
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":158
  * 
  *     property uda:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7647,7 +7647,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_3uda___get__(struct __pyx_
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dr.uda.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dr.uda.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF((PyObject *)__pyx_v_u);
@@ -7656,7 +7656,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_3uda___get__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":163
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":163
  *             return u
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -7665,21 +7665,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_3uda___get__(struct __pyx_
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_5__str__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_5__str__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_5__str__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_5__str__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__str__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_4__str__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_4__str__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   std::string __pyx_t_1;
@@ -7689,7 +7689,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_4__str__(struct __pyx_obj_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":164
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":164
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -7709,7 +7709,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_4__str__(struct __pyx_obj_
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":163
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":163
  *             return u
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -7720,7 +7720,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_4__str__(struct __pyx_obj_
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_2);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dr.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dr.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -7735,15 +7735,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_4__str__(struct __pyx_obj_
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_2Dr_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -7768,14 +7768,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__reduce_cython__", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__reduce_cython__", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6__reduce_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_6__reduce_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -7800,7 +7800,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6__reduce_cython__(CYTHON_
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dr.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dr.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
@@ -7815,15 +7815,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_6__reduce_cython__(CYTHON_
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_2Dr_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -7893,11 +7893,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dr.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dr.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8__setstate_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)__pyx_v_self), __pyx_v___pyx_state);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8__setstate_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_v_self), __pyx_v___pyx_state);
 
   /* function exit code */
   {
@@ -7910,7 +7910,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -7935,14 +7935,14 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8__setstate_cython__(CYTHO
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Dr.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Dr.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":169
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":169
  * cdef class Ddf:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -7951,8 +7951,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_2Dr_8__setstate_cython__(CYTHO
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_r;
@@ -7967,17 +7967,17 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_1__cinit__(PyObject *__pyx_v_se
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 0, 0, __pyx_nargs); return -1;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_VARARGS(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__cinit__", 0))) return -1;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf___cinit__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf___cinit__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":170
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":170
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _Ddf())             # <<<<<<<<<<<<<<
@@ -7986,7 +7986,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf___cinit__(struct __pyx_obj_4hyo
  */
   __pyx_v_self->_p.reset(new hyo::Ddf());
 
-  /* "hyo2/iso8211/iso8211.pyx":169
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":169
  * cdef class Ddf:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -7999,7 +7999,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf___cinit__(struct __pyx_obj_4hyo
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":172
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":172
  *         self._p.reset(new _Ddf())
  * 
  *     cdef clone(self, _Ddf* ptr):             # <<<<<<<<<<<<<<
@@ -8007,12 +8007,12 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf___cinit__(struct __pyx_obj_4hyo
  * 
  */
 
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Ddf_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self, hyo::Ddf *__pyx_v_ptr) {
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self, hyo::Ddf *__pyx_v_ptr) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":173
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":173
  * 
  *     cdef clone(self, _Ddf* ptr):
  *         self._p.reset(new _Ddf(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -8021,7 +8021,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Ddf_clone(struct __pyx_obj_4hy
  */
   __pyx_v_self->_p.reset(new hyo::Ddf((*__pyx_v_ptr)));
 
-  /* "hyo2/iso8211/iso8211.pyx":172
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":172
  *         self._p.reset(new _Ddf())
  * 
  *     cdef clone(self, _Ddf* ptr):             # <<<<<<<<<<<<<<
@@ -8036,7 +8036,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Ddf_clone(struct __pyx_obj_4hy
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":175
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":175
  *         self._p.reset(new _Ddf(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -8045,15 +8045,15 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_3Ddf_clone(struct __pyx_obj_4hy
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_3validate(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddf_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_3validate(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3validate = {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3validate(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -8078,14 +8078,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("validate", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "validate", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_2validate(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_2validate(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_2validate(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_2validate(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -8093,7 +8093,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_2validate(struct __pyx_ob
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":176
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":176
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -8107,7 +8107,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_2validate(struct __pyx_ob
     __PYX_ERR(1, 176, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":175
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":175
  *         self._p.reset(new _Ddf(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -8119,7 +8119,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_2validate(struct __pyx_ob
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddf.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddf.validate", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -8127,7 +8127,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_2validate(struct __pyx_ob
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":179
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":179
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8136,21 +8136,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_2validate(struct __pyx_ob
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -8159,7 +8159,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid___get__(struct 
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":180
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":180
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -8173,7 +8173,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid___get__(struct 
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":179
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":179
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8184,7 +8184,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid___get__(struct 
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddf.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddf.is_valid.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -8192,7 +8192,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid___get__(struct 
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":181
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":181
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -8201,8 +8201,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid___get__(struct 
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid_3__set__(PyObject *__pyx_v_self, PyObject *__pyx_arg_value) {
   int __pyx_v_value;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_lineno = 0;
@@ -8217,21 +8217,21 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_3__set__(PyObject *__
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddf.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddf.is_valid.__set__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return -1;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_2__set__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)__pyx_v_self), ((int)__pyx_v_value));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid_2__set__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)__pyx_v_self), ((int)__pyx_v_value));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_2__set__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self, int __pyx_v_value) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":182
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":182
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -8240,7 +8240,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_2__set__(struct __pyx
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/iso8211/iso8211.pyx":181
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":181
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -8253,7 +8253,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_2__set__(struct __pyx
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":185
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":185
  * 
  *     property ddr:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8262,22 +8262,22 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_2__set__(struct __pyx
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_3ddr_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_3ddr_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3ddr_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3ddr_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3ddr___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3ddr___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3ddr___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *__pyx_v_d = NULL;
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3ddr___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *__pyx_v_d = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -8286,30 +8286,30 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3ddr___get__(struct __pyx
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":186
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":186
  *     property ddr:
  *         def __get__(self):
  *             d = Ddr()             # <<<<<<<<<<<<<<
  *             d.clone(&deref(self._p).ddr)
  *             return d
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 186, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 186, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_v_d = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_t_1);
+  __pyx_v_d = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":187
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":187
  *         def __get__(self):
  *             d = Ddr()
  *             d.clone(&deref(self._p).ddr)             # <<<<<<<<<<<<<<
  *             return d
  * 
  */
-  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddr *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&(*__pyx_v_self->_p).ddr)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 187, __pyx_L1_error)
+  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&(*__pyx_v_self->_p).ddr)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 187, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":188
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":188
  *             d = Ddr()
  *             d.clone(&deref(self._p).ddr)
  *             return d             # <<<<<<<<<<<<<<
@@ -8321,7 +8321,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3ddr___get__(struct __pyx
   __pyx_r = ((PyObject *)__pyx_v_d);
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":185
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":185
  * 
  *     property ddr:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8332,7 +8332,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3ddr___get__(struct __pyx
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddf.ddr.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddf.ddr.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF((PyObject *)__pyx_v_d);
@@ -8341,7 +8341,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3ddr___get__(struct __pyx
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":191
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":191
  * 
  *     property drs:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8350,24 +8350,24 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3ddr___get__(struct __pyx
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_3drs_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_3drs_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3drs_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3drs_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3drs___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self) {
   PyObject *__pyx_v_idxs = NULL;
   hyo::Dr __pyx_v_idx;
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *__pyx_v_d = NULL;
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *__pyx_v_d = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -8380,7 +8380,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":192
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":192
  *     property drs:
  *         def __get__(self):
  *             idxs = list()             # <<<<<<<<<<<<<<
@@ -8392,7 +8392,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx
   __pyx_v_idxs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":193
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":193
  *         def __get__(self):
  *             idxs = list()
  *             for idx in deref(self._p).drs:             # <<<<<<<<<<<<<<
@@ -8407,30 +8407,30 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx
     ++__pyx_t_2;
     __pyx_v_idx = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/iso8211/iso8211.pyx":194
+    /* "hyo2/enc/lib/iso8211/iso8211.pyx":194
  *             idxs = list()
  *             for idx in deref(self._p).drs:
  *                 d = Dr()             # <<<<<<<<<<<<<<
  *                 d.clone(&idx)
  *                 idxs.append(d)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 194, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 194, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __Pyx_XDECREF_SET(__pyx_v_d, ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)__pyx_t_1));
+    __Pyx_XDECREF_SET(__pyx_v_d, ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/iso8211/iso8211.pyx":195
+    /* "hyo2/enc/lib/iso8211/iso8211.pyx":195
  *             for idx in deref(self._p).drs:
  *                 d = Dr()
  *                 d.clone(&idx)             # <<<<<<<<<<<<<<
  *                 idxs.append(d)
  *             return idxs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dr *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&__pyx_v_idx)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 195, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&__pyx_v_idx)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 195, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/iso8211/iso8211.pyx":196
+    /* "hyo2/enc/lib/iso8211/iso8211.pyx":196
  *                 d = Dr()
  *                 d.clone(&idx)
  *                 idxs.append(d)             # <<<<<<<<<<<<<<
@@ -8439,7 +8439,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx
  */
     __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_idxs, ((PyObject *)__pyx_v_d)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 196, __pyx_L1_error)
 
-    /* "hyo2/iso8211/iso8211.pyx":193
+    /* "hyo2/enc/lib/iso8211/iso8211.pyx":193
  *         def __get__(self):
  *             idxs = list()
  *             for idx in deref(self._p).drs:             # <<<<<<<<<<<<<<
@@ -8448,7 +8448,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx
  */
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":197
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":197
  *                 d.clone(&idx)
  *                 idxs.append(d)
  *             return idxs             # <<<<<<<<<<<<<<
@@ -8460,7 +8460,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx
   __pyx_r = __pyx_v_idxs;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":191
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":191
  * 
  *     property drs:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8471,7 +8471,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddf.drs.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddf.drs.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF(__pyx_v_idxs);
@@ -8481,7 +8481,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":199
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":199
  *             return idxs
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -8490,21 +8490,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_3drs___get__(struct __pyx
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_5__str__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_5__str__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_5__str__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_5__str__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__str__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_4__str__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_4__str__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_4__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_4__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   std::string __pyx_t_1;
@@ -8514,7 +8514,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_4__str__(struct __pyx_obj
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":200
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":200
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -8534,7 +8534,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_4__str__(struct __pyx_obj
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":199
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":199
  *             return idxs
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -8545,7 +8545,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_4__str__(struct __pyx_obj
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_2);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddf.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddf.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -8560,15 +8560,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_4__str__(struct __pyx_obj
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddf_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_7__reduce_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_7__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_7__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -8593,14 +8593,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__reduce_cython__", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__reduce_cython__", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_6__reduce_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_6__reduce_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_6__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -8625,7 +8625,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_6__reduce_cython__(CYTHON
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddf.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddf.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
@@ -8640,15 +8640,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_6__reduce_cython__(CYTHON
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddf_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_9__setstate_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_9__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_9__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -8718,11 +8718,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddf.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddf.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8__setstate_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)__pyx_v_self), __pyx_v___pyx_state);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8__setstate_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)__pyx_v_self), __pyx_v___pyx_state);
 
   /* function exit code */
   {
@@ -8735,7 +8735,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -8760,14 +8760,14 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8__setstate_cython__(CYTH
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Ddf.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Ddf.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":205
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":205
  * cdef class Index:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -8776,8 +8776,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_3Ddf_8__setstate_cython__(CYTH
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_5Index_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_5Index_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_r;
@@ -8792,17 +8792,17 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_5Index_1__cinit__(PyObject *__pyx_v_
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 0, 0, __pyx_nargs); return -1;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_VARARGS(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__cinit__", 0))) return -1;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_5Index___cinit__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index___cinit__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_5Index___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":206
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":206
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _Index())             # <<<<<<<<<<<<<<
@@ -8811,7 +8811,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_5Index___cinit__(struct __pyx_obj_4h
  */
   __pyx_v_self->_p.reset(new hyo::Index());
 
-  /* "hyo2/iso8211/iso8211.pyx":205
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":205
  * cdef class Index:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -8824,7 +8824,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_5Index___cinit__(struct __pyx_obj_4h
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":208
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":208
  *         self._p.reset(new _Index())
  * 
  *     cdef clone(self, _Index* ptr):             # <<<<<<<<<<<<<<
@@ -8832,12 +8832,12 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_5Index___cinit__(struct __pyx_obj_4h
  * 
  */
 
-static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_5Index_clone(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self, hyo::Index *__pyx_v_ptr) {
+static PyObject *__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_clone(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self, hyo::Index *__pyx_v_ptr) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":209
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":209
  * 
  *     cdef clone(self, _Index* ptr):
  *         self._p.reset(new _Index(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -8846,7 +8846,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_5Index_clone(struct __pyx_obj_4
  */
   __pyx_v_self->_p.reset(new hyo::Index((*__pyx_v_ptr)));
 
-  /* "hyo2/iso8211/iso8211.pyx":208
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":208
  *         self._p.reset(new _Index())
  * 
  *     cdef clone(self, _Index* ptr):             # <<<<<<<<<<<<<<
@@ -8861,7 +8861,7 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_5Index_clone(struct __pyx_obj_4
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":212
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":212
  * 
  *     property id:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8870,21 +8870,21 @@ static PyObject *__pyx_f_4hyo2_7iso8211_7iso8211_5Index_clone(struct __pyx_obj_4
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_2id_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_2id_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_2id_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_2id_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2id___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_2id___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2id___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_2id___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -8893,7 +8893,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2id___get__(struct __py
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":213
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":213
  *     property id:
  *         def __get__(self):
  *             return deref(self._p).id             # <<<<<<<<<<<<<<
@@ -8907,7 +8907,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2id___get__(struct __py
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":212
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":212
  * 
  *     property id:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8918,7 +8918,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2id___get__(struct __py
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Index.id.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Index.id.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -8926,7 +8926,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2id___get__(struct __py
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":216
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":216
  * 
  *     property idx:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8935,21 +8935,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2id___get__(struct __py
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_3idx_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_3idx_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_3idx_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_3idx_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_5Index_3idx___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_3idx___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_3idx___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_3idx___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -8958,7 +8958,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_3idx___get__(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":217
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":217
  *     property idx:
  *         def __get__(self):
  *             return deref(self._p).idx             # <<<<<<<<<<<<<<
@@ -8972,7 +8972,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_3idx___get__(struct __p
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":216
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":216
  * 
  *     property idx:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8983,7 +8983,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_3idx___get__(struct __p
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Index.idx.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Index.idx.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -8991,7 +8991,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_3idx___get__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":220
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":220
  * 
  *     property offset:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9000,21 +9000,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_3idx___get__(struct __p
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_6offset_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_6offset_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_6offset_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_6offset_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6offset___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_6offset___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6offset___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_6offset___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -9023,7 +9023,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6offset___get__(struct 
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":221
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":221
  *     property offset:
  *         def __get__(self):
  *             return deref(self._p).offset             # <<<<<<<<<<<<<<
@@ -9037,7 +9037,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6offset___get__(struct 
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":220
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":220
  * 
  *     property offset:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9048,7 +9048,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6offset___get__(struct 
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Index.offset.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Index.offset.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -9056,7 +9056,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6offset___get__(struct 
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":224
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":224
  * 
  *     property rec_len:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9065,21 +9065,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6offset___get__(struct 
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_7rec_len_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_7rec_len_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7rec_len_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7rec_len_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_5Index_7rec_len___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7rec_len___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_7rec_len___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7rec_len___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -9088,7 +9088,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_7rec_len___get__(struct
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":225
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":225
  *     property rec_len:
  *         def __get__(self):
  *             return deref(self._p).rec_len             # <<<<<<<<<<<<<<
@@ -9102,7 +9102,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_7rec_len___get__(struct
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":224
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":224
  * 
  *     property rec_len:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9113,7 +9113,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_7rec_len___get__(struct
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Index.rec_len.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Index.rec_len.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -9121,7 +9121,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_7rec_len___get__(struct
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":227
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":227
  *             return deref(self._p).rec_len
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -9130,21 +9130,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_7rec_len___get__(struct
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_3__str__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_3__str__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_3__str__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_3__str__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__str__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2__str__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_2__str__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_2__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -9153,7 +9153,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2__str__(struct __pyx_o
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":228
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":228
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -9167,7 +9167,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2__str__(struct __pyx_o
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":227
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":227
  *             return deref(self._p).rec_len
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -9178,7 +9178,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2__str__(struct __pyx_o
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Index.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Index.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -9193,15 +9193,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_2__str__(struct __pyx_o
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_5__reduce_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_5__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_5Index_5__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_5__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_5__reduce_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_5__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_5__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_5__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -9226,14 +9226,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__reduce_cython__", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__reduce_cython__", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_5Index_4__reduce_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_4__reduce_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_4__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_4__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -9258,7 +9258,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_4__reduce_cython__(CYTH
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Index.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Index.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
@@ -9273,15 +9273,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_4__reduce_cython__(CYTH
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_7__setstate_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_5Index_7__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_7__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_7__setstate_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -9351,11 +9351,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Index.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Index.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6__setstate_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *)__pyx_v_self), __pyx_v___pyx_state);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_6__setstate_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)__pyx_v_self), __pyx_v___pyx_state);
 
   /* function exit code */
   {
@@ -9368,7 +9368,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_6__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -9393,14 +9393,14 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6__setstate_cython__(CY
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Index.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Index.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":233
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":233
  * cdef class Iso8211:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -9409,8 +9409,8 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_5Index_6__setstate_cython__(CY
  */
 
 /* Python wrapper */
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
-static int __pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
+static int __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   int __pyx_r;
@@ -9425,17 +9425,17 @@ static int __pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_1__cinit__(PyObject *__pyx_
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__cinit__", 1, 0, 0, __pyx_nargs); return -1;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_VARARGS(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__cinit__", 0))) return -1;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211___cinit__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211___cinit__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static int __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211___cinit__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
+static int __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/iso8211/iso8211.pyx":234
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":234
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _Iso8211())             # <<<<<<<<<<<<<<
@@ -9444,7 +9444,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211___cinit__(struct __pyx_obj_
  */
   __pyx_v_self->_p.reset(new hyo::Iso8211());
 
-  /* "hyo2/iso8211/iso8211.pyx":233
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":233
  * cdef class Iso8211:
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
@@ -9457,7 +9457,7 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211___cinit__(struct __pyx_obj_
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":237
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":237
  * 
  *     property input_ddf:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9466,22 +9466,22 @@ static int __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211___cinit__(struct __pyx_obj_
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9input_ddf_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9input_ddf_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *__pyx_v_d = NULL;
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *__pyx_v_d = NULL;
   hyo::Ddf __pyx_v_ddf;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
@@ -9492,19 +9492,19 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(st
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":238
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":238
  *     property input_ddf:
  *         def __get__(self):
  *             d = Ddf()             # <<<<<<<<<<<<<<
  *             ddf = deref(self._p).input_ddf()
  *             d.clone(&ddf)
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 238, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 238, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_v_d = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)__pyx_t_1);
+  __pyx_v_d = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":239
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":239
  *         def __get__(self):
  *             d = Ddf()
  *             ddf = deref(self._p).input_ddf()             # <<<<<<<<<<<<<<
@@ -9519,18 +9519,18 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(st
   }
   __pyx_v_ddf = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/iso8211/iso8211.pyx":240
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":240
  *             d = Ddf()
  *             ddf = deref(self._p).input_ddf()
  *             d.clone(&ddf)             # <<<<<<<<<<<<<<
  *             return d
  * 
  */
-  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddf *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&__pyx_v_ddf)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 240, __pyx_L1_error)
+  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)__pyx_v_d->__pyx_vtab)->clone(__pyx_v_d, (&__pyx_v_ddf)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 240, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":241
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":241
  *             ddf = deref(self._p).input_ddf()
  *             d.clone(&ddf)
  *             return d             # <<<<<<<<<<<<<<
@@ -9542,7 +9542,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(st
   __pyx_r = ((PyObject *)__pyx_v_d);
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":237
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":237
  * 
  *     property input_ddf:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9553,7 +9553,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(st
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.input_ddf.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.input_ddf.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF((PyObject *)__pyx_v_d);
@@ -9562,7 +9562,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(st
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":244
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":244
  * 
  *     property input_indices:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9571,24 +9571,24 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf___get__(st
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices_1__get__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices_1__get__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13input_indices_1__get__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13input_indices_1__get__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13input_indices___get__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13input_indices___get__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
   PyObject *__pyx_v_idxs = NULL;
   hyo::Index __pyx_v_idx;
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *__pyx_v_tmp = NULL;
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *__pyx_v_tmp = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -9601,7 +9601,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":245
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":245
  *     property input_indices:
  *         def __get__(self):
  *             idxs = list()             # <<<<<<<<<<<<<<
@@ -9613,7 +9613,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get
   __pyx_v_idxs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":246
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":246
  *         def __get__(self):
  *             idxs = list()
  *             for idx in deref(self._p).parser.indices:             # <<<<<<<<<<<<<<
@@ -9628,30 +9628,30 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get
     ++__pyx_t_2;
     __pyx_v_idx = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/iso8211/iso8211.pyx":247
+    /* "hyo2/enc/lib/iso8211/iso8211.pyx":247
  *             idxs = list()
  *             for idx in deref(self._p).parser.indices:
  *                 tmp = Index()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&idx)
  *                 idxs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Index)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 247, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 247, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *)__pyx_t_1));
+    __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/iso8211/iso8211.pyx":248
+    /* "hyo2/enc/lib/iso8211/iso8211.pyx":248
  *             for idx in deref(self._p).parser.indices:
  *                 tmp = Index()
  *                 tmp.clone(&idx)             # <<<<<<<<<<<<<<
  *                 idxs.append(tmp)
  *             return idxs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Index *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_idx)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 248, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_idx)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 248, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/iso8211/iso8211.pyx":249
+    /* "hyo2/enc/lib/iso8211/iso8211.pyx":249
  *                 tmp = Index()
  *                 tmp.clone(&idx)
  *                 idxs.append(tmp)             # <<<<<<<<<<<<<<
@@ -9660,7 +9660,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get
  */
     __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_idxs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 249, __pyx_L1_error)
 
-    /* "hyo2/iso8211/iso8211.pyx":246
+    /* "hyo2/enc/lib/iso8211/iso8211.pyx":246
  *         def __get__(self):
  *             idxs = list()
  *             for idx in deref(self._p).parser.indices:             # <<<<<<<<<<<<<<
@@ -9669,7 +9669,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get
  */
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":250
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":250
  *                 tmp.clone(&idx)
  *                 idxs.append(tmp)
  *             return idxs             # <<<<<<<<<<<<<<
@@ -9681,7 +9681,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get
   __pyx_r = __pyx_v_idxs;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":244
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":244
  * 
  *     property input_indices:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9692,7 +9692,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.input_indices.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.input_indices.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF(__pyx_v_idxs);
@@ -9702,7 +9702,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":252
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":252
  *             return idxs
  * 
  *     def set_input_filename(self, str filename):             # <<<<<<<<<<<<<<
@@ -9711,15 +9711,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices___get
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_3set_input_filename(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_3set_input_filename(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_3set_input_filename = {"set_input_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_3set_input_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_3set_input_filename(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_3set_input_filename = {"set_input_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_3set_input_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_3set_input_filename(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -9789,12 +9789,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.set_input_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.set_input_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
   if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyUnicode_Type), 1, "filename", 1))) __PYX_ERR(1, 252, __pyx_L1_error)
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_2set_input_filename(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self), __pyx_v_filename);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_2set_input_filename(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self), __pyx_v_filename);
 
   /* function exit code */
   goto __pyx_L0;
@@ -9811,7 +9811,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_2set_input_filename(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_filename) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_2set_input_filename(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_filename) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -9821,7 +9821,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_2set_input_filename(s
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("set_input_filename", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":253
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":253
  * 
  *     def set_input_filename(self, str filename):
  *         deref(self._p).set_input_filename(filename=filename.encode())             # <<<<<<<<<<<<<<
@@ -9843,7 +9843,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_2set_input_filename(s
     __PYX_ERR(1, 253, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":252
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":252
  *             return idxs
  * 
  *     def set_input_filename(self, str filename):             # <<<<<<<<<<<<<<
@@ -9856,7 +9856,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_2set_input_filename(s
   goto __pyx_L0;
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.set_input_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.set_input_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -9864,7 +9864,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_2set_input_filename(s
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":255
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":255
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  *     def input_filename(self):             # <<<<<<<<<<<<<<
@@ -9873,15 +9873,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_2set_input_filename(s
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_5input_filename(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_5input_filename(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_5input_filename = {"input_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_5input_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_5input_filename(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_5input_filename = {"input_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_5input_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_5input_filename(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -9906,14 +9906,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("input_filename", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "input_filename", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_4input_filename(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_4input_filename(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_4input_filename(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_4input_filename(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   std::string __pyx_t_1;
@@ -9923,7 +9923,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_4input_filename(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("input_filename", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":256
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":256
  * 
  *     def input_filename(self):
  *         return deref(self._p).input_filename().decode()             # <<<<<<<<<<<<<<
@@ -9943,7 +9943,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_4input_filename(struc
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":255
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":255
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  *     def input_filename(self):             # <<<<<<<<<<<<<<
@@ -9954,7 +9954,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_4input_filename(struc
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_2);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.input_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.input_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -9962,7 +9962,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_4input_filename(struc
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":258
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":258
  *         return deref(self._p).input_filename().decode()
  * 
  *     def set_output_filename(self, str filename):             # <<<<<<<<<<<<<<
@@ -9971,15 +9971,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_4input_filename(struc
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_7set_output_filename(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_7set_output_filename(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_7set_output_filename = {"set_output_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_7set_output_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_7set_output_filename(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_7set_output_filename = {"set_output_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_7set_output_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_7set_output_filename(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -10049,12 +10049,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.set_output_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.set_output_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
   if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyUnicode_Type), 1, "filename", 1))) __PYX_ERR(1, 258, __pyx_L1_error)
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_6set_output_filename(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self), __pyx_v_filename);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_6set_output_filename(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self), __pyx_v_filename);
 
   /* function exit code */
   goto __pyx_L0;
@@ -10071,7 +10071,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_6set_output_filename(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_filename) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_6set_output_filename(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_filename) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -10081,7 +10081,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_6set_output_filename(
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("set_output_filename", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":259
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":259
  * 
  *     def set_output_filename(self, str filename):
  *         deref(self._p).set_output_filename(filename=filename.encode())             # <<<<<<<<<<<<<<
@@ -10103,7 +10103,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_6set_output_filename(
     __PYX_ERR(1, 259, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":258
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":258
  *         return deref(self._p).input_filename().decode()
  * 
  *     def set_output_filename(self, str filename):             # <<<<<<<<<<<<<<
@@ -10116,7 +10116,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_6set_output_filename(
   goto __pyx_L0;
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.set_output_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.set_output_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -10124,7 +10124,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_6set_output_filename(
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":261
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":261
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  *     def output_filename(self):             # <<<<<<<<<<<<<<
@@ -10133,15 +10133,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_6set_output_filename(
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_9output_filename(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9output_filename(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_9output_filename = {"output_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_9output_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_9output_filename(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9output_filename = {"output_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9output_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9output_filename(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -10166,14 +10166,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("output_filename", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "output_filename", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_8output_filename(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_8output_filename(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_8output_filename(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_8output_filename(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   std::string __pyx_t_1;
@@ -10183,7 +10183,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_8output_filename(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("output_filename", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":262
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":262
  * 
  *     def output_filename(self):
  *         return deref(self._p).output_filename().decode()             # <<<<<<<<<<<<<<
@@ -10203,7 +10203,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_8output_filename(stru
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":261
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":261
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  *     def output_filename(self):             # <<<<<<<<<<<<<<
@@ -10214,7 +10214,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_8output_filename(stru
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_2);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.output_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.output_filename", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -10222,7 +10222,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_8output_filename(stru
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":264
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":264
  *         return deref(self._p).output_filename().decode()
  * 
  *     def set_input_blob(self, bytes blob):             # <<<<<<<<<<<<<<
@@ -10231,15 +10231,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_8output_filename(stru
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_11set_input_blob(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_11set_input_blob(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_11set_input_blob = {"set_input_blob", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_11set_input_blob, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_11set_input_blob(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_11set_input_blob = {"set_input_blob", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_11set_input_blob, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_11set_input_blob(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -10309,12 +10309,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.set_input_blob", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.set_input_blob", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
   if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_blob), (&PyBytes_Type), 1, "blob", 1))) __PYX_ERR(1, 264, __pyx_L1_error)
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_10set_input_blob(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self), __pyx_v_blob);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_10set_input_blob(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self), __pyx_v_blob);
 
   /* function exit code */
   goto __pyx_L0;
@@ -10331,7 +10331,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_10set_input_blob(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_blob) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_10set_input_blob(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self, PyObject *__pyx_v_blob) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   std::string __pyx_t_1;
@@ -10340,7 +10340,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_10set_input_blob(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("set_input_blob", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":265
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":265
  * 
  *     def set_input_blob(self, bytes blob):
  *         deref(self._p).set_input_blob(blob)             # <<<<<<<<<<<<<<
@@ -10355,7 +10355,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_10set_input_blob(stru
     __PYX_ERR(1, 265, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":264
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":264
  *         return deref(self._p).output_filename().decode()
  * 
  *     def set_input_blob(self, bytes blob):             # <<<<<<<<<<<<<<
@@ -10367,7 +10367,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_10set_input_blob(stru
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.set_input_blob", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.set_input_blob", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -10375,7 +10375,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_10set_input_blob(stru
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":267
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":267
  *         deref(self._p).set_input_blob(blob)
  * 
  *     def read(self):             # <<<<<<<<<<<<<<
@@ -10384,15 +10384,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_10set_input_blob(stru
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_13read(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13read(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_13read = {"read", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_13read, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_13read(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13read = {"read", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13read, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13read(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -10417,14 +10417,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("read", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "read", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_12read(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_12read(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_12read(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_12read(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -10432,7 +10432,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_12read(struct __pyx_o
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("read", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":268
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":268
  * 
  *     def read(self):
  *         deref(self._p).read()             # <<<<<<<<<<<<<<
@@ -10446,7 +10446,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_12read(struct __pyx_o
     __PYX_ERR(1, 268, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":267
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":267
  *         deref(self._p).set_input_blob(blob)
  * 
  *     def read(self):             # <<<<<<<<<<<<<<
@@ -10458,7 +10458,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_12read(struct __pyx_o
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.read", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.read", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -10466,7 +10466,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_12read(struct __pyx_o
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":270
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":270
  *         deref(self._p).read()
  * 
  *     def write(self):             # <<<<<<<<<<<<<<
@@ -10475,15 +10475,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_12read(struct __pyx_o
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_15write(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_15write(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_15write = {"write", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_15write, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_15write(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_15write = {"write", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_15write, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_15write(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -10508,14 +10508,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("write", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "write", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_14write(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_14write(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_14write(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_14write(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -10523,7 +10523,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_14write(struct __pyx_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("write", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":271
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":271
  * 
  *     def write(self):
  *         deref(self._p).write()             # <<<<<<<<<<<<<<
@@ -10537,7 +10537,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_14write(struct __pyx_
     __PYX_ERR(1, 271, __pyx_L1_error)
   }
 
-  /* "hyo2/iso8211/iso8211.pyx":270
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":270
  *         deref(self._p).read()
  * 
  *     def write(self):             # <<<<<<<<<<<<<<
@@ -10549,7 +10549,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_14write(struct __pyx_
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.write", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.write", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -10557,7 +10557,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_14write(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":273
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":273
  *         deref(self._p).write()
  * 
  *     def blob_size(self):             # <<<<<<<<<<<<<<
@@ -10566,15 +10566,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_14write(struct __pyx_
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_17blob_size(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_17blob_size(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_17blob_size = {"blob_size", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_17blob_size, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_17blob_size(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_17blob_size = {"blob_size", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_17blob_size, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_17blob_size(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -10599,14 +10599,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("blob_size", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "blob_size", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_16blob_size(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_16blob_size(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_16blob_size(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_16blob_size(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   size_t __pyx_t_1;
@@ -10616,7 +10616,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_16blob_size(struct __
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("blob_size", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":274
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":274
  * 
  *     def blob_size(self):
  *         return deref(self._p).input_blob_size()             # <<<<<<<<<<<<<<
@@ -10636,7 +10636,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_16blob_size(struct __
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":273
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":273
  *         deref(self._p).write()
  * 
  *     def blob_size(self):             # <<<<<<<<<<<<<<
@@ -10647,7 +10647,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_16blob_size(struct __
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_2);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.blob_size", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.blob_size", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -10655,7 +10655,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_16blob_size(struct __
   return __pyx_r;
 }
 
-/* "hyo2/iso8211/iso8211.pyx":276
+/* "hyo2/enc/lib/iso8211/iso8211.pyx":276
  *         return deref(self._p).input_blob_size()
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -10664,21 +10664,21 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_16blob_size(struct __
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_19__str__(PyObject *__pyx_v_self); /*proto*/
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_19__str__(PyObject *__pyx_v_self) {
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_19__str__(PyObject *__pyx_v_self); /*proto*/
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_19__str__(PyObject *__pyx_v_self) {
   CYTHON_UNUSED PyObject *const *__pyx_kwvalues;
   PyObject *__pyx_r = 0;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__str__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_18__str__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_18__str__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_18__str__(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_18__str__(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
   PyObject *__pyx_v_msg = NULL;
   PyObject *__pyx_v_i = NULL;
   PyObject *__pyx_v_idx = NULL;
@@ -10697,7 +10697,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_18__str__(struct __py
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/iso8211/iso8211.pyx":277
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":277
  * 
  *     def __str__(self):
  *         msg = "Records: %d\n" % len(self.input_indices)             # <<<<<<<<<<<<<<
@@ -10716,7 +10716,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_18__str__(struct __py
   __pyx_v_msg = ((PyObject*)__pyx_t_3);
   __pyx_t_3 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":278
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":278
  *     def __str__(self):
  *         msg = "Records: %d\n" % len(self.input_indices)
  *         for i, idx in enumerate(self.input_indices):             # <<<<<<<<<<<<<<
@@ -10790,7 +10790,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_18__str__(struct __py
     __pyx_t_3 = __pyx_t_1;
     __pyx_t_1 = 0;
 
-    /* "hyo2/iso8211/iso8211.pyx":279
+    /* "hyo2/enc/lib/iso8211/iso8211.pyx":279
  *         msg = "Records: %d\n" % len(self.input_indices)
  *         for i, idx in enumerate(self.input_indices):
  *             msg += "- %03d %s\n" % (i, idx)             # <<<<<<<<<<<<<<
@@ -10835,7 +10835,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_18__str__(struct __py
     __Pyx_DECREF_SET(__pyx_v_msg, ((PyObject*)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/iso8211/iso8211.pyx":278
+    /* "hyo2/enc/lib/iso8211/iso8211.pyx":278
  *     def __str__(self):
  *         msg = "Records: %d\n" % len(self.input_indices)
  *         for i, idx in enumerate(self.input_indices):             # <<<<<<<<<<<<<<
@@ -10846,7 +10846,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_18__str__(struct __py
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":280
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":280
  *         for i, idx in enumerate(self.input_indices):
  *             msg += "- %03d %s\n" % (i, idx)
  *         return msg             # <<<<<<<<<<<<<<
@@ -10856,7 +10856,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_18__str__(struct __py
   __pyx_r = __pyx_v_msg;
   goto __pyx_L0;
 
-  /* "hyo2/iso8211/iso8211.pyx":276
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":276
  *         return deref(self._p).input_blob_size()
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -10870,7 +10870,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_18__str__(struct __py
   __Pyx_XDECREF(__pyx_t_3);
   __Pyx_XDECREF(__pyx_t_4);
   __Pyx_XDECREF(__pyx_t_8);
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.__str__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XDECREF(__pyx_v_msg);
@@ -10888,15 +10888,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_18__str__(struct __py
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_21__reduce_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_21__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_21__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_21__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_21__reduce_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_21__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_21__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_21__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -10921,14 +10921,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   if (unlikely(__pyx_nargs > 0)) {
     __Pyx_RaiseArgtupleInvalid("__reduce_cython__", 1, 0, 0, __pyx_nargs); return NULL;}
   if (unlikely(__pyx_kwds) && __Pyx_NumKwargs_FASTCALL(__pyx_kwds) && unlikely(!__Pyx_CheckKeywordStrings(__pyx_kwds, "__reduce_cython__", 0))) return NULL;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_20__reduce_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_20__reduce_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_20__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_20__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -10953,7 +10953,7 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_20__reduce_cython__(C
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
@@ -10968,15 +10968,15 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_20__reduce_cython__(C
  */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_23__setstate_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_23__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_23__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_23__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_23__setstate_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_23__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_23__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_23__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -11046,11 +11046,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       __Pyx_Arg_XDECREF_FASTCALL(values[__pyx_temp]);
     }
   }
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_22__setstate_cython__(((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)__pyx_v_self), __pyx_v___pyx_state);
+  __pyx_r = __pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_22__setstate_cython__(((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)__pyx_v_self), __pyx_v___pyx_state);
 
   /* function exit code */
   {
@@ -11063,7 +11063,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_22__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_22__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -11088,16 +11088,16 @@ static PyObject *__pyx_pf_4hyo2_7iso8211_7iso8211_7Iso8211_22__setstate_cython__
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("hyo2.iso8211.iso8211.Iso8211.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("hyo2.enc.lib.iso8211.iso8211.Iso8211.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Leader __pyx_vtable_4hyo2_7iso8211_7iso8211_Leader;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader;
 
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Leader(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *p;
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *p;
   PyObject *o;
   #if CYTHON_COMPILING_IN_LIMITED_API
   allocfunc alloc_func = (allocfunc)PyType_GetSlot(t, Py_tp_alloc);
@@ -11110,21 +11110,21 @@ static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Leader(PyTypeObject *t, CY
   }
   if (unlikely(!o)) return 0;
   #endif
-  p = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)o);
-  p->__pyx_vtab = __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Leader;
+  p = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)o);
+  p->__pyx_vtab = __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader;
   new((void*)&(p->_p)) std::tr1::shared_ptr<hyo::Leader> ();
-  if (unlikely(__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
+  if (unlikely(__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
   return o;
   bad:
   Py_DECREF(o); o = 0;
   return NULL;
 }
 
-static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Leader(PyObject *o) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *p = (struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *)o;
+static void __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader(PyObject *o) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *p = (struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *)o;
   #if CYTHON_USE_TP_FINALIZE
   if (unlikely((PY_VERSION_HEX >= 0x03080000 || __Pyx_PyType_HasFeature(Py_TYPE(o), Py_TPFLAGS_HAVE_FINALIZE)) && __Pyx_PyObject_GetSlot(o, tp_finalize, destructor)) && (!PyType_IS_GC(Py_TYPE(o)) || !__Pyx_PyObject_GC_IsFinalized(o))) {
-    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Leader) {
+    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader) {
       if (PyObject_CallFinalizerFromDealloc(o)) return;
     }
   }
@@ -11140,13 +11140,13 @@ static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Leader(PyObject *o) {
   #endif
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_6Leader_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid_1__get__(o);
 }
 
-static int __pyx_setprop_4hyo2_7iso8211_7iso8211_6Leader_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
+static int __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
   if (v) {
-    return __pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_8is_valid_3__set__(o, v);
+    return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_8is_valid_3__set__(o, v);
   }
   else {
     PyErr_SetString(PyExc_NotImplementedError, "__del__");
@@ -11154,41 +11154,41 @@ static int __pyx_setprop_4hyo2_7iso8211_7iso8211_6Leader_is_valid(PyObject *o, P
   }
 }
 
-static PyMethodDef __pyx_methods_4hyo2_7iso8211_7iso8211_Leader[] = {
-  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+static PyMethodDef __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader[] = {
+  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {0, 0, 0, 0}
 };
 
-static struct PyGetSetDef __pyx_getsets_4hyo2_7iso8211_7iso8211_Leader[] = {
-  {(char *)"is_valid", __pyx_getprop_4hyo2_7iso8211_7iso8211_6Leader_is_valid, __pyx_setprop_4hyo2_7iso8211_7iso8211_6Leader_is_valid, (char *)0, 0},
+static struct PyGetSetDef __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader[] = {
+  {(char *)"is_valid", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_is_valid, __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_is_valid, (char *)0, 0},
   {0, 0, 0, 0, 0}
 };
 #if CYTHON_USE_TYPE_SPECS
-static PyType_Slot __pyx_type_4hyo2_7iso8211_7iso8211_Leader_slots[] = {
-  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Leader},
-  {Py_tp_str, (void *)__pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_5__str__},
-  {Py_tp_methods, (void *)__pyx_methods_4hyo2_7iso8211_7iso8211_Leader},
-  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_7iso8211_7iso8211_Leader},
-  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_7iso8211_7iso8211_Leader},
+static PyType_Slot __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader_slots[] = {
+  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader},
+  {Py_tp_str, (void *)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_5__str__},
+  {Py_tp_methods, (void *)__pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader},
+  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader},
+  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader},
   {0, 0},
 };
-static PyType_Spec __pyx_type_4hyo2_7iso8211_7iso8211_Leader_spec = {
-  "hyo2.iso8211.iso8211.Leader",
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader),
+static PyType_Spec __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader_spec = {
+  "hyo2.enc.lib.iso8211.iso8211.Leader",
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader),
   0,
   Py_TPFLAGS_DEFAULT|Py_TPFLAGS_HAVE_VERSION_TAG|Py_TPFLAGS_CHECKTYPES|Py_TPFLAGS_HAVE_NEWBUFFER|Py_TPFLAGS_BASETYPE,
-  __pyx_type_4hyo2_7iso8211_7iso8211_Leader_slots,
+  __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader_slots,
 };
 #else
 
-static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Leader = {
+static PyTypeObject __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader = {
   PyVarObject_HEAD_INIT(0, 0)
-  "hyo2.iso8211.iso8211.""Leader", /*tp_name*/
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader), /*tp_basicsize*/
+  "hyo2.enc.lib.iso8211.iso8211.""Leader", /*tp_name*/
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader), /*tp_basicsize*/
   0, /*tp_itemsize*/
-  __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Leader, /*tp_dealloc*/
+  __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader, /*tp_dealloc*/
   #if PY_VERSION_HEX < 0x030800b4
   0, /*tp_print*/
   #endif
@@ -11209,7 +11209,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Leader = {
   0, /*tp_as_mapping*/
   0, /*tp_hash*/
   0, /*tp_call*/
-  __pyx_pw_4hyo2_7iso8211_7iso8211_6Leader_5__str__, /*tp_str*/
+  __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_5__str__, /*tp_str*/
   0, /*tp_getattro*/
   0, /*tp_setattro*/
   0, /*tp_as_buffer*/
@@ -11221,9 +11221,9 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Leader = {
   0, /*tp_weaklistoffset*/
   0, /*tp_iter*/
   0, /*tp_iternext*/
-  __pyx_methods_4hyo2_7iso8211_7iso8211_Leader, /*tp_methods*/
+  __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader, /*tp_methods*/
   0, /*tp_members*/
-  __pyx_getsets_4hyo2_7iso8211_7iso8211_Leader, /*tp_getset*/
+  __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader, /*tp_getset*/
   0, /*tp_base*/
   0, /*tp_dict*/
   0, /*tp_descr_get*/
@@ -11233,7 +11233,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Leader = {
   #endif
   0, /*tp_init*/
   0, /*tp_alloc*/
-  __pyx_tp_new_4hyo2_7iso8211_7iso8211_Leader, /*tp_new*/
+  __pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader, /*tp_new*/
   0, /*tp_free*/
   0, /*tp_is_gc*/
   0, /*tp_bases*/
@@ -11264,10 +11264,10 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Leader = {
   #endif
 };
 #endif
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Directory __pyx_vtable_4hyo2_7iso8211_7iso8211_Directory;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory;
 
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Directory(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *p;
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *p;
   PyObject *o;
   #if CYTHON_COMPILING_IN_LIMITED_API
   allocfunc alloc_func = (allocfunc)PyType_GetSlot(t, Py_tp_alloc);
@@ -11280,21 +11280,21 @@ static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Directory(PyTypeObject *t,
   }
   if (unlikely(!o)) return 0;
   #endif
-  p = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *)o);
-  p->__pyx_vtab = __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Directory;
+  p = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)o);
+  p->__pyx_vtab = __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory;
   new((void*)&(p->_p)) std::tr1::shared_ptr<hyo::Directory> ();
-  if (unlikely(__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
+  if (unlikely(__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
   return o;
   bad:
   Py_DECREF(o); o = 0;
   return NULL;
 }
 
-static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Directory(PyObject *o) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *p = (struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *)o;
+static void __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory(PyObject *o) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *p = (struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *)o;
   #if CYTHON_USE_TP_FINALIZE
   if (unlikely((PY_VERSION_HEX >= 0x03080000 || __Pyx_PyType_HasFeature(Py_TYPE(o), Py_TPFLAGS_HAVE_FINALIZE)) && __Pyx_PyObject_GetSlot(o, tp_finalize, destructor)) && (!PyType_IS_GC(Py_TYPE(o)) || !__Pyx_PyObject_GC_IsFinalized(o))) {
-    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Directory) {
+    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory) {
       if (PyObject_CallFinalizerFromDealloc(o)) return;
     }
   }
@@ -11310,13 +11310,13 @@ static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Directory(PyObject *o) {
   #endif
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_9Directory_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid_1__get__(o);
 }
 
-static int __pyx_setprop_4hyo2_7iso8211_7iso8211_9Directory_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
+static int __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
   if (v) {
-    return __pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_8is_valid_3__set__(o, v);
+    return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_8is_valid_3__set__(o, v);
   }
   else {
     PyErr_SetString(PyExc_NotImplementedError, "__del__");
@@ -11324,41 +11324,41 @@ static int __pyx_setprop_4hyo2_7iso8211_7iso8211_9Directory_is_valid(PyObject *o
   }
 }
 
-static PyMethodDef __pyx_methods_4hyo2_7iso8211_7iso8211_Directory[] = {
-  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+static PyMethodDef __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory[] = {
+  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {0, 0, 0, 0}
 };
 
-static struct PyGetSetDef __pyx_getsets_4hyo2_7iso8211_7iso8211_Directory[] = {
-  {(char *)"is_valid", __pyx_getprop_4hyo2_7iso8211_7iso8211_9Directory_is_valid, __pyx_setprop_4hyo2_7iso8211_7iso8211_9Directory_is_valid, (char *)0, 0},
+static struct PyGetSetDef __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory[] = {
+  {(char *)"is_valid", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_is_valid, __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_is_valid, (char *)0, 0},
   {0, 0, 0, 0, 0}
 };
 #if CYTHON_USE_TYPE_SPECS
-static PyType_Slot __pyx_type_4hyo2_7iso8211_7iso8211_Directory_slots[] = {
-  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Directory},
-  {Py_tp_str, (void *)__pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_5__str__},
-  {Py_tp_methods, (void *)__pyx_methods_4hyo2_7iso8211_7iso8211_Directory},
-  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_7iso8211_7iso8211_Directory},
-  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_7iso8211_7iso8211_Directory},
+static PyType_Slot __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory_slots[] = {
+  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory},
+  {Py_tp_str, (void *)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_5__str__},
+  {Py_tp_methods, (void *)__pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory},
+  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory},
+  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory},
   {0, 0},
 };
-static PyType_Spec __pyx_type_4hyo2_7iso8211_7iso8211_Directory_spec = {
-  "hyo2.iso8211.iso8211.Directory",
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory),
+static PyType_Spec __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory_spec = {
+  "hyo2.enc.lib.iso8211.iso8211.Directory",
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory),
   0,
   Py_TPFLAGS_DEFAULT|Py_TPFLAGS_HAVE_VERSION_TAG|Py_TPFLAGS_CHECKTYPES|Py_TPFLAGS_HAVE_NEWBUFFER|Py_TPFLAGS_BASETYPE,
-  __pyx_type_4hyo2_7iso8211_7iso8211_Directory_slots,
+  __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory_slots,
 };
 #else
 
-static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Directory = {
+static PyTypeObject __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory = {
   PyVarObject_HEAD_INIT(0, 0)
-  "hyo2.iso8211.iso8211.""Directory", /*tp_name*/
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory), /*tp_basicsize*/
+  "hyo2.enc.lib.iso8211.iso8211.""Directory", /*tp_name*/
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory), /*tp_basicsize*/
   0, /*tp_itemsize*/
-  __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Directory, /*tp_dealloc*/
+  __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory, /*tp_dealloc*/
   #if PY_VERSION_HEX < 0x030800b4
   0, /*tp_print*/
   #endif
@@ -11379,7 +11379,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Directory = {
   0, /*tp_as_mapping*/
   0, /*tp_hash*/
   0, /*tp_call*/
-  __pyx_pw_4hyo2_7iso8211_7iso8211_9Directory_5__str__, /*tp_str*/
+  __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_5__str__, /*tp_str*/
   0, /*tp_getattro*/
   0, /*tp_setattro*/
   0, /*tp_as_buffer*/
@@ -11391,9 +11391,9 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Directory = {
   0, /*tp_weaklistoffset*/
   0, /*tp_iter*/
   0, /*tp_iternext*/
-  __pyx_methods_4hyo2_7iso8211_7iso8211_Directory, /*tp_methods*/
+  __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory, /*tp_methods*/
   0, /*tp_members*/
-  __pyx_getsets_4hyo2_7iso8211_7iso8211_Directory, /*tp_getset*/
+  __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory, /*tp_getset*/
   0, /*tp_base*/
   0, /*tp_dict*/
   0, /*tp_descr_get*/
@@ -11403,7 +11403,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Directory = {
   #endif
   0, /*tp_init*/
   0, /*tp_alloc*/
-  __pyx_tp_new_4hyo2_7iso8211_7iso8211_Directory, /*tp_new*/
+  __pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory, /*tp_new*/
   0, /*tp_free*/
   0, /*tp_is_gc*/
   0, /*tp_bases*/
@@ -11434,10 +11434,10 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Directory = {
   #endif
 };
 #endif
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Uda __pyx_vtable_4hyo2_7iso8211_7iso8211_Uda;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda;
 
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Uda(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *p;
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *p;
   PyObject *o;
   #if CYTHON_COMPILING_IN_LIMITED_API
   allocfunc alloc_func = (allocfunc)PyType_GetSlot(t, Py_tp_alloc);
@@ -11450,21 +11450,21 @@ static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Uda(PyTypeObject *t, CYTHO
   }
   if (unlikely(!o)) return 0;
   #endif
-  p = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *)o);
-  p->__pyx_vtab = __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Uda;
+  p = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *)o);
+  p->__pyx_vtab = __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda;
   new((void*)&(p->_p)) std::tr1::shared_ptr<hyo::Uda> ();
-  if (unlikely(__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
+  if (unlikely(__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
   return o;
   bad:
   Py_DECREF(o); o = 0;
   return NULL;
 }
 
-static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Uda(PyObject *o) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *p = (struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *)o;
+static void __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda(PyObject *o) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *p = (struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *)o;
   #if CYTHON_USE_TP_FINALIZE
   if (unlikely((PY_VERSION_HEX >= 0x03080000 || __Pyx_PyType_HasFeature(Py_TYPE(o), Py_TPFLAGS_HAVE_FINALIZE)) && __Pyx_PyObject_GetSlot(o, tp_finalize, destructor)) && (!PyType_IS_GC(Py_TYPE(o)) || !__Pyx_PyObject_GC_IsFinalized(o))) {
-    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Uda) {
+    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda) {
       if (PyObject_CallFinalizerFromDealloc(o)) return;
     }
   }
@@ -11480,13 +11480,13 @@ static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Uda(PyObject *o) {
   #endif
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_3Uda_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid_1__get__(o);
 }
 
-static int __pyx_setprop_4hyo2_7iso8211_7iso8211_3Uda_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
+static int __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
   if (v) {
-    return __pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_8is_valid_3__set__(o, v);
+    return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_8is_valid_3__set__(o, v);
   }
   else {
     PyErr_SetString(PyExc_NotImplementedError, "__del__");
@@ -11494,41 +11494,41 @@ static int __pyx_setprop_4hyo2_7iso8211_7iso8211_3Uda_is_valid(PyObject *o, PyOb
   }
 }
 
-static PyMethodDef __pyx_methods_4hyo2_7iso8211_7iso8211_Uda[] = {
-  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+static PyMethodDef __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda[] = {
+  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {0, 0, 0, 0}
 };
 
-static struct PyGetSetDef __pyx_getsets_4hyo2_7iso8211_7iso8211_Uda[] = {
-  {(char *)"is_valid", __pyx_getprop_4hyo2_7iso8211_7iso8211_3Uda_is_valid, __pyx_setprop_4hyo2_7iso8211_7iso8211_3Uda_is_valid, (char *)0, 0},
+static struct PyGetSetDef __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda[] = {
+  {(char *)"is_valid", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_is_valid, __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_is_valid, (char *)0, 0},
   {0, 0, 0, 0, 0}
 };
 #if CYTHON_USE_TYPE_SPECS
-static PyType_Slot __pyx_type_4hyo2_7iso8211_7iso8211_Uda_slots[] = {
-  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Uda},
-  {Py_tp_str, (void *)__pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_5__str__},
-  {Py_tp_methods, (void *)__pyx_methods_4hyo2_7iso8211_7iso8211_Uda},
-  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_7iso8211_7iso8211_Uda},
-  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_7iso8211_7iso8211_Uda},
+static PyType_Slot __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda_slots[] = {
+  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda},
+  {Py_tp_str, (void *)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_5__str__},
+  {Py_tp_methods, (void *)__pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda},
+  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda},
+  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda},
   {0, 0},
 };
-static PyType_Spec __pyx_type_4hyo2_7iso8211_7iso8211_Uda_spec = {
-  "hyo2.iso8211.iso8211.Uda",
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda),
+static PyType_Spec __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda_spec = {
+  "hyo2.enc.lib.iso8211.iso8211.Uda",
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda),
   0,
   Py_TPFLAGS_DEFAULT|Py_TPFLAGS_HAVE_VERSION_TAG|Py_TPFLAGS_CHECKTYPES|Py_TPFLAGS_HAVE_NEWBUFFER|Py_TPFLAGS_BASETYPE,
-  __pyx_type_4hyo2_7iso8211_7iso8211_Uda_slots,
+  __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda_slots,
 };
 #else
 
-static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Uda = {
+static PyTypeObject __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda = {
   PyVarObject_HEAD_INIT(0, 0)
-  "hyo2.iso8211.iso8211.""Uda", /*tp_name*/
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda), /*tp_basicsize*/
+  "hyo2.enc.lib.iso8211.iso8211.""Uda", /*tp_name*/
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda), /*tp_basicsize*/
   0, /*tp_itemsize*/
-  __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Uda, /*tp_dealloc*/
+  __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda, /*tp_dealloc*/
   #if PY_VERSION_HEX < 0x030800b4
   0, /*tp_print*/
   #endif
@@ -11549,7 +11549,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Uda = {
   0, /*tp_as_mapping*/
   0, /*tp_hash*/
   0, /*tp_call*/
-  __pyx_pw_4hyo2_7iso8211_7iso8211_3Uda_5__str__, /*tp_str*/
+  __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_5__str__, /*tp_str*/
   0, /*tp_getattro*/
   0, /*tp_setattro*/
   0, /*tp_as_buffer*/
@@ -11561,9 +11561,9 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Uda = {
   0, /*tp_weaklistoffset*/
   0, /*tp_iter*/
   0, /*tp_iternext*/
-  __pyx_methods_4hyo2_7iso8211_7iso8211_Uda, /*tp_methods*/
+  __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda, /*tp_methods*/
   0, /*tp_members*/
-  __pyx_getsets_4hyo2_7iso8211_7iso8211_Uda, /*tp_getset*/
+  __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda, /*tp_getset*/
   0, /*tp_base*/
   0, /*tp_dict*/
   0, /*tp_descr_get*/
@@ -11573,7 +11573,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Uda = {
   #endif
   0, /*tp_init*/
   0, /*tp_alloc*/
-  __pyx_tp_new_4hyo2_7iso8211_7iso8211_Uda, /*tp_new*/
+  __pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda, /*tp_new*/
   0, /*tp_free*/
   0, /*tp_is_gc*/
   0, /*tp_bases*/
@@ -11604,10 +11604,10 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Uda = {
   #endif
 };
 #endif
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dda __pyx_vtable_4hyo2_7iso8211_7iso8211_Dda;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda;
 
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Dda(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *p;
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *p;
   PyObject *o;
   #if CYTHON_COMPILING_IN_LIMITED_API
   allocfunc alloc_func = (allocfunc)PyType_GetSlot(t, Py_tp_alloc);
@@ -11620,21 +11620,21 @@ static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Dda(PyTypeObject *t, CYTHO
   }
   if (unlikely(!o)) return 0;
   #endif
-  p = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *)o);
-  p->__pyx_vtab = __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Dda;
+  p = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *)o);
+  p->__pyx_vtab = __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda;
   new((void*)&(p->_p)) std::tr1::shared_ptr<hyo::Dda> ();
-  if (unlikely(__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
+  if (unlikely(__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
   return o;
   bad:
   Py_DECREF(o); o = 0;
   return NULL;
 }
 
-static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Dda(PyObject *o) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *p = (struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *)o;
+static void __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda(PyObject *o) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *p = (struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *)o;
   #if CYTHON_USE_TP_FINALIZE
   if (unlikely((PY_VERSION_HEX >= 0x03080000 || __Pyx_PyType_HasFeature(Py_TYPE(o), Py_TPFLAGS_HAVE_FINALIZE)) && __Pyx_PyObject_GetSlot(o, tp_finalize, destructor)) && (!PyType_IS_GC(Py_TYPE(o)) || !__Pyx_PyObject_GC_IsFinalized(o))) {
-    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Dda) {
+    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda) {
       if (PyObject_CallFinalizerFromDealloc(o)) return;
     }
   }
@@ -11650,13 +11650,13 @@ static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Dda(PyObject *o) {
   #endif
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_3Dda_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid_1__get__(o);
 }
 
-static int __pyx_setprop_4hyo2_7iso8211_7iso8211_3Dda_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
+static int __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
   if (v) {
-    return __pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_8is_valid_3__set__(o, v);
+    return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_8is_valid_3__set__(o, v);
   }
   else {
     PyErr_SetString(PyExc_NotImplementedError, "__del__");
@@ -11664,41 +11664,41 @@ static int __pyx_setprop_4hyo2_7iso8211_7iso8211_3Dda_is_valid(PyObject *o, PyOb
   }
 }
 
-static PyMethodDef __pyx_methods_4hyo2_7iso8211_7iso8211_Dda[] = {
-  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+static PyMethodDef __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda[] = {
+  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {0, 0, 0, 0}
 };
 
-static struct PyGetSetDef __pyx_getsets_4hyo2_7iso8211_7iso8211_Dda[] = {
-  {(char *)"is_valid", __pyx_getprop_4hyo2_7iso8211_7iso8211_3Dda_is_valid, __pyx_setprop_4hyo2_7iso8211_7iso8211_3Dda_is_valid, (char *)0, 0},
+static struct PyGetSetDef __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda[] = {
+  {(char *)"is_valid", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_is_valid, __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_is_valid, (char *)0, 0},
   {0, 0, 0, 0, 0}
 };
 #if CYTHON_USE_TYPE_SPECS
-static PyType_Slot __pyx_type_4hyo2_7iso8211_7iso8211_Dda_slots[] = {
-  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Dda},
-  {Py_tp_str, (void *)__pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_5__str__},
-  {Py_tp_methods, (void *)__pyx_methods_4hyo2_7iso8211_7iso8211_Dda},
-  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_7iso8211_7iso8211_Dda},
-  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_7iso8211_7iso8211_Dda},
+static PyType_Slot __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda_slots[] = {
+  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda},
+  {Py_tp_str, (void *)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_5__str__},
+  {Py_tp_methods, (void *)__pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda},
+  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda},
+  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda},
   {0, 0},
 };
-static PyType_Spec __pyx_type_4hyo2_7iso8211_7iso8211_Dda_spec = {
-  "hyo2.iso8211.iso8211.Dda",
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda),
+static PyType_Spec __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda_spec = {
+  "hyo2.enc.lib.iso8211.iso8211.Dda",
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda),
   0,
   Py_TPFLAGS_DEFAULT|Py_TPFLAGS_HAVE_VERSION_TAG|Py_TPFLAGS_CHECKTYPES|Py_TPFLAGS_HAVE_NEWBUFFER|Py_TPFLAGS_BASETYPE,
-  __pyx_type_4hyo2_7iso8211_7iso8211_Dda_slots,
+  __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda_slots,
 };
 #else
 
-static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Dda = {
+static PyTypeObject __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda = {
   PyVarObject_HEAD_INIT(0, 0)
-  "hyo2.iso8211.iso8211.""Dda", /*tp_name*/
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda), /*tp_basicsize*/
+  "hyo2.enc.lib.iso8211.iso8211.""Dda", /*tp_name*/
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda), /*tp_basicsize*/
   0, /*tp_itemsize*/
-  __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Dda, /*tp_dealloc*/
+  __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda, /*tp_dealloc*/
   #if PY_VERSION_HEX < 0x030800b4
   0, /*tp_print*/
   #endif
@@ -11719,7 +11719,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Dda = {
   0, /*tp_as_mapping*/
   0, /*tp_hash*/
   0, /*tp_call*/
-  __pyx_pw_4hyo2_7iso8211_7iso8211_3Dda_5__str__, /*tp_str*/
+  __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_5__str__, /*tp_str*/
   0, /*tp_getattro*/
   0, /*tp_setattro*/
   0, /*tp_as_buffer*/
@@ -11731,9 +11731,9 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Dda = {
   0, /*tp_weaklistoffset*/
   0, /*tp_iter*/
   0, /*tp_iternext*/
-  __pyx_methods_4hyo2_7iso8211_7iso8211_Dda, /*tp_methods*/
+  __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda, /*tp_methods*/
   0, /*tp_members*/
-  __pyx_getsets_4hyo2_7iso8211_7iso8211_Dda, /*tp_getset*/
+  __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda, /*tp_getset*/
   0, /*tp_base*/
   0, /*tp_dict*/
   0, /*tp_descr_get*/
@@ -11743,7 +11743,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Dda = {
   #endif
   0, /*tp_init*/
   0, /*tp_alloc*/
-  __pyx_tp_new_4hyo2_7iso8211_7iso8211_Dda, /*tp_new*/
+  __pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda, /*tp_new*/
   0, /*tp_free*/
   0, /*tp_is_gc*/
   0, /*tp_bases*/
@@ -11774,10 +11774,10 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Dda = {
   #endif
 };
 #endif
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddr __pyx_vtable_4hyo2_7iso8211_7iso8211_Ddr;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr;
 
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Ddr(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *p;
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *p;
   PyObject *o;
   #if CYTHON_COMPILING_IN_LIMITED_API
   allocfunc alloc_func = (allocfunc)PyType_GetSlot(t, Py_tp_alloc);
@@ -11790,21 +11790,21 @@ static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Ddr(PyTypeObject *t, CYTHO
   }
   if (unlikely(!o)) return 0;
   #endif
-  p = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)o);
-  p->__pyx_vtab = __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Ddr;
+  p = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)o);
+  p->__pyx_vtab = __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr;
   new((void*)&(p->_p)) std::tr1::shared_ptr<hyo::Ddr> ();
-  if (unlikely(__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
+  if (unlikely(__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
   return o;
   bad:
   Py_DECREF(o); o = 0;
   return NULL;
 }
 
-static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Ddr(PyObject *o) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *p = (struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *)o;
+static void __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr(PyObject *o) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *p = (struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *)o;
   #if CYTHON_USE_TP_FINALIZE
   if (unlikely((PY_VERSION_HEX >= 0x03080000 || __Pyx_PyType_HasFeature(Py_TYPE(o), Py_TPFLAGS_HAVE_FINALIZE)) && __Pyx_PyObject_GetSlot(o, tp_finalize, destructor)) && (!PyType_IS_GC(Py_TYPE(o)) || !__Pyx_PyObject_GC_IsFinalized(o))) {
-    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Ddr) {
+    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr) {
       if (PyObject_CallFinalizerFromDealloc(o)) return;
     }
   }
@@ -11820,13 +11820,13 @@ static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Ddr(PyObject *o) {
   #endif
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddr_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid_1__get__(o);
 }
 
-static int __pyx_setprop_4hyo2_7iso8211_7iso8211_3Ddr_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
+static int __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
   if (v) {
-    return __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_8is_valid_3__set__(o, v);
+    return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_8is_valid_3__set__(o, v);
   }
   else {
     PyErr_SetString(PyExc_NotImplementedError, "__del__");
@@ -11834,56 +11834,56 @@ static int __pyx_setprop_4hyo2_7iso8211_7iso8211_3Ddr_is_valid(PyObject *o, PyOb
   }
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddr_leader(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_6leader_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_leader(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_6leader_1__get__(o);
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddr_directory(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_9directory_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_directory(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9directory_1__get__(o);
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddr_dda(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_3dda_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_dda(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3dda_1__get__(o);
 }
 
-static PyMethodDef __pyx_methods_4hyo2_7iso8211_7iso8211_Ddr[] = {
-  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+static PyMethodDef __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr[] = {
+  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {0, 0, 0, 0}
 };
 
-static struct PyGetSetDef __pyx_getsets_4hyo2_7iso8211_7iso8211_Ddr[] = {
-  {(char *)"is_valid", __pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddr_is_valid, __pyx_setprop_4hyo2_7iso8211_7iso8211_3Ddr_is_valid, (char *)0, 0},
-  {(char *)"leader", __pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddr_leader, 0, (char *)0, 0},
-  {(char *)"directory", __pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddr_directory, 0, (char *)0, 0},
-  {(char *)"dda", __pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddr_dda, 0, (char *)0, 0},
+static struct PyGetSetDef __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr[] = {
+  {(char *)"is_valid", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_is_valid, __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_is_valid, (char *)0, 0},
+  {(char *)"leader", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_leader, 0, (char *)0, 0},
+  {(char *)"directory", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_directory, 0, (char *)0, 0},
+  {(char *)"dda", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_dda, 0, (char *)0, 0},
   {0, 0, 0, 0, 0}
 };
 #if CYTHON_USE_TYPE_SPECS
-static PyType_Slot __pyx_type_4hyo2_7iso8211_7iso8211_Ddr_slots[] = {
-  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Ddr},
-  {Py_tp_str, (void *)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_5__str__},
-  {Py_tp_methods, (void *)__pyx_methods_4hyo2_7iso8211_7iso8211_Ddr},
-  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_7iso8211_7iso8211_Ddr},
-  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_7iso8211_7iso8211_Ddr},
+static PyType_Slot __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr_slots[] = {
+  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr},
+  {Py_tp_str, (void *)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_5__str__},
+  {Py_tp_methods, (void *)__pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr},
+  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr},
+  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr},
   {0, 0},
 };
-static PyType_Spec __pyx_type_4hyo2_7iso8211_7iso8211_Ddr_spec = {
-  "hyo2.iso8211.iso8211.Ddr",
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr),
+static PyType_Spec __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr_spec = {
+  "hyo2.enc.lib.iso8211.iso8211.Ddr",
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr),
   0,
   Py_TPFLAGS_DEFAULT|Py_TPFLAGS_HAVE_VERSION_TAG|Py_TPFLAGS_CHECKTYPES|Py_TPFLAGS_HAVE_NEWBUFFER|Py_TPFLAGS_BASETYPE,
-  __pyx_type_4hyo2_7iso8211_7iso8211_Ddr_slots,
+  __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr_slots,
 };
 #else
 
-static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Ddr = {
+static PyTypeObject __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr = {
   PyVarObject_HEAD_INIT(0, 0)
-  "hyo2.iso8211.iso8211.""Ddr", /*tp_name*/
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr), /*tp_basicsize*/
+  "hyo2.enc.lib.iso8211.iso8211.""Ddr", /*tp_name*/
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr), /*tp_basicsize*/
   0, /*tp_itemsize*/
-  __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Ddr, /*tp_dealloc*/
+  __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr, /*tp_dealloc*/
   #if PY_VERSION_HEX < 0x030800b4
   0, /*tp_print*/
   #endif
@@ -11904,7 +11904,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Ddr = {
   0, /*tp_as_mapping*/
   0, /*tp_hash*/
   0, /*tp_call*/
-  __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddr_5__str__, /*tp_str*/
+  __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_5__str__, /*tp_str*/
   0, /*tp_getattro*/
   0, /*tp_setattro*/
   0, /*tp_as_buffer*/
@@ -11916,9 +11916,9 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Ddr = {
   0, /*tp_weaklistoffset*/
   0, /*tp_iter*/
   0, /*tp_iternext*/
-  __pyx_methods_4hyo2_7iso8211_7iso8211_Ddr, /*tp_methods*/
+  __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr, /*tp_methods*/
   0, /*tp_members*/
-  __pyx_getsets_4hyo2_7iso8211_7iso8211_Ddr, /*tp_getset*/
+  __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr, /*tp_getset*/
   0, /*tp_base*/
   0, /*tp_dict*/
   0, /*tp_descr_get*/
@@ -11928,7 +11928,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Ddr = {
   #endif
   0, /*tp_init*/
   0, /*tp_alloc*/
-  __pyx_tp_new_4hyo2_7iso8211_7iso8211_Ddr, /*tp_new*/
+  __pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr, /*tp_new*/
   0, /*tp_free*/
   0, /*tp_is_gc*/
   0, /*tp_bases*/
@@ -11959,10 +11959,10 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Ddr = {
   #endif
 };
 #endif
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Dr __pyx_vtable_4hyo2_7iso8211_7iso8211_Dr;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr;
 
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Dr(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *p;
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *p;
   PyObject *o;
   #if CYTHON_COMPILING_IN_LIMITED_API
   allocfunc alloc_func = (allocfunc)PyType_GetSlot(t, Py_tp_alloc);
@@ -11975,21 +11975,21 @@ static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Dr(PyTypeObject *t, CYTHON
   }
   if (unlikely(!o)) return 0;
   #endif
-  p = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)o);
-  p->__pyx_vtab = __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Dr;
+  p = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)o);
+  p->__pyx_vtab = __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr;
   new((void*)&(p->_p)) std::tr1::shared_ptr<hyo::Dr> ();
-  if (unlikely(__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
+  if (unlikely(__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
   return o;
   bad:
   Py_DECREF(o); o = 0;
   return NULL;
 }
 
-static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Dr(PyObject *o) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *p = (struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *)o;
+static void __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr(PyObject *o) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *p = (struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *)o;
   #if CYTHON_USE_TP_FINALIZE
   if (unlikely((PY_VERSION_HEX >= 0x03080000 || __Pyx_PyType_HasFeature(Py_TYPE(o), Py_TPFLAGS_HAVE_FINALIZE)) && __Pyx_PyObject_GetSlot(o, tp_finalize, destructor)) && (!PyType_IS_GC(Py_TYPE(o)) || !__Pyx_PyObject_GC_IsFinalized(o))) {
-    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Dr) {
+    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr) {
       if (PyObject_CallFinalizerFromDealloc(o)) return;
     }
   }
@@ -12005,13 +12005,13 @@ static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Dr(PyObject *o) {
   #endif
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_2Dr_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid_1__get__(o);
 }
 
-static int __pyx_setprop_4hyo2_7iso8211_7iso8211_2Dr_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
+static int __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
   if (v) {
-    return __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_8is_valid_3__set__(o, v);
+    return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_8is_valid_3__set__(o, v);
   }
   else {
     PyErr_SetString(PyExc_NotImplementedError, "__del__");
@@ -12019,56 +12019,56 @@ static int __pyx_setprop_4hyo2_7iso8211_7iso8211_2Dr_is_valid(PyObject *o, PyObj
   }
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_2Dr_leader(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_6leader_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_leader(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_6leader_1__get__(o);
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_2Dr_directory(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_9directory_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_directory(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9directory_1__get__(o);
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_2Dr_uda(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_3uda_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_uda(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3uda_1__get__(o);
 }
 
-static PyMethodDef __pyx_methods_4hyo2_7iso8211_7iso8211_Dr[] = {
-  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+static PyMethodDef __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr[] = {
+  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {0, 0, 0, 0}
 };
 
-static struct PyGetSetDef __pyx_getsets_4hyo2_7iso8211_7iso8211_Dr[] = {
-  {(char *)"is_valid", __pyx_getprop_4hyo2_7iso8211_7iso8211_2Dr_is_valid, __pyx_setprop_4hyo2_7iso8211_7iso8211_2Dr_is_valid, (char *)0, 0},
-  {(char *)"leader", __pyx_getprop_4hyo2_7iso8211_7iso8211_2Dr_leader, 0, (char *)0, 0},
-  {(char *)"directory", __pyx_getprop_4hyo2_7iso8211_7iso8211_2Dr_directory, 0, (char *)0, 0},
-  {(char *)"uda", __pyx_getprop_4hyo2_7iso8211_7iso8211_2Dr_uda, 0, (char *)0, 0},
+static struct PyGetSetDef __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr[] = {
+  {(char *)"is_valid", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_is_valid, __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_is_valid, (char *)0, 0},
+  {(char *)"leader", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_leader, 0, (char *)0, 0},
+  {(char *)"directory", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_directory, 0, (char *)0, 0},
+  {(char *)"uda", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_uda, 0, (char *)0, 0},
   {0, 0, 0, 0, 0}
 };
 #if CYTHON_USE_TYPE_SPECS
-static PyType_Slot __pyx_type_4hyo2_7iso8211_7iso8211_Dr_slots[] = {
-  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Dr},
-  {Py_tp_str, (void *)__pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_5__str__},
-  {Py_tp_methods, (void *)__pyx_methods_4hyo2_7iso8211_7iso8211_Dr},
-  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_7iso8211_7iso8211_Dr},
-  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_7iso8211_7iso8211_Dr},
+static PyType_Slot __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr_slots[] = {
+  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr},
+  {Py_tp_str, (void *)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_5__str__},
+  {Py_tp_methods, (void *)__pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr},
+  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr},
+  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr},
   {0, 0},
 };
-static PyType_Spec __pyx_type_4hyo2_7iso8211_7iso8211_Dr_spec = {
-  "hyo2.iso8211.iso8211.Dr",
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr),
+static PyType_Spec __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr_spec = {
+  "hyo2.enc.lib.iso8211.iso8211.Dr",
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr),
   0,
   Py_TPFLAGS_DEFAULT|Py_TPFLAGS_HAVE_VERSION_TAG|Py_TPFLAGS_CHECKTYPES|Py_TPFLAGS_HAVE_NEWBUFFER|Py_TPFLAGS_BASETYPE,
-  __pyx_type_4hyo2_7iso8211_7iso8211_Dr_slots,
+  __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr_slots,
 };
 #else
 
-static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Dr = {
+static PyTypeObject __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr = {
   PyVarObject_HEAD_INIT(0, 0)
-  "hyo2.iso8211.iso8211.""Dr", /*tp_name*/
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr), /*tp_basicsize*/
+  "hyo2.enc.lib.iso8211.iso8211.""Dr", /*tp_name*/
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr), /*tp_basicsize*/
   0, /*tp_itemsize*/
-  __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Dr, /*tp_dealloc*/
+  __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr, /*tp_dealloc*/
   #if PY_VERSION_HEX < 0x030800b4
   0, /*tp_print*/
   #endif
@@ -12089,7 +12089,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Dr = {
   0, /*tp_as_mapping*/
   0, /*tp_hash*/
   0, /*tp_call*/
-  __pyx_pw_4hyo2_7iso8211_7iso8211_2Dr_5__str__, /*tp_str*/
+  __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_5__str__, /*tp_str*/
   0, /*tp_getattro*/
   0, /*tp_setattro*/
   0, /*tp_as_buffer*/
@@ -12101,9 +12101,9 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Dr = {
   0, /*tp_weaklistoffset*/
   0, /*tp_iter*/
   0, /*tp_iternext*/
-  __pyx_methods_4hyo2_7iso8211_7iso8211_Dr, /*tp_methods*/
+  __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr, /*tp_methods*/
   0, /*tp_members*/
-  __pyx_getsets_4hyo2_7iso8211_7iso8211_Dr, /*tp_getset*/
+  __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr, /*tp_getset*/
   0, /*tp_base*/
   0, /*tp_dict*/
   0, /*tp_descr_get*/
@@ -12113,7 +12113,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Dr = {
   #endif
   0, /*tp_init*/
   0, /*tp_alloc*/
-  __pyx_tp_new_4hyo2_7iso8211_7iso8211_Dr, /*tp_new*/
+  __pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr, /*tp_new*/
   0, /*tp_free*/
   0, /*tp_is_gc*/
   0, /*tp_bases*/
@@ -12144,10 +12144,10 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Dr = {
   #endif
 };
 #endif
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Ddf __pyx_vtable_4hyo2_7iso8211_7iso8211_Ddf;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf;
 
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Ddf(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *p;
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *p;
   PyObject *o;
   #if CYTHON_COMPILING_IN_LIMITED_API
   allocfunc alloc_func = (allocfunc)PyType_GetSlot(t, Py_tp_alloc);
@@ -12160,21 +12160,21 @@ static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Ddf(PyTypeObject *t, CYTHO
   }
   if (unlikely(!o)) return 0;
   #endif
-  p = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)o);
-  p->__pyx_vtab = __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Ddf;
+  p = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)o);
+  p->__pyx_vtab = __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf;
   new((void*)&(p->_p)) std::tr1::shared_ptr<hyo::Ddf> ();
-  if (unlikely(__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
+  if (unlikely(__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
   return o;
   bad:
   Py_DECREF(o); o = 0;
   return NULL;
 }
 
-static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Ddf(PyObject *o) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *p = (struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *)o;
+static void __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf(PyObject *o) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *p = (struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *)o;
   #if CYTHON_USE_TP_FINALIZE
   if (unlikely((PY_VERSION_HEX >= 0x03080000 || __Pyx_PyType_HasFeature(Py_TYPE(o), Py_TPFLAGS_HAVE_FINALIZE)) && __Pyx_PyObject_GetSlot(o, tp_finalize, destructor)) && (!PyType_IS_GC(Py_TYPE(o)) || !__Pyx_PyObject_GC_IsFinalized(o))) {
-    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Ddf) {
+    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf) {
       if (PyObject_CallFinalizerFromDealloc(o)) return;
     }
   }
@@ -12190,13 +12190,13 @@ static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Ddf(PyObject *o) {
   #endif
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddf_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_is_valid(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid_1__get__(o);
 }
 
-static int __pyx_setprop_4hyo2_7iso8211_7iso8211_3Ddf_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
+static int __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_is_valid(PyObject *o, PyObject *v, CYTHON_UNUSED void *x) {
   if (v) {
-    return __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_8is_valid_3__set__(o, v);
+    return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_8is_valid_3__set__(o, v);
   }
   else {
     PyErr_SetString(PyExc_NotImplementedError, "__del__");
@@ -12204,51 +12204,51 @@ static int __pyx_setprop_4hyo2_7iso8211_7iso8211_3Ddf_is_valid(PyObject *o, PyOb
   }
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddf_ddr(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_3ddr_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_ddr(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3ddr_1__get__(o);
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddf_drs(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_3drs_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_drs(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3drs_1__get__(o);
 }
 
-static PyMethodDef __pyx_methods_4hyo2_7iso8211_7iso8211_Ddf[] = {
-  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+static PyMethodDef __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf[] = {
+  {"validate", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3validate, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_7__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_9__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {0, 0, 0, 0}
 };
 
-static struct PyGetSetDef __pyx_getsets_4hyo2_7iso8211_7iso8211_Ddf[] = {
-  {(char *)"is_valid", __pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddf_is_valid, __pyx_setprop_4hyo2_7iso8211_7iso8211_3Ddf_is_valid, (char *)0, 0},
-  {(char *)"ddr", __pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddf_ddr, 0, (char *)0, 0},
-  {(char *)"drs", __pyx_getprop_4hyo2_7iso8211_7iso8211_3Ddf_drs, 0, (char *)0, 0},
+static struct PyGetSetDef __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf[] = {
+  {(char *)"is_valid", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_is_valid, __pyx_setprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_is_valid, (char *)0, 0},
+  {(char *)"ddr", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_ddr, 0, (char *)0, 0},
+  {(char *)"drs", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_drs, 0, (char *)0, 0},
   {0, 0, 0, 0, 0}
 };
 #if CYTHON_USE_TYPE_SPECS
-static PyType_Slot __pyx_type_4hyo2_7iso8211_7iso8211_Ddf_slots[] = {
-  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Ddf},
-  {Py_tp_str, (void *)__pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_5__str__},
-  {Py_tp_methods, (void *)__pyx_methods_4hyo2_7iso8211_7iso8211_Ddf},
-  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_7iso8211_7iso8211_Ddf},
-  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_7iso8211_7iso8211_Ddf},
+static PyType_Slot __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf_slots[] = {
+  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf},
+  {Py_tp_str, (void *)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_5__str__},
+  {Py_tp_methods, (void *)__pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf},
+  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf},
+  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf},
   {0, 0},
 };
-static PyType_Spec __pyx_type_4hyo2_7iso8211_7iso8211_Ddf_spec = {
-  "hyo2.iso8211.iso8211.Ddf",
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf),
+static PyType_Spec __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf_spec = {
+  "hyo2.enc.lib.iso8211.iso8211.Ddf",
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf),
   0,
   Py_TPFLAGS_DEFAULT|Py_TPFLAGS_HAVE_VERSION_TAG|Py_TPFLAGS_CHECKTYPES|Py_TPFLAGS_HAVE_NEWBUFFER|Py_TPFLAGS_BASETYPE,
-  __pyx_type_4hyo2_7iso8211_7iso8211_Ddf_slots,
+  __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf_slots,
 };
 #else
 
-static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Ddf = {
+static PyTypeObject __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf = {
   PyVarObject_HEAD_INIT(0, 0)
-  "hyo2.iso8211.iso8211.""Ddf", /*tp_name*/
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf), /*tp_basicsize*/
+  "hyo2.enc.lib.iso8211.iso8211.""Ddf", /*tp_name*/
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf), /*tp_basicsize*/
   0, /*tp_itemsize*/
-  __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Ddf, /*tp_dealloc*/
+  __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf, /*tp_dealloc*/
   #if PY_VERSION_HEX < 0x030800b4
   0, /*tp_print*/
   #endif
@@ -12269,7 +12269,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Ddf = {
   0, /*tp_as_mapping*/
   0, /*tp_hash*/
   0, /*tp_call*/
-  __pyx_pw_4hyo2_7iso8211_7iso8211_3Ddf_5__str__, /*tp_str*/
+  __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_5__str__, /*tp_str*/
   0, /*tp_getattro*/
   0, /*tp_setattro*/
   0, /*tp_as_buffer*/
@@ -12281,9 +12281,9 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Ddf = {
   0, /*tp_weaklistoffset*/
   0, /*tp_iter*/
   0, /*tp_iternext*/
-  __pyx_methods_4hyo2_7iso8211_7iso8211_Ddf, /*tp_methods*/
+  __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf, /*tp_methods*/
   0, /*tp_members*/
-  __pyx_getsets_4hyo2_7iso8211_7iso8211_Ddf, /*tp_getset*/
+  __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf, /*tp_getset*/
   0, /*tp_base*/
   0, /*tp_dict*/
   0, /*tp_descr_get*/
@@ -12293,7 +12293,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Ddf = {
   #endif
   0, /*tp_init*/
   0, /*tp_alloc*/
-  __pyx_tp_new_4hyo2_7iso8211_7iso8211_Ddf, /*tp_new*/
+  __pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf, /*tp_new*/
   0, /*tp_free*/
   0, /*tp_is_gc*/
   0, /*tp_bases*/
@@ -12324,10 +12324,10 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Ddf = {
   #endif
 };
 #endif
-static struct __pyx_vtabstruct_4hyo2_7iso8211_7iso8211_Index __pyx_vtable_4hyo2_7iso8211_7iso8211_Index;
+static struct __pyx_vtabstruct_4hyo2_3enc_3lib_7iso8211_7iso8211_Index __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Index;
 
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Index(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *p;
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Index(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *p;
   PyObject *o;
   #if CYTHON_COMPILING_IN_LIMITED_API
   allocfunc alloc_func = (allocfunc)PyType_GetSlot(t, Py_tp_alloc);
@@ -12340,21 +12340,21 @@ static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Index(PyTypeObject *t, CYT
   }
   if (unlikely(!o)) return 0;
   #endif
-  p = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *)o);
-  p->__pyx_vtab = __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Index;
+  p = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)o);
+  p->__pyx_vtab = __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Index;
   new((void*)&(p->_p)) std::tr1::shared_ptr<hyo::Index> ();
-  if (unlikely(__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
+  if (unlikely(__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
   return o;
   bad:
   Py_DECREF(o); o = 0;
   return NULL;
 }
 
-static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Index(PyObject *o) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *p = (struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *)o;
+static void __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Index(PyObject *o) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *p = (struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *)o;
   #if CYTHON_USE_TP_FINALIZE
   if (unlikely((PY_VERSION_HEX >= 0x03080000 || __Pyx_PyType_HasFeature(Py_TYPE(o), Py_TPFLAGS_HAVE_FINALIZE)) && __Pyx_PyObject_GetSlot(o, tp_finalize, destructor)) && (!PyType_IS_GC(Py_TYPE(o)) || !__Pyx_PyObject_GC_IsFinalized(o))) {
-    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Index) {
+    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Index) {
       if (PyObject_CallFinalizerFromDealloc(o)) return;
     }
   }
@@ -12370,59 +12370,59 @@ static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Index(PyObject *o) {
   #endif
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_5Index_id(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_5Index_2id_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_id(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_2id_1__get__(o);
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_5Index_idx(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_5Index_3idx_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_idx(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_3idx_1__get__(o);
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_5Index_offset(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_5Index_6offset_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_offset(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_6offset_1__get__(o);
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_5Index_rec_len(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_5Index_7rec_len_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_rec_len(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7rec_len_1__get__(o);
 }
 
-static PyMethodDef __pyx_methods_4hyo2_7iso8211_7iso8211_Index[] = {
-  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_5__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_7__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+static PyMethodDef __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Index[] = {
+  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_5__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {0, 0, 0, 0}
 };
 
-static struct PyGetSetDef __pyx_getsets_4hyo2_7iso8211_7iso8211_Index[] = {
-  {(char *)"id", __pyx_getprop_4hyo2_7iso8211_7iso8211_5Index_id, 0, (char *)0, 0},
-  {(char *)"idx", __pyx_getprop_4hyo2_7iso8211_7iso8211_5Index_idx, 0, (char *)0, 0},
-  {(char *)"offset", __pyx_getprop_4hyo2_7iso8211_7iso8211_5Index_offset, 0, (char *)0, 0},
-  {(char *)"rec_len", __pyx_getprop_4hyo2_7iso8211_7iso8211_5Index_rec_len, 0, (char *)0, 0},
+static struct PyGetSetDef __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Index[] = {
+  {(char *)"id", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_id, 0, (char *)0, 0},
+  {(char *)"idx", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_idx, 0, (char *)0, 0},
+  {(char *)"offset", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_offset, 0, (char *)0, 0},
+  {(char *)"rec_len", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_rec_len, 0, (char *)0, 0},
   {0, 0, 0, 0, 0}
 };
 #if CYTHON_USE_TYPE_SPECS
-static PyType_Slot __pyx_type_4hyo2_7iso8211_7iso8211_Index_slots[] = {
-  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Index},
-  {Py_tp_str, (void *)__pyx_pw_4hyo2_7iso8211_7iso8211_5Index_3__str__},
-  {Py_tp_methods, (void *)__pyx_methods_4hyo2_7iso8211_7iso8211_Index},
-  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_7iso8211_7iso8211_Index},
-  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_7iso8211_7iso8211_Index},
+static PyType_Slot __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index_slots[] = {
+  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Index},
+  {Py_tp_str, (void *)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_3__str__},
+  {Py_tp_methods, (void *)__pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Index},
+  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Index},
+  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Index},
   {0, 0},
 };
-static PyType_Spec __pyx_type_4hyo2_7iso8211_7iso8211_Index_spec = {
-  "hyo2.iso8211.iso8211.Index",
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index),
+static PyType_Spec __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index_spec = {
+  "hyo2.enc.lib.iso8211.iso8211.Index",
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index),
   0,
   Py_TPFLAGS_DEFAULT|Py_TPFLAGS_HAVE_VERSION_TAG|Py_TPFLAGS_CHECKTYPES|Py_TPFLAGS_HAVE_NEWBUFFER|Py_TPFLAGS_BASETYPE,
-  __pyx_type_4hyo2_7iso8211_7iso8211_Index_slots,
+  __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index_slots,
 };
 #else
 
-static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Index = {
+static PyTypeObject __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index = {
   PyVarObject_HEAD_INIT(0, 0)
-  "hyo2.iso8211.iso8211.""Index", /*tp_name*/
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index), /*tp_basicsize*/
+  "hyo2.enc.lib.iso8211.iso8211.""Index", /*tp_name*/
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index), /*tp_basicsize*/
   0, /*tp_itemsize*/
-  __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Index, /*tp_dealloc*/
+  __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Index, /*tp_dealloc*/
   #if PY_VERSION_HEX < 0x030800b4
   0, /*tp_print*/
   #endif
@@ -12443,7 +12443,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Index = {
   0, /*tp_as_mapping*/
   0, /*tp_hash*/
   0, /*tp_call*/
-  __pyx_pw_4hyo2_7iso8211_7iso8211_5Index_3__str__, /*tp_str*/
+  __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_3__str__, /*tp_str*/
   0, /*tp_getattro*/
   0, /*tp_setattro*/
   0, /*tp_as_buffer*/
@@ -12455,9 +12455,9 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Index = {
   0, /*tp_weaklistoffset*/
   0, /*tp_iter*/
   0, /*tp_iternext*/
-  __pyx_methods_4hyo2_7iso8211_7iso8211_Index, /*tp_methods*/
+  __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Index, /*tp_methods*/
   0, /*tp_members*/
-  __pyx_getsets_4hyo2_7iso8211_7iso8211_Index, /*tp_getset*/
+  __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Index, /*tp_getset*/
   0, /*tp_base*/
   0, /*tp_dict*/
   0, /*tp_descr_get*/
@@ -12467,7 +12467,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Index = {
   #endif
   0, /*tp_init*/
   0, /*tp_alloc*/
-  __pyx_tp_new_4hyo2_7iso8211_7iso8211_Index, /*tp_new*/
+  __pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Index, /*tp_new*/
   0, /*tp_free*/
   0, /*tp_is_gc*/
   0, /*tp_bases*/
@@ -12499,8 +12499,8 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Index = {
 };
 #endif
 
-static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Iso8211(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *p;
+static PyObject *__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211(PyTypeObject *t, CYTHON_UNUSED PyObject *a, CYTHON_UNUSED PyObject *k) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *p;
   PyObject *o;
   #if CYTHON_COMPILING_IN_LIMITED_API
   allocfunc alloc_func = (allocfunc)PyType_GetSlot(t, Py_tp_alloc);
@@ -12513,20 +12513,20 @@ static PyObject *__pyx_tp_new_4hyo2_7iso8211_7iso8211_Iso8211(PyTypeObject *t, C
   }
   if (unlikely(!o)) return 0;
   #endif
-  p = ((struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)o);
+  p = ((struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)o);
   new((void*)&(p->_p)) std::tr1::shared_ptr<hyo::Iso8211> ();
-  if (unlikely(__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
+  if (unlikely(__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_1__cinit__(o, __pyx_empty_tuple, NULL) < 0)) goto bad;
   return o;
   bad:
   Py_DECREF(o); o = 0;
   return NULL;
 }
 
-static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Iso8211(PyObject *o) {
-  struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *p = (struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211 *)o;
+static void __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211(PyObject *o) {
+  struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *p = (struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 *)o;
   #if CYTHON_USE_TP_FINALIZE
   if (unlikely((PY_VERSION_HEX >= 0x03080000 || __Pyx_PyType_HasFeature(Py_TYPE(o), Py_TPFLAGS_HAVE_FINALIZE)) && __Pyx_PyObject_GetSlot(o, tp_finalize, destructor)) && (!PyType_IS_GC(Py_TYPE(o)) || !__Pyx_PyObject_GC_IsFinalized(o))) {
-    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Iso8211) {
+    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211) {
       if (PyObject_CallFinalizerFromDealloc(o)) return;
     }
   }
@@ -12542,57 +12542,57 @@ static void __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Iso8211(PyObject *o) {
   #endif
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_7Iso8211_input_ddf(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_9input_ddf_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_input_ddf(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9input_ddf_1__get__(o);
 }
 
-static PyObject *__pyx_getprop_4hyo2_7iso8211_7iso8211_7Iso8211_input_indices(PyObject *o, CYTHON_UNUSED void *x) {
-  return __pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_13input_indices_1__get__(o);
+static PyObject *__pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_input_indices(PyObject *o, CYTHON_UNUSED void *x) {
+  return __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13input_indices_1__get__(o);
 }
 
-static PyMethodDef __pyx_methods_4hyo2_7iso8211_7iso8211_Iso8211[] = {
-  {"set_input_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_3set_input_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"input_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_5input_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"set_output_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_7set_output_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"output_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_9output_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"set_input_blob", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_11set_input_blob, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"read", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_13read, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"write", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_15write, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"blob_size", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_17blob_size, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_21__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_23__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+static PyMethodDef __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211[] = {
+  {"set_input_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_3set_input_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"input_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_5input_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"set_output_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_7set_output_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"output_filename", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9output_filename, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"set_input_blob", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_11set_input_blob, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"read", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13read, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"write", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_15write, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"blob_size", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_17blob_size, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__reduce_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_21__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__setstate_cython__", (PyCFunction)(void*)(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_23__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {0, 0, 0, 0}
 };
 
-static struct PyGetSetDef __pyx_getsets_4hyo2_7iso8211_7iso8211_Iso8211[] = {
-  {(char *)"input_ddf", __pyx_getprop_4hyo2_7iso8211_7iso8211_7Iso8211_input_ddf, 0, (char *)0, 0},
-  {(char *)"input_indices", __pyx_getprop_4hyo2_7iso8211_7iso8211_7Iso8211_input_indices, 0, (char *)0, 0},
+static struct PyGetSetDef __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211[] = {
+  {(char *)"input_ddf", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_input_ddf, 0, (char *)0, 0},
+  {(char *)"input_indices", __pyx_getprop_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_input_indices, 0, (char *)0, 0},
   {0, 0, 0, 0, 0}
 };
 #if CYTHON_USE_TYPE_SPECS
-static PyType_Slot __pyx_type_4hyo2_7iso8211_7iso8211_Iso8211_slots[] = {
-  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Iso8211},
-  {Py_tp_str, (void *)__pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_19__str__},
-  {Py_tp_methods, (void *)__pyx_methods_4hyo2_7iso8211_7iso8211_Iso8211},
-  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_7iso8211_7iso8211_Iso8211},
-  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_7iso8211_7iso8211_Iso8211},
+static PyType_Slot __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211_slots[] = {
+  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211},
+  {Py_tp_str, (void *)__pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_19__str__},
+  {Py_tp_methods, (void *)__pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211},
+  {Py_tp_getset, (void *)__pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211},
+  {Py_tp_new, (void *)__pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211},
   {0, 0},
 };
-static PyType_Spec __pyx_type_4hyo2_7iso8211_7iso8211_Iso8211_spec = {
-  "hyo2.iso8211.iso8211.Iso8211",
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211),
+static PyType_Spec __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211_spec = {
+  "hyo2.enc.lib.iso8211.iso8211.Iso8211",
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211),
   0,
   Py_TPFLAGS_DEFAULT|Py_TPFLAGS_HAVE_VERSION_TAG|Py_TPFLAGS_CHECKTYPES|Py_TPFLAGS_HAVE_NEWBUFFER|Py_TPFLAGS_BASETYPE,
-  __pyx_type_4hyo2_7iso8211_7iso8211_Iso8211_slots,
+  __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211_slots,
 };
 #else
 
-static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Iso8211 = {
+static PyTypeObject __pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 = {
   PyVarObject_HEAD_INIT(0, 0)
-  "hyo2.iso8211.iso8211.""Iso8211", /*tp_name*/
-  sizeof(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Iso8211), /*tp_basicsize*/
+  "hyo2.enc.lib.iso8211.iso8211.""Iso8211", /*tp_name*/
+  sizeof(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211), /*tp_basicsize*/
   0, /*tp_itemsize*/
-  __pyx_tp_dealloc_4hyo2_7iso8211_7iso8211_Iso8211, /*tp_dealloc*/
+  __pyx_tp_dealloc_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, /*tp_dealloc*/
   #if PY_VERSION_HEX < 0x030800b4
   0, /*tp_print*/
   #endif
@@ -12613,7 +12613,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Iso8211 = {
   0, /*tp_as_mapping*/
   0, /*tp_hash*/
   0, /*tp_call*/
-  __pyx_pw_4hyo2_7iso8211_7iso8211_7Iso8211_19__str__, /*tp_str*/
+  __pyx_pw_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_19__str__, /*tp_str*/
   0, /*tp_getattro*/
   0, /*tp_setattro*/
   0, /*tp_as_buffer*/
@@ -12625,9 +12625,9 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Iso8211 = {
   0, /*tp_weaklistoffset*/
   0, /*tp_iter*/
   0, /*tp_iternext*/
-  __pyx_methods_4hyo2_7iso8211_7iso8211_Iso8211, /*tp_methods*/
+  __pyx_methods_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, /*tp_methods*/
   0, /*tp_members*/
-  __pyx_getsets_4hyo2_7iso8211_7iso8211_Iso8211, /*tp_getset*/
+  __pyx_getsets_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, /*tp_getset*/
   0, /*tp_base*/
   0, /*tp_dict*/
   0, /*tp_descr_get*/
@@ -12637,7 +12637,7 @@ static PyTypeObject __pyx_type_4hyo2_7iso8211_7iso8211_Iso8211 = {
   #endif
   0, /*tp_init*/
   0, /*tp_alloc*/
-  __pyx_tp_new_4hyo2_7iso8211_7iso8211_Iso8211, /*tp_new*/
+  __pyx_tp_new_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, /*tp_new*/
   0, /*tp_free*/
   0, /*tp_is_gc*/
   0, /*tp_bases*/
@@ -12744,8 +12744,8 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
     {&__pyx_n_s_filename, __pyx_k_filename, sizeof(__pyx_k_filename), 0, 0, 1, 1},
     {&__pyx_kp_u_gc, __pyx_k_gc, sizeof(__pyx_k_gc), 0, 1, 0, 0},
     {&__pyx_n_s_getstate, __pyx_k_getstate, sizeof(__pyx_k_getstate), 0, 0, 1, 1},
-    {&__pyx_n_s_hyo2_iso8211_iso8211, __pyx_k_hyo2_iso8211_iso8211, sizeof(__pyx_k_hyo2_iso8211_iso8211), 0, 0, 1, 1},
-    {&__pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_k_hyo2_iso8211_iso8211_pyx, sizeof(__pyx_k_hyo2_iso8211_iso8211_pyx), 0, 0, 1, 0},
+    {&__pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_k_hyo2_enc_lib_iso8211_iso8211, sizeof(__pyx_k_hyo2_enc_lib_iso8211_iso8211), 0, 0, 1, 1},
+    {&__pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_k_hyo2_enc_lib_iso8211_iso8211_pyx, sizeof(__pyx_k_hyo2_enc_lib_iso8211_iso8211_pyx), 0, 0, 1, 0},
     {&__pyx_n_s_input_filename, __pyx_k_input_filename, sizeof(__pyx_k_input_filename), 0, 0, 1, 1},
     {&__pyx_n_s_input_indices, __pyx_k_input_indices, sizeof(__pyx_k_input_indices), 0, 0, 1, 1},
     {&__pyx_n_s_is_coroutine, __pyx_k_is_coroutine, sizeof(__pyx_k_is_coroutine), 0, 0, 1, 1},
@@ -12789,7 +12789,7 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__Pyx_InitCachedConstants", 0);
 
-  /* "hyo2/iso8211/iso8211.pyx":13
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":13
  *         self._p.reset(new _Leader(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -12799,7 +12799,7 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
   __pyx_tuple__4 = PyTuple_Pack(1, __pyx_n_s_self); if (unlikely(!__pyx_tuple__4)) __PYX_ERR(1, 13, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__4);
   __Pyx_GIVEREF(__pyx_tuple__4);
-  __pyx_codeobj__5 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_validate, 13, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__5)) __PYX_ERR(1, 13, __pyx_L1_error)
+  __pyx_codeobj__5 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_validate, 13, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__5)) __PYX_ERR(1, 13, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
@@ -12819,7 +12819,7 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
   __Pyx_GIVEREF(__pyx_tuple__7);
   __pyx_codeobj__8 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__8)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":34
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":34
  *         self._p.reset(new _Directory(deref(ptr)))
  * 
  *     def validate(self, Leader ldr):             # <<<<<<<<<<<<<<
@@ -12829,7 +12829,7 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
   __pyx_tuple__9 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_ldr); if (unlikely(!__pyx_tuple__9)) __PYX_ERR(1, 34, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__9);
   __Pyx_GIVEREF(__pyx_tuple__9);
-  __pyx_codeobj__10 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__9, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_validate, 34, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__10)) __PYX_ERR(1, 34, __pyx_L1_error)
+  __pyx_codeobj__10 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__9, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_validate, 34, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__10)) __PYX_ERR(1, 34, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
@@ -12846,14 +12846,14 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  */
   __pyx_codeobj__12 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__12)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":55
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":55
  *         self._p.reset(new _Uda(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__13 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_validate, 55, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__13)) __PYX_ERR(1, 55, __pyx_L1_error)
+  __pyx_codeobj__13 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_validate, 55, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__13)) __PYX_ERR(1, 55, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
@@ -12870,14 +12870,14 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  */
   __pyx_codeobj__15 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__15)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":76
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":76
  *         self._p.reset(new _Dda(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__16 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_validate, 76, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__16)) __PYX_ERR(1, 76, __pyx_L1_error)
+  __pyx_codeobj__16 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_validate, 76, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__16)) __PYX_ERR(1, 76, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
@@ -12894,14 +12894,14 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  */
   __pyx_codeobj__18 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__18)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":97
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":97
  *         self._p.reset(new _Ddr(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__19 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_validate, 97, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__19)) __PYX_ERR(1, 97, __pyx_L1_error)
+  __pyx_codeobj__19 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_validate, 97, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__19)) __PYX_ERR(1, 97, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
@@ -12918,14 +12918,14 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  */
   __pyx_codeobj__21 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__21)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":136
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":136
  *         self._p.reset(new _Dr(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__22 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_validate, 136, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__22)) __PYX_ERR(1, 136, __pyx_L1_error)
+  __pyx_codeobj__22 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_validate, 136, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__22)) __PYX_ERR(1, 136, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
@@ -12942,14 +12942,14 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  */
   __pyx_codeobj__24 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__24)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":175
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":175
  *         self._p.reset(new _Ddf(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__25 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_validate, 175, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__25)) __PYX_ERR(1, 175, __pyx_L1_error)
+  __pyx_codeobj__25 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_validate, 175, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__25)) __PYX_ERR(1, 175, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
@@ -12981,7 +12981,7 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  */
   __pyx_codeobj__29 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__29)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":252
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":252
  *             return idxs
  * 
  *     def set_input_filename(self, str filename):             # <<<<<<<<<<<<<<
@@ -12991,36 +12991,36 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
   __pyx_tuple__30 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_filename); if (unlikely(!__pyx_tuple__30)) __PYX_ERR(1, 252, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__30);
   __Pyx_GIVEREF(__pyx_tuple__30);
-  __pyx_codeobj__31 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__30, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_set_input_filename, 252, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__31)) __PYX_ERR(1, 252, __pyx_L1_error)
+  __pyx_codeobj__31 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__30, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_set_input_filename, 252, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__31)) __PYX_ERR(1, 252, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":255
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":255
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  *     def input_filename(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).input_filename().decode()
  * 
  */
-  __pyx_codeobj__32 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_input_filename, 255, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__32)) __PYX_ERR(1, 255, __pyx_L1_error)
+  __pyx_codeobj__32 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_input_filename, 255, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__32)) __PYX_ERR(1, 255, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":258
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":258
  *         return deref(self._p).input_filename().decode()
  * 
  *     def set_output_filename(self, str filename):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  */
-  __pyx_codeobj__33 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__30, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_set_output_filename, 258, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__33)) __PYX_ERR(1, 258, __pyx_L1_error)
+  __pyx_codeobj__33 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__30, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_set_output_filename, 258, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__33)) __PYX_ERR(1, 258, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":261
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":261
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  *     def output_filename(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).output_filename().decode()
  * 
  */
-  __pyx_codeobj__34 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_output_filename, 261, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__34)) __PYX_ERR(1, 261, __pyx_L1_error)
+  __pyx_codeobj__34 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_output_filename, 261, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__34)) __PYX_ERR(1, 261, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":264
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":264
  *         return deref(self._p).output_filename().decode()
  * 
  *     def set_input_blob(self, bytes blob):             # <<<<<<<<<<<<<<
@@ -13030,34 +13030,34 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
   __pyx_tuple__35 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_blob); if (unlikely(!__pyx_tuple__35)) __PYX_ERR(1, 264, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__35);
   __Pyx_GIVEREF(__pyx_tuple__35);
-  __pyx_codeobj__36 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__35, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_set_input_blob, 264, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__36)) __PYX_ERR(1, 264, __pyx_L1_error)
+  __pyx_codeobj__36 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__35, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_set_input_blob, 264, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__36)) __PYX_ERR(1, 264, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":267
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":267
  *         deref(self._p).set_input_blob(blob)
  * 
  *     def read(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).read()
  * 
  */
-  __pyx_codeobj__37 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_read, 267, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__37)) __PYX_ERR(1, 267, __pyx_L1_error)
+  __pyx_codeobj__37 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_read, 267, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__37)) __PYX_ERR(1, 267, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":270
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":270
  *         deref(self._p).read()
  * 
  *     def write(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).write()
  * 
  */
-  __pyx_codeobj__38 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_write, 270, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__38)) __PYX_ERR(1, 270, __pyx_L1_error)
+  __pyx_codeobj__38 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_write, 270, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__38)) __PYX_ERR(1, 270, __pyx_L1_error)
 
-  /* "hyo2/iso8211/iso8211.pyx":273
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":273
  *         deref(self._p).write()
  * 
  *     def blob_size(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).input_blob_size()
  * 
  */
-  __pyx_codeobj__39 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_iso8211_iso8211_pyx, __pyx_n_s_blob_size, 273, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__39)) __PYX_ERR(1, 273, __pyx_L1_error)
+  __pyx_codeobj__39 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__4, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_iso8211_iso8211_pyx, __pyx_n_s_blob_size, 273, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__39)) __PYX_ERR(1, 273, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
@@ -13135,260 +13135,260 @@ static int __Pyx_modinit_type_init_code(void) {
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__Pyx_modinit_type_init_code", 0);
   /*--- Type init code ---*/
-  __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Leader = &__pyx_vtable_4hyo2_7iso8211_7iso8211_Leader;
-  __pyx_vtable_4hyo2_7iso8211_7iso8211_Leader.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Leader *, hyo::Leader *))__pyx_f_4hyo2_7iso8211_7iso8211_6Leader_clone;
+  __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader = &__pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader;
+  __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader *, hyo::Leader *))__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Leader = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_7iso8211_7iso8211_Leader_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader)) __PYX_ERR(1, 5, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_7iso8211_7iso8211_Leader_spec, __pyx_ptype_4hyo2_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader)) __PYX_ERR(1, 5, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader_spec, __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
   #else
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Leader = &__pyx_type_4hyo2_7iso8211_7iso8211_Leader;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader = &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Leader->tp_print = 0;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader->tp_print = 0;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader->tp_dictoffset && __pyx_ptype_4hyo2_7iso8211_7iso8211_Leader->tp_getattro == PyObject_GenericGetAttr)) {
-    __pyx_ptype_4hyo2_7iso8211_7iso8211_Leader->tp_getattro = __Pyx_PyObject_GenericGetAttr;
+  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader->tp_dictoffset && __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader->tp_getattro == PyObject_GenericGetAttr)) {
+    __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader, __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader, __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Leader, (PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Leader, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader) < 0) __PYX_ERR(1, 5, __pyx_L1_error)
   #endif
-  __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Directory = &__pyx_vtable_4hyo2_7iso8211_7iso8211_Directory;
-  __pyx_vtable_4hyo2_7iso8211_7iso8211_Directory.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Directory *, hyo::Directory *))__pyx_f_4hyo2_7iso8211_7iso8211_9Directory_clone;
+  __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory = &__pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory;
+  __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory *, hyo::Directory *))__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Directory = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_7iso8211_7iso8211_Directory_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory)) __PYX_ERR(1, 26, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_7iso8211_7iso8211_Directory_spec, __pyx_ptype_4hyo2_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory)) __PYX_ERR(1, 26, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory_spec, __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
   #else
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Directory = &__pyx_type_4hyo2_7iso8211_7iso8211_Directory;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory = &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Directory->tp_print = 0;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory->tp_print = 0;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory->tp_dictoffset && __pyx_ptype_4hyo2_7iso8211_7iso8211_Directory->tp_getattro == PyObject_GenericGetAttr)) {
-    __pyx_ptype_4hyo2_7iso8211_7iso8211_Directory->tp_getattro = __Pyx_PyObject_GenericGetAttr;
+  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory->tp_dictoffset && __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory->tp_getattro == PyObject_GenericGetAttr)) {
+    __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory, __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory, __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Directory, (PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Directory, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory) < 0) __PYX_ERR(1, 26, __pyx_L1_error)
   #endif
-  __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Uda = &__pyx_vtable_4hyo2_7iso8211_7iso8211_Uda;
-  __pyx_vtable_4hyo2_7iso8211_7iso8211_Uda.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Uda *, hyo::Uda *))__pyx_f_4hyo2_7iso8211_7iso8211_3Uda_clone;
+  __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda = &__pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda;
+  __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda *, hyo::Uda *))__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Uda = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_7iso8211_7iso8211_Uda_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda)) __PYX_ERR(1, 47, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_7iso8211_7iso8211_Uda_spec, __pyx_ptype_4hyo2_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda)) __PYX_ERR(1, 47, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda_spec, __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
   #else
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Uda = &__pyx_type_4hyo2_7iso8211_7iso8211_Uda;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda = &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Uda->tp_print = 0;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda->tp_print = 0;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda->tp_dictoffset && __pyx_ptype_4hyo2_7iso8211_7iso8211_Uda->tp_getattro == PyObject_GenericGetAttr)) {
-    __pyx_ptype_4hyo2_7iso8211_7iso8211_Uda->tp_getattro = __Pyx_PyObject_GenericGetAttr;
+  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda->tp_dictoffset && __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda->tp_getattro == PyObject_GenericGetAttr)) {
+    __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda, __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda, __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Uda, (PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Uda, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda) < 0) __PYX_ERR(1, 47, __pyx_L1_error)
   #endif
-  __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Dda = &__pyx_vtable_4hyo2_7iso8211_7iso8211_Dda;
-  __pyx_vtable_4hyo2_7iso8211_7iso8211_Dda.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dda *, hyo::Dda *))__pyx_f_4hyo2_7iso8211_7iso8211_3Dda_clone;
+  __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda = &__pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda;
+  __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda *, hyo::Dda *))__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Dda = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_7iso8211_7iso8211_Dda_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda)) __PYX_ERR(1, 68, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_7iso8211_7iso8211_Dda_spec, __pyx_ptype_4hyo2_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda)) __PYX_ERR(1, 68, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda_spec, __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
   #else
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Dda = &__pyx_type_4hyo2_7iso8211_7iso8211_Dda;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda = &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Dda->tp_print = 0;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda->tp_print = 0;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda->tp_dictoffset && __pyx_ptype_4hyo2_7iso8211_7iso8211_Dda->tp_getattro == PyObject_GenericGetAttr)) {
-    __pyx_ptype_4hyo2_7iso8211_7iso8211_Dda->tp_getattro = __Pyx_PyObject_GenericGetAttr;
+  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda->tp_dictoffset && __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda->tp_getattro == PyObject_GenericGetAttr)) {
+    __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda, __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda, __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Dda, (PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Dda, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda) < 0) __PYX_ERR(1, 68, __pyx_L1_error)
   #endif
-  __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Ddr = &__pyx_vtable_4hyo2_7iso8211_7iso8211_Ddr;
-  __pyx_vtable_4hyo2_7iso8211_7iso8211_Ddr.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddr *, hyo::Ddr *))__pyx_f_4hyo2_7iso8211_7iso8211_3Ddr_clone;
+  __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr = &__pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr;
+  __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr *, hyo::Ddr *))__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_7iso8211_7iso8211_Ddr_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr)) __PYX_ERR(1, 89, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_7iso8211_7iso8211_Ddr_spec, __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr)) __PYX_ERR(1, 89, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr_spec, __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
   #else
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr = &__pyx_type_4hyo2_7iso8211_7iso8211_Ddr;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr = &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr->tp_print = 0;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr->tp_print = 0;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr->tp_dictoffset && __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr->tp_getattro == PyObject_GenericGetAttr)) {
-    __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr->tp_getattro = __Pyx_PyObject_GenericGetAttr;
+  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr->tp_dictoffset && __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr->tp_getattro == PyObject_GenericGetAttr)) {
+    __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr, __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr, __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Ddr, (PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Ddr, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr) < 0) __PYX_ERR(1, 89, __pyx_L1_error)
   #endif
-  __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Dr = &__pyx_vtable_4hyo2_7iso8211_7iso8211_Dr;
-  __pyx_vtable_4hyo2_7iso8211_7iso8211_Dr.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Dr *, hyo::Dr *))__pyx_f_4hyo2_7iso8211_7iso8211_2Dr_clone;
+  __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr = &__pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr;
+  __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr *, hyo::Dr *))__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Dr = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_7iso8211_7iso8211_Dr_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr)) __PYX_ERR(1, 128, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_7iso8211_7iso8211_Dr_spec, __pyx_ptype_4hyo2_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr)) __PYX_ERR(1, 128, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr_spec, __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
   #else
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Dr = &__pyx_type_4hyo2_7iso8211_7iso8211_Dr;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr = &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Dr->tp_print = 0;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr->tp_print = 0;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr->tp_dictoffset && __pyx_ptype_4hyo2_7iso8211_7iso8211_Dr->tp_getattro == PyObject_GenericGetAttr)) {
-    __pyx_ptype_4hyo2_7iso8211_7iso8211_Dr->tp_getattro = __Pyx_PyObject_GenericGetAttr;
+  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr->tp_dictoffset && __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr->tp_getattro == PyObject_GenericGetAttr)) {
+    __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr, __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr, __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Dr, (PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Dr, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr) < 0) __PYX_ERR(1, 128, __pyx_L1_error)
   #endif
-  __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Ddf = &__pyx_vtable_4hyo2_7iso8211_7iso8211_Ddf;
-  __pyx_vtable_4hyo2_7iso8211_7iso8211_Ddf.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Ddf *, hyo::Ddf *))__pyx_f_4hyo2_7iso8211_7iso8211_3Ddf_clone;
+  __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf = &__pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf;
+  __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf *, hyo::Ddf *))__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_7iso8211_7iso8211_Ddf_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf)) __PYX_ERR(1, 167, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_7iso8211_7iso8211_Ddf_spec, __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf)) __PYX_ERR(1, 167, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf_spec, __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
   #else
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf = &__pyx_type_4hyo2_7iso8211_7iso8211_Ddf;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf = &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf->tp_print = 0;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf->tp_print = 0;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf->tp_dictoffset && __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf->tp_getattro == PyObject_GenericGetAttr)) {
-    __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf->tp_getattro = __Pyx_PyObject_GenericGetAttr;
+  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf->tp_dictoffset && __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf->tp_getattro == PyObject_GenericGetAttr)) {
+    __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf, __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf, __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Ddf, (PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Ddf, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf) < 0) __PYX_ERR(1, 167, __pyx_L1_error)
   #endif
-  __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Index = &__pyx_vtable_4hyo2_7iso8211_7iso8211_Index;
-  __pyx_vtable_4hyo2_7iso8211_7iso8211_Index.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_7iso8211_7iso8211_Index *, hyo::Index *))__pyx_f_4hyo2_7iso8211_7iso8211_5Index_clone;
+  __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Index = &__pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Index;
+  __pyx_vtable_4hyo2_3enc_3lib_7iso8211_7iso8211_Index.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_7iso8211_7iso8211_Index *, hyo::Index *))__pyx_f_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Index = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_7iso8211_7iso8211_Index_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Index)) __PYX_ERR(1, 203, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_7iso8211_7iso8211_Index_spec, __pyx_ptype_4hyo2_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index)) __PYX_ERR(1, 203, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index_spec, __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
   #else
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Index = &__pyx_type_4hyo2_7iso8211_7iso8211_Index;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index = &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Index;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Index->tp_print = 0;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index->tp_print = 0;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Index->tp_dictoffset && __pyx_ptype_4hyo2_7iso8211_7iso8211_Index->tp_getattro == PyObject_GenericGetAttr)) {
-    __pyx_ptype_4hyo2_7iso8211_7iso8211_Index->tp_getattro = __Pyx_PyObject_GenericGetAttr;
+  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index->tp_dictoffset && __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index->tp_getattro == PyObject_GenericGetAttr)) {
+    __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_7iso8211_7iso8211_Index, __pyx_vtabptr_4hyo2_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index, __pyx_vtabptr_4hyo2_3enc_3lib_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Index, (PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Index, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Index) < 0) __PYX_ERR(1, 203, __pyx_L1_error)
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_7iso8211_7iso8211_Iso8211_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211)) __PYX_ERR(1, 231, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_7iso8211_7iso8211_Iso8211_spec, __pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211) < 0) __PYX_ERR(1, 231, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211)) __PYX_ERR(1, 231, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211_spec, __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211) < 0) __PYX_ERR(1, 231, __pyx_L1_error)
   #else
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211 = &__pyx_type_4hyo2_7iso8211_7iso8211_Iso8211;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211 = &__pyx_type_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211) < 0) __PYX_ERR(1, 231, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211) < 0) __PYX_ERR(1, 231, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
-  __pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211->tp_print = 0;
+  __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211->tp_print = 0;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211->tp_dictoffset && __pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211->tp_getattro == PyObject_GenericGetAttr)) {
-    __pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211->tp_getattro = __Pyx_PyObject_GenericGetAttr;
+  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211->tp_dictoffset && __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211->tp_getattro == PyObject_GenericGetAttr)) {
+    __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Iso8211, (PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211) < 0) __PYX_ERR(1, 231, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Iso8211, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211) < 0) __PYX_ERR(1, 231, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211) < 0) __PYX_ERR(1, 231, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211) < 0) __PYX_ERR(1, 231, __pyx_L1_error)
   #endif
   __Pyx_RefNannyFinishContext();
   return 0;
@@ -13671,14 +13671,14 @@ if (!__Pyx_RefNanny) {
   #if PY_MAJOR_VERSION < 3 && (__PYX_DEFAULT_STRING_ENCODING_IS_ASCII || __PYX_DEFAULT_STRING_ENCODING_IS_DEFAULT)
   if (__Pyx_init_sys_getdefaultencoding_params() < 0) __PYX_ERR(1, 1, __pyx_L1_error)
   #endif
-  if (__pyx_module_is_main_hyo2__iso8211__iso8211) {
+  if (__pyx_module_is_main_hyo2__enc__lib__iso8211__iso8211) {
     if (PyObject_SetAttr(__pyx_m, __pyx_n_s_name, __pyx_n_s_main) < 0) __PYX_ERR(1, 1, __pyx_L1_error)
   }
   #if PY_MAJOR_VERSION >= 3
   {
     PyObject *modules = PyImport_GetModuleDict(); if (unlikely(!modules)) __PYX_ERR(1, 1, __pyx_L1_error)
-    if (!PyDict_GetItemString(modules, "hyo2.iso8211.iso8211")) {
-      if (unlikely((PyDict_SetItemString(modules, "hyo2.iso8211.iso8211", __pyx_m) < 0))) __PYX_ERR(1, 1, __pyx_L1_error)
+    if (!PyDict_GetItemString(modules, "hyo2.enc.lib.iso8211.iso8211")) {
+      if (unlikely((PyDict_SetItemString(modules, "hyo2.enc.lib.iso8211.iso8211", __pyx_m) < 0))) __PYX_ERR(1, 1, __pyx_L1_error)
     }
   }
   #endif
@@ -13699,25 +13699,25 @@ if (!__Pyx_RefNanny) {
   if (__Pyx_patch_abc() < 0) __PYX_ERR(1, 1, __pyx_L1_error)
   #endif
 
-  /* "hyo2/iso8211/iso8211.pyx":13
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":13
  *         self._p.reset(new _Leader(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_6Leader_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Leader_validate, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__5)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 13, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Leader_validate, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__5)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 13, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 13, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 13, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Leader);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Leader);
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_6Leader_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Leader___reduce_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__6)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Leader___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__6)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -13728,30 +13728,30 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_6Leader_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Leader___setstate_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__8)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_6Leader_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Leader___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__8)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":34
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":34
  *         self._p.reset(new _Directory(deref(ptr)))
  * 
  *     def validate(self, Leader ldr):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate(deref(ldr._p))
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_9Directory_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Directory_validate, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__10)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 34, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Directory_validate, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__10)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 34, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 34, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 34, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Directory);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Directory);
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_9Directory_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Directory___reduce_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__11)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Directory___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__11)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -13762,30 +13762,30 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_9Directory_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Directory___setstate_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__12)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_9Directory_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Directory___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__12)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":55
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":55
  *         self._p.reset(new _Uda(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Uda_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Uda_validate, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__13)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 55, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Uda_validate, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__13)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 55, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 55, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 55, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Uda);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Uda);
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Uda_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Uda___reduce_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__14)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Uda___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__14)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -13796,30 +13796,30 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Uda_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Uda___setstate_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__15)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Uda_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Uda___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__15)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":76
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":76
  *         self._p.reset(new _Dda(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Dda_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dda_validate, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__16)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 76, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dda_validate, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__16)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 76, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 76, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 76, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Dda);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dda);
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Dda_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dda___reduce_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__17)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dda___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__17)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -13830,30 +13830,30 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Dda_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dda___setstate_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__18)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Dda_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dda___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__18)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":97
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":97
  *         self._p.reset(new _Ddr(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddr_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddr_validate, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__19)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 97, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddr_validate, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__19)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 97, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 97, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 97, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddr);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddr);
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddr_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddr___reduce_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__20)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddr___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__20)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -13864,30 +13864,30 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddr_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddr___setstate_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__21)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddr_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddr___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__21)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":136
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":136
  *         self._p.reset(new _Dr(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_2Dr_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dr_validate, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__22)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 136, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dr_validate, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__22)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 136, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 136, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 136, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Dr);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Dr);
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_2Dr_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dr___reduce_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__23)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dr___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__23)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -13898,30 +13898,30 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_2Dr_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dr___setstate_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__24)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_2Dr_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Dr___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__24)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":175
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":175
  *         self._p.reset(new _Ddf(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddf_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddf_validate, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__25)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 175, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddf_validate, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__25)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 175, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 175, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 175, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Ddf);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Ddf);
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddf_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddf___reduce_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__26)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddf___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__26)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -13932,7 +13932,7 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_3Ddf_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddf___setstate_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__27)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_3Ddf_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Ddf___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__27)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -13942,7 +13942,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_5Index_5__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Index___reduce_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__28)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_5__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Index___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__28)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -13953,121 +13953,121 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_5Index_7__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Index___setstate_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__29)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_5Index_7__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Index___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__29)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":252
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":252
  *             return idxs
  * 
  *     def set_input_filename(self, str filename):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_3set_input_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_set_input_filename, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__31)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 252, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_3set_input_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_set_input_filename, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__31)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 252, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211, __pyx_n_s_set_input_filename, __pyx_t_2) < 0) __PYX_ERR(1, 252, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, __pyx_n_s_set_input_filename, __pyx_t_2) < 0) __PYX_ERR(1, 252, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
 
-  /* "hyo2/iso8211/iso8211.pyx":255
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":255
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  *     def input_filename(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).input_filename().decode()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_5input_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_input_filename, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__32)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 255, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_5input_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_input_filename, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__32)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 255, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211, __pyx_n_s_input_filename, __pyx_t_2) < 0) __PYX_ERR(1, 255, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, __pyx_n_s_input_filename, __pyx_t_2) < 0) __PYX_ERR(1, 255, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
 
-  /* "hyo2/iso8211/iso8211.pyx":258
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":258
  *         return deref(self._p).input_filename().decode()
  * 
  *     def set_output_filename(self, str filename):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_7set_output_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_set_output_filename, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__33)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 258, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_7set_output_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_set_output_filename, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__33)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 258, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211, __pyx_n_s_set_output_filename, __pyx_t_2) < 0) __PYX_ERR(1, 258, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, __pyx_n_s_set_output_filename, __pyx_t_2) < 0) __PYX_ERR(1, 258, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
 
-  /* "hyo2/iso8211/iso8211.pyx":261
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":261
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  *     def output_filename(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).output_filename().decode()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_9output_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_output_filename, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__34)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 261, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_9output_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_output_filename, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__34)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 261, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211, __pyx_n_s_output_filename, __pyx_t_2) < 0) __PYX_ERR(1, 261, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, __pyx_n_s_output_filename, __pyx_t_2) < 0) __PYX_ERR(1, 261, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
 
-  /* "hyo2/iso8211/iso8211.pyx":264
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":264
  *         return deref(self._p).output_filename().decode()
  * 
  *     def set_input_blob(self, bytes blob):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_input_blob(blob)
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_11set_input_blob, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_set_input_blob, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__36)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 264, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_11set_input_blob, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_set_input_blob, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__36)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 264, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211, __pyx_n_s_set_input_blob, __pyx_t_2) < 0) __PYX_ERR(1, 264, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, __pyx_n_s_set_input_blob, __pyx_t_2) < 0) __PYX_ERR(1, 264, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
 
-  /* "hyo2/iso8211/iso8211.pyx":267
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":267
  *         deref(self._p).set_input_blob(blob)
  * 
  *     def read(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).read()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_13read, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_read, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__37)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 267, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_13read, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_read, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__37)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 267, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211, __pyx_n_s_read, __pyx_t_2) < 0) __PYX_ERR(1, 267, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, __pyx_n_s_read, __pyx_t_2) < 0) __PYX_ERR(1, 267, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
 
-  /* "hyo2/iso8211/iso8211.pyx":270
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":270
  *         deref(self._p).read()
  * 
  *     def write(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).write()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_15write, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_write, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__38)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 270, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_15write, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_write, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__38)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 270, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211, __pyx_n_s_write, __pyx_t_2) < 0) __PYX_ERR(1, 270, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, __pyx_n_s_write, __pyx_t_2) < 0) __PYX_ERR(1, 270, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
 
-  /* "hyo2/iso8211/iso8211.pyx":273
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":273
  *         deref(self._p).write()
  * 
  *     def blob_size(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).input_blob_size()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_17blob_size, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_blob_size, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__39)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 273, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_17blob_size, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211_blob_size, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__39)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 273, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211, __pyx_n_s_blob_size, __pyx_t_2) < 0) __PYX_ERR(1, 273, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211, __pyx_n_s_blob_size, __pyx_t_2) < 0) __PYX_ERR(1, 273, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-  PyType_Modified(__pyx_ptype_4hyo2_7iso8211_7iso8211_Iso8211);
+  PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_7iso8211_7iso8211_Iso8211);
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_21__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211___reduce_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__40)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_21__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__40)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -14078,12 +14078,12 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_7iso8211_7iso8211_7Iso8211_23__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211___setstate_cython, NULL, __pyx_n_s_hyo2_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__41)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_7iso8211_7iso8211_7Iso8211_23__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Iso8211___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_iso8211_iso8211, __pyx_d, ((PyObject *)__pyx_codeobj__41)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/iso8211/iso8211.pyx":1
+  /* "hyo2/enc/lib/iso8211/iso8211.pyx":1
  * # from libcpp.string cimport string             # <<<<<<<<<<<<<<
  * from cython.operator cimport dereference as deref
  * 
@@ -14100,7 +14100,7 @@ if (!__Pyx_RefNanny) {
   __Pyx_XDECREF(__pyx_t_2);
   if (__pyx_m) {
     if (__pyx_d && stringtab_initialized) {
-      __Pyx_AddTraceback("init hyo2.iso8211.iso8211", __pyx_clineno, __pyx_lineno, __pyx_filename);
+      __Pyx_AddTraceback("init hyo2.enc.lib.iso8211.iso8211", __pyx_clineno, __pyx_lineno, __pyx_filename);
     }
     #if !CYTHON_USE_MODULE_STATE
     Py_CLEAR(__pyx_m);
@@ -14114,7 +14114,7 @@ if (!__Pyx_RefNanny) {
     }
     #endif
   } else if (!PyErr_Occurred()) {
-    PyErr_SetString(PyExc_ImportError, "init hyo2.iso8211.iso8211");
+    PyErr_SetString(PyExc_ImportError, "init hyo2.enc.lib.iso8211.iso8211");
   }
   __pyx_L0:;
   __Pyx_RefNannyFinishContext();
