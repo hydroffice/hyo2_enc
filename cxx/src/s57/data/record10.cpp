@@ -217,6 +217,11 @@ namespace hyo {
 		return output;
 	}
 
+	uint8_t S57Record10::prim()
+	{
+		return this->frid.prim;
+	}
+
 	// return the centroid of the feature's geo3s
 	geo3 S57Record10::centroid_geo3s()
 	{

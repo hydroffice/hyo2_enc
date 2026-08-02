@@ -134,6 +134,7 @@ cdef extern from "s57/data/record10.h" namespace "hyo":
         vector[string] attributes_values() except +
         vector[_Geo2] geometry_geo2s() except +
         vector[_Geo3] geometry_geo3s() except +
+        uint8_t prim() except +
         _Geo3 centroid_geo3s() except +
         _Geo2 centroid_geo2s() except +
         void validate() except +

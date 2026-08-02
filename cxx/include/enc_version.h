@@ -8,6 +8,6 @@
 
 #define PROJECT_VERS_MAJ 1
 #define PROJECT_VERS_MIN 3
-#define PROJECT_VERS_FIX 0
+#define PROJECT_VERS_FIX 1
 
 #endif

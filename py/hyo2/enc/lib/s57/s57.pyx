@@ -437,6 +437,10 @@ cdef class S57Record10:
                 attrs.append(new_attr)
             return attrs
 
+    property prim:
+        def __get__(self):
+            return deref(self._p).prim()
+
     property geo2s:
         def __get__(self):
             points = list()

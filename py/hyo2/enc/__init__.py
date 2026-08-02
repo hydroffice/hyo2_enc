@@ -12,10 +12,10 @@ logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
 
 name = "ENC"
-__version__ = "1.3.0"
+__version__ = "1.3.1"
 __author__ = "gmasetti@ccom.unh.edu"
 __license__ = "LGPLv3 license"
-__copyright__ = "Copyright 2024 University of New Hampshire, Center for Coastal and Ocean Mapping"
+__copyright__ = "Copyright 2026 University of New Hampshire, Center for Coastal and Ocean Mapping"
 
 
 pkg_info = PkgInfo(
