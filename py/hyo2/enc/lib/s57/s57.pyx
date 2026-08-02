@@ -441,6 +441,18 @@ cdef class S57Record10:
         def __get__(self):
             return deref(self._p).prim()
 
+    property xys:
+        def __get__(self):
+            points = list()
+
+            geo2s = deref(self._p).xys()
+            for pnt in geo2s:
+                new_pnt = Geo2()
+                new_pnt.clone(&pnt)
+                points.append(new_pnt)
+
+            return points
+
     property geo2s:
         def __get__(self):
             points = list()

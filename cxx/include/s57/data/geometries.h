@@ -22,6 +22,7 @@ namespace hyo {
 
 	geo2 geo2s_centroid( std::vector<geo2> geo2s );
 	geo3 geo3s_centroid( std::vector<geo3> geo3s );
+	std::vector<geo2> geo_xys( std::vector<geo2> geo2s, std::vector<geo3> geo3s );
 
 	// ********* for the python bindings  ********** //
 

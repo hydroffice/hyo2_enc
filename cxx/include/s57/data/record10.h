@@ -28,6 +28,7 @@ namespace hyo {
 		std::vector<geo2> geometry_geo2s();
 		std::vector<geo3> geometry_geo3s();
 		uint8_t prim();
+		std::vector<geo2> xys();
 		geo3 centroid_geo3s();
 		geo2 centroid_geo2s();
 

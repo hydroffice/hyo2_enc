@@ -222,6 +222,11 @@ namespace hyo {
 		return this->frid.prim;
 	}
 
+	std::vector<geo2> S57Record10::xys()
+	{
+		return geo_xys(this->geometry_geo2s(), this->geometry_geo3s());
+	}
+
 	// return the centroid of the feature's geo3s
 	geo3 S57Record10::centroid_geo3s()
 	{

@@ -109,6 +109,23 @@ namespace hyo
 		return pnt;
 	}
 
+	std::vector<geo2> geo_xys(std::vector<geo2> geo2s, std::vector<geo3> geo3s)
+	{
+		std::vector<geo2> output;
+
+		for (int i = 0; i < int(geo2s.size()); ++i)
+		{
+			output.push_back(geo2s[i]);
+		}
+		for (int i = 0; i < int(geo3s.size()); ++i)
+		{
+			geo2 tmp(geo3s[i].get<0>(), geo3s[i].get<1>());
+			output.push_back(tmp);
+		}
+
+		return output;
+	}
+
 	double get_geo2_x( geo2& pnt ) { return pnt.get<0>(); }
 	double get_geo2_y( geo2& pnt ) { return pnt.get<1>(); }
 	void set_geo2_x( geo2& pnt, double value ) { pnt.set<0>( value ); }
