@@ -477,6 +477,54 @@ cdef class S57Record10:
 
             return points
 
+    property point_geo2s:
+        def __get__(self):
+            points = list()
+
+            geo2s = deref(self._p).point_geo2s()
+            for pnt in geo2s:
+                new_pnt = Geo2()
+                new_pnt.clone(&pnt)
+                points.append(new_pnt)
+
+            return points
+
+    property point_geo3s:
+        def __get__(self):
+            points = list()
+
+            geo3s = deref(self._p).point_geo3s()
+            for pnt in geo3s:
+                new_pnt = Geo3()
+                new_pnt.clone(&pnt)
+                points.append(new_pnt)
+
+            return points
+
+    property line_geo2s:
+        def __get__(self):
+            points = list()
+
+            geo2s = deref(self._p).line_geo2s()
+            for pnt in geo2s:
+                new_pnt = Geo2()
+                new_pnt.clone(&pnt)
+                points.append(new_pnt)
+
+            return points
+
+    property area_geo2s:
+        def __get__(self):
+            points = list()
+
+            geo2s = deref(self._p).area_geo2s()
+            for pnt in geo2s:
+                new_pnt = Geo2()
+                new_pnt.clone(&pnt)
+                points.append(new_pnt)
+
+            return points
+
     property centroid:
         def __get__(self):
             cdef _Geo2 geo2

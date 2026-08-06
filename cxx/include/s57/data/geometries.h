@@ -37,6 +37,8 @@ namespace hyo {
 	void set_geo3_x( geo3& pnt, double value );
 	void set_geo3_y( geo3& pnt, double value );
 	void set_geo3_z( geo3& pnt, double value );
+
+	bool geo2_equal(const geo2& a, const geo2& b);
 }
 
 #endif

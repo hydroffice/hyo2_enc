@@ -25,6 +25,12 @@ namespace hyo {
 		std::vector<std::string> attributes_acronyms();
 		std::vector<std::string> attributes_names();
 		std::vector<std::string> attributes_values();
+		const geo2* find_node_geo2(int rcnm, int rcid) const;
+		std::vector<geo2> point_geo2s();
+		std::vector<geo3> point_geo3s();
+		std::vector<geo2> edge_geo2s(int fspt_index, int rec13_index);
+		std::vector<geo2> line_geo2s();
+		std::vector<geo2> area_geo2s();
 		std::vector<geo2> geometry_geo2s();
 		std::vector<geo3> geometry_geo3s();
 		uint8_t prim();

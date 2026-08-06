@@ -18,7 +18,7 @@ int main( int argc, char** argv )
 #endif
 
 	//string input_enc = "C:/code/hyo/basics/enc/tests/downloaded/enc/US2EC03M/US2EC03M.000";
-  string input_enc = "C:/Users/gmasetti/Desktop/M_QUAL.hob.000";
+    string input_enc = "G:\\My Drive\\_ccom\\QC Tools\\data\\_issues\\20260727_VALSOU\\H14214_FFF.000";
 	S57 s57;
 
 	try
@@ -54,20 +54,56 @@ int main( int argc, char** argv )
 			{
 				cout << " - " << get_geo2_x(geo2s[j]) << ", " << get_geo2_y( geo2s[j] ) << endl;
 			}
-			if(geo2s.size())
-			{
-				geo2 centroid = geo2s_centroid( geo2s );
-				cout << "centroid: " << get_geo2_x( centroid ) << ", " << get_geo2_y( centroid ) << endl;
-			}
 			for(int j = 0; j < int(geo3s.size()); ++j)
 			{
 				cout << " - " << get_geo3_x( geo3s[j] ) << ", " << get_geo3_y( geo3s[j] ) << ", " << get_geo3_z( geo3s[j] ) << endl;
 			}
-			if(geo3s.size())
+
+			if (rec.prim() == 1)
 			{
-				geo3 centroid = geo3s_centroid( geo3s );
-				cout << "centroid: " << get_geo3_x( centroid ) << ", " << get_geo3_y( centroid ) << ", " << get_geo3_z( centroid ) << endl;
+				cout << "prim: point" << endl;
+				if (geo2s.size())
+				{
+					std::vector<geo2> p_geo2s = rec.point_geo2s();
+					for (int j = 0; j < int(p_geo2s.size()); ++j)
+					{
+						cout << " - " << get_geo2_x(p_geo2s[j]) << ", " << get_geo2_y(p_geo2s[j]) << endl;
+					}
+				}
+				if (geo3s.size())
+				{
+					std::vector<geo3> p_geo3s = rec.point_geo3s();
+					for (int j = 0; j < int(p_geo3s.size()); ++j)
+					{
+						cout << " - " << get_geo3_x(p_geo3s[j]) << ", " << get_geo3_y(p_geo3s[j]) << endl;
+					}
+				}
 			}
+			if (rec.prim() == 2)
+			{
+				cout << "prim: line" << endl;
+				if (geo2s.size())
+				{
+					std::vector<geo2> p_geo2s = rec.line_geo2s();
+					for (int j = 0; j < int(p_geo2s.size()); ++j)
+					{
+						cout << " - " << get_geo2_x(p_geo2s[j]) << ", " << get_geo2_y(p_geo2s[j]) << endl;
+					}
+				}
+			}
+			if (rec.prim() == 3)
+			{
+				cout << "prim: area" << endl;
+				if (geo2s.size())
+				{
+					std::vector<geo2> p_geo2s = rec.area_geo2s();
+					for (int j = 0; j < int(p_geo2s.size()); ++j)
+					{
+						cout << " - " << get_geo2_x(p_geo2s[j]) << ", " << get_geo2_y(p_geo2s[j]) << endl;
+					}
+				}
+			}
+
 			cout << endl;
 		}
 	}

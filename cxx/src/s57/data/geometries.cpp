@@ -138,4 +138,9 @@ namespace hyo
 	void set_geo3_y( geo3& pnt, double value ) { pnt.set<1>( value ); }
 	void set_geo3_z( geo3& pnt, double value ) { pnt.set<2>( value ); }
 
+	bool geo2_equal(const geo2& a, const geo2& b)
+	{
+		return (bg::get<0>(a) == bg::get<0>(b)) && (bg::get<1>(a) == bg::get<1>(b));
+	}
+
 }  // hydroffice namespace
