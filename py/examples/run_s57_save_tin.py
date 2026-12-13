@@ -2,32 +2,37 @@ import pyximport
 
 pyximport.install()
 
-import random
+import logging
+import os.path
+
+# noinspection PyUnresolvedReferences
+from hyo2.abc2.lib.logging import set_logging
+# noinspection PyUnresolvedReferences
+from hyo2.abc2.lib.testing import Testing
+# noinspection PyUnresolvedReferences
+from hyo2.enc.lib.synthetic_data import SyntheticData
+# noinspection PyUnresolvedReferences
 from hyo2.enc.lib.s57.s57 import S57
 
+logger = logging.getLogger(__name__)
+set_logging(ns_list=["hyo2.enc"])
 
-def run():
-    test_enc = "C:/code/hyo/basics/enc/tests/created/pyTIN.000"
-    geo2edges_a = [[], []]
-    geo2edges_b = [[], []]
+testing = Testing()
+output_folder = testing.output_data_folder()
+list_of_list = False
+if list_of_list:
+    test_enc = os.path.join(output_folder, "s57_TIN_lol.000")
+else:
+    test_enc = os.path.join(output_folder, "s57_TIN_loe.000")
+if os.path.exists(test_enc):
+    os.remove(test_enc)
 
-    for i in range(3):
-        geo2edges_a[0].append(33.0 + random.uniform(1, 10))
-        geo2edges_a[1].append(24.0 + random.uniform(1, 10))
+geo2edges_a, geo2edges_b = SyntheticData.create_tin_edges(as_list_of_list=list_of_list)
+logger.debug(geo2edges_a)
+logger.debug(geo2edges_b)
 
-    geo2edges_b[0].append(geo2edges_a[0][1])
-    geo2edges_b[1].append(geo2edges_a[1][1])
-
-    geo2edges_b[0].append(geo2edges_a[0][2])
-    geo2edges_b[1].append(geo2edges_a[1][2])
-
-    geo2edges_b[0].append(geo2edges_a[0][0])
-    geo2edges_b[1].append(geo2edges_a[1][0])
-
-    print(geo2edges_a)
-    print(geo2edges_b)
-
-    s57 = S57()
-    s57.create_tin_file(filename=test_enc, geo2edges_a=geo2edges_a, geo2edges_b=geo2edges_b)
-
-run()
+s57 = S57()
+s57.create_tin_file(
+    filename=test_enc, geo2edges_a=geo2edges_a, geo2edges_b=geo2edges_b,
+    list_of_list=list_of_list,
+)

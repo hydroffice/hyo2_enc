@@ -12,7 +12,7 @@ logger = logging.getLogger(__name__)
 logger.addHandler(logging.NullHandler())
 
 name = "ENC"
-__version__ = "1.3.1"
+__version__ = "1.4.0"
 __author__ = "gmasetti@ccom.unh.edu"
 __license__ = "LGPLv3 license"
 __copyright__ = "Copyright 2026 University of New Hampshire, Center for Coastal and Ocean Mapping"
@@ -32,6 +32,8 @@ pkg_info = PkgInfo(
     latest_url="https://www.hydroffice.org/latest/catools.txt",
     deps_dict={
         "hyo2.abc2": "hyo2.abc2",
-        "PySide6": "PySide6"
+        "gdal": "osgeo",
+        "PySide6": "PySide6",
+        "numpy": "numpy",
     }
 )

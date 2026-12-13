@@ -1,6 +1,13 @@
 History
 -------
 
+1.4
+~~~
+
+2026-12-12
+
+- All the Cython-based writing methods deprecated in favor of GDAL-based ones.
+
 1.3
 ~~~
 

@@ -1601,12 +1601,12 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record14;
 struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57File;
 struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57;
 
-/* "hyo2/enc/lib/s57/s57.pxd":13
- * 
+/* "hyo2/enc/lib/s57/s57.pyx":18
+ * from libcpp.vector cimport vector
  * 
  * cdef class Geo2:             # <<<<<<<<<<<<<<
+ * 
  *     cdef shared_ptr[_Geo2] _p
- *     cdef clone(self, _Geo2* ptr)
  */
 struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 {
   PyObject_HEAD
@@ -1615,12 +1615,12 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":17
- *     cdef clone(self, _Geo2* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":48
+ *         return "<Geo2 x:%.3f y:%.3f>" % (self.x, self.y)
  * 
  * cdef class Geo3:             # <<<<<<<<<<<<<<
+ * 
  *     cdef shared_ptr[_Geo3] _p
- *     cdef clone(self, _Geo3* ptr)
  */
 struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 {
   PyObject_HEAD
@@ -1629,12 +1629,12 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":21
- *     cdef clone(self, _Geo3* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":84
+ *         return "<Geo3 x:%.3f y:%.3f z:%.3f>" % (self.x, self.y, self.z)
  * 
  * cdef class DSPM:             # <<<<<<<<<<<<<<
+ * 
  *     cdef shared_ptr[_DSPM] _p
- *     cdef clone(self, _DSPM* ptr)
  */
 struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM {
   PyObject_HEAD
@@ -1643,8 +1643,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":25
- *     cdef clone(self, _DSPM* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":185
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record01:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record01] _p
@@ -1657,8 +1657,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record01 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":29
- *     cdef clone(self, _S57Record01* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":207
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record02:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record02] _p
@@ -1671,8 +1671,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record02 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":33
- *     cdef clone(self, _S57Record02* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":248
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record03:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record03] _p
@@ -1685,8 +1685,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record03 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":37
- *     cdef clone(self, _S57Record03* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":270
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record04:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record04] _p
@@ -1699,8 +1699,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record04 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":41
- *     cdef clone(self, _S57Record04* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":292
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record05:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record05] _p
@@ -1713,8 +1713,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record05 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":45
- *     cdef clone(self, _S57Record05* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":315
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record06:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record06] _p
@@ -1727,8 +1727,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record06 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":49
- *     cdef clone(self, _S57Record06* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":337
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record07:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record07] _p
@@ -1741,8 +1741,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record07 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":53
- *     cdef clone(self, _S57Record07* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":359
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record08:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record08] _p
@@ -1755,8 +1755,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record08 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":57
- *     cdef clone(self, _S57Record08* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":381
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record09:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record09] _p
@@ -1769,8 +1769,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record09 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":61
- *     cdef clone(self, _S57Record09* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":403
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Attribute:             # <<<<<<<<<<<<<<
  *     cdef unsigned short code
@@ -1785,8 +1785,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Attribute {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":67
- *     cdef string value
+/* "hyo2/enc/lib/s57/s57.pyx":435
+ *                 return self.value.decode(errors="backslashreplace")
  * 
  * cdef class S57Record10:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record10] _p
@@ -1799,8 +1799,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record10 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":71
- *     cdef clone(self, _S57Record10* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":615
+ *         return msg
  * 
  * cdef class S57Record11:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record11] _p
@@ -1813,8 +1813,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record11 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":75
- *     cdef clone(self, _S57Record11* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":637
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record12:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record12] _p
@@ -1827,8 +1827,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record12 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":79
- *     cdef clone(self, _S57Record12* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":659
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record13:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record13] _p
@@ -1841,8 +1841,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record13 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":83
- *     cdef clone(self, _S57Record13* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":681
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record14:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57Record14] _p
@@ -1855,8 +1855,8 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record14 {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":87
- *     cdef clone(self, _S57Record14* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":703
+ *         return deref(self._p).info().decode()
  * 
  * cdef class S57File:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57File] _p
@@ -1869,11 +1869,12 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57File {
 };
 
 
-/* "hyo2/enc/lib/s57/s57.pxd":91
- *     cdef clone(self, _S57File* ptr)
+/* "hyo2/enc/lib/s57/s57.pyx":852
  * 
+ * # noinspection protected-member
  * cdef class S57:             # <<<<<<<<<<<<<<
  *     cdef shared_ptr[_S57] _p
+ * 
  */
 struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 {
   PyObject_HEAD
@@ -1882,12 +1883,12 @@ struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 {
 
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":9
- * 
+/* "hyo2/enc/lib/s57/s57.pyx":18
+ * from libcpp.vector cimport vector
  * 
  * cdef class Geo2:             # <<<<<<<<<<<<<<
  * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_Geo2] _p
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 {
@@ -1896,12 +1897,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_Geo2;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":37
- * 
+/* "hyo2/enc/lib/s57/s57.pyx":48
+ *         return "<Geo2 x:%.3f y:%.3f>" % (self.x, self.y)
  * 
  * cdef class Geo3:             # <<<<<<<<<<<<<<
  * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_Geo3] _p
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo3 {
@@ -1910,12 +1911,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo3 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo3 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_Geo3;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":70
+/* "hyo2/enc/lib/s57/s57.pyx":84
  *         return "<Geo3 x:%.3f y:%.3f z:%.3f>" % (self.x, self.y, self.z)
  * 
  * cdef class DSPM:             # <<<<<<<<<<<<<<
  * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_DSPM] _p
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_DSPM {
@@ -1924,12 +1925,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_DSPM {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_DSPM;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":168
+/* "hyo2/enc/lib/s57/s57.pyx":185
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record01:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record01] _p
+ *     cdef clone(self, _S57Record01* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record01 {
@@ -1938,12 +1939,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record01 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record01 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record01;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":188
+/* "hyo2/enc/lib/s57/s57.pyx":207
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record02:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record02] _p
+ *     cdef clone(self, _S57Record02* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record02 {
@@ -1952,12 +1953,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record02 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record02 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record02;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":227
+/* "hyo2/enc/lib/s57/s57.pyx":248
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record03:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record03] _p
+ *     cdef clone(self, _S57Record03* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record03 {
@@ -1966,12 +1967,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record03 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record03 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record03;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":247
+/* "hyo2/enc/lib/s57/s57.pyx":270
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record04:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record04] _p
+ *     cdef clone(self, _S57Record04* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record04 {
@@ -1980,12 +1981,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record04 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record04 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record04;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":267
+/* "hyo2/enc/lib/s57/s57.pyx":292
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record05:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record05] _p
+ *     cdef clone(self, _S57Record05* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record05 {
@@ -1994,12 +1995,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record05 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record05 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record05;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":287
+/* "hyo2/enc/lib/s57/s57.pyx":315
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record06:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record06] _p
+ *     cdef clone(self, _S57Record06* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record06 {
@@ -2008,12 +2009,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record06 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record06 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record06;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":307
+/* "hyo2/enc/lib/s57/s57.pyx":337
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record07:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record07] _p
+ *     cdef clone(self, _S57Record07* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record07 {
@@ -2022,12 +2023,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record07 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record07 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record07;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":327
+/* "hyo2/enc/lib/s57/s57.pyx":359
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record08:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record08] _p
+ *     cdef clone(self, _S57Record08* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record08 {
@@ -2036,12 +2037,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record08 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record08 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record08;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":347
+/* "hyo2/enc/lib/s57/s57.pyx":381
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record09:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record09] _p
+ *     cdef clone(self, _S57Record09* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record09 {
@@ -2050,12 +2051,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record09 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record09 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record09;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":395
- * 
+/* "hyo2/enc/lib/s57/s57.pyx":435
+ *                 return self.value.decode(errors="backslashreplace")
  * 
  * cdef class S57Record10:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record10] _p
+ *     cdef clone(self, _S57Record10* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record10 {
@@ -2064,12 +2065,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record10 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record10 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record10;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":573
+/* "hyo2/enc/lib/s57/s57.pyx":615
  *         return msg
  * 
  * cdef class S57Record11:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record11] _p
+ *     cdef clone(self, _S57Record11* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record11 {
@@ -2078,12 +2079,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record11 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record11 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record11;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":593
+/* "hyo2/enc/lib/s57/s57.pyx":637
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record12:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record12] _p
+ *     cdef clone(self, _S57Record12* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record12 {
@@ -2092,12 +2093,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record12 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record12 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record12;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":613
+/* "hyo2/enc/lib/s57/s57.pyx":659
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record13:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record13] _p
+ *     cdef clone(self, _S57Record13* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record13 {
@@ -2106,12 +2107,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record13 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record13 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record13;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":633
+/* "hyo2/enc/lib/s57/s57.pyx":681
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57Record14:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57Record14] _p
+ *     cdef clone(self, _S57Record14* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record14 {
@@ -2120,12 +2121,12 @@ struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record14 {
 static struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record14 *__pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record14;
 
 
-/* "hyo2/enc/lib/s57/s57.pyx":653
+/* "hyo2/enc/lib/s57/s57.pyx":703
  *         return deref(self._p).info().decode()
  * 
  * cdef class S57File:             # <<<<<<<<<<<<<<
- * 
- *     def __cinit__(self):
+ *     cdef shared_ptr[_S57File] _p
+ *     cdef clone(self, _S57File* ptr)
  */
 
 struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57File {
@@ -2704,6 +2705,12 @@ static int __Pyx_MergeVtables(PyTypeObject *type);
 static int __Pyx_setup_reduce(PyObject* type_obj);
 #endif
 
+/* ImportDottedModule.proto */
+static PyObject *__Pyx_ImportDottedModule(PyObject *name, PyObject *parts_tuple);
+#if PY_MAJOR_VERSION >= 3
+static PyObject *__Pyx_ImportDottedModule_WalkParts(PyObject *module, PyObject *name, PyObject *parts_tuple);
+#endif
+
 /* FetchSharedCythonModule.proto */
 static PyObject *__Pyx_FetchSharedCythonABIModule(void);
 
@@ -2935,9 +2942,6 @@ static CYTHON_INLINE uint8_t __Pyx_PyInt_As_uint8_t(PyObject *);
 static CYTHON_INLINE uint32_t __Pyx_PyInt_As_uint32_t(PyObject *);
 
 /* CIntFromPy.proto */
-static CYTHON_INLINE int __Pyx_PyInt_As_int(PyObject *);
-
-/* CIntFromPy.proto */
 static CYTHON_INLINE long __Pyx_PyInt_As_long(PyObject *);
 
 /* CIntToPy.proto */
@@ -2951,6 +2955,9 @@ static CYTHON_INLINE size_t __Pyx_PyInt_As_size_t(PyObject *);
 
 /* CIntToPy.proto */
 static CYTHON_INLINE PyObject* __Pyx_PyInt_From_long(long value);
+
+/* CIntFromPy.proto */
+static CYTHON_INLINE int __Pyx_PyInt_As_int(PyObject *);
 
 /* FormatTypeName.proto */
 #if CYTHON_COMPILING_IN_LIMITED_API
@@ -3044,25 +3051,30 @@ static PyObject *__pyx_builtin_UnicodeDecodeError;
 static PyObject *__pyx_builtin_print;
 static PyObject *__pyx_builtin_range;
 static PyObject *__pyx_builtin_RuntimeError;
+static PyObject *__pyx_builtin_FutureWarning;
 /* #### Code section: string_decls ### */
 static const char __pyx_k_m[] = "m";
 static const char __pyx_k_x[] = "x";
 static const char __pyx_k_y[] = "y";
 static const char __pyx_k_z[] = "z";
 static const char __pyx_k__2[] = "";
-static const char __pyx_k__4[] = ".";
+static const char __pyx_k__8[] = ".";
+static const char __pyx_k__9[] = "*";
 static const char __pyx_k_gc[] = "gc";
 static const char __pyx_k_S57[] = "<S57>";
-static const char __pyx_k__88[] = "?";
+static const char __pyx_k__93[] = "?";
+static const char __pyx_k_int[] = "int";
 static const char __pyx_k_msg[] = "msg";
 static const char __pyx_k_new[] = "__new__";
 static const char __pyx_k_pnt[] = "pnt";
 static const char __pyx_k_s_s[] = "> (%s, %s)\n";
+static const char __pyx_k_str[] = "str";
 static const char __pyx_k_DSPM[] = "DSPM";
 static const char __pyx_k_Geo2[] = "Geo2";
 static const char __pyx_k_Geo3[] = "Geo3";
 static const char __pyx_k_attr[] = "attr";
 static const char __pyx_k_blob[] = "blob";
+static const char __pyx_k_bool[] = "bool";
 static const char __pyx_k_code[] = "code";
 static const char __pyx_k_comf[] = "comf";
 static const char __pyx_k_comt[] = "comt";
@@ -3083,8 +3095,10 @@ static const char __pyx_k_read[] = "read";
 static const char __pyx_k_sdat[] = "sdat";
 static const char __pyx_k_self[] = "self";
 static const char __pyx_k_somf[] = "somf";
+static const char __pyx_k_spec[] = "__spec__";
 static const char __pyx_k_test[] = "__test__";
 static const char __pyx_k_vdat[] = "vdat";
+static const char __pyx_k_warn[] = "warn";
 static const char __pyx_k_S57_2[] = "S57";
 static const char __pyx_k_geo2s[] = "geo2s";
 static const char __pyx_k_geo3s[] = "geo3s";
@@ -3113,6 +3127,7 @@ static const char __pyx_k_acronym[] = "acronym";
 static const char __pyx_k_disable[] = "disable";
 static const char __pyx_k_s_s_s_s[] = "> [%s] %s (%s): %s\n";
 static const char __pyx_k_S57_read[] = "S57.read";
+static const char __pyx_k_category[] = "category";
 static const char __pyx_k_centroid[] = "centroid";
 static const char __pyx_k_filename[] = "filename";
 static const char __pyx_k_getstate[] = "__getstate__";
@@ -3124,6 +3139,7 @@ static const char __pyx_k_vec_geo2[] = "vec_geo2";
 static const char __pyx_k_vec_geo3[] = "vec_geo3";
 static const char __pyx_k_vec_info[] = "vec_info";
 static const char __pyx_k_vec_note[] = "vec_note";
+static const char __pyx_k_warnings[] = "warnings";
 static const char __pyx_k_S57_write[] = "S57.write";
 static const char __pyx_k_TypeError[] = "TypeError";
 static const char __pyx_k_geo2notes[] = "geo2notes";
@@ -3158,12 +3174,14 @@ static const char __pyx_k_RuntimeError[] = "RuntimeError";
 static const char __pyx_k_S57Attribute[] = "S57Attribute";
 static const char __pyx_k_attributes_2[] = "attributes";
 static const char __pyx_k_feature_info[] = "feature_info";
+static const char __pyx_k_initializing[] = "_initializing";
 static const char __pyx_k_is_coroutine[] = "_is_coroutine";
 static const char __pyx_k_list_of_list[] = "list_of_list";
 static const char __pyx_k_pyx_checksum[] = "__pyx_checksum";
 static const char __pyx_k_stringsource[] = "<stringsource>";
 static const char __pyx_k_use_setstate[] = "use_setstate";
 static const char __pyx_k_DSPM_validate[] = "DSPM.validate";
+static const char __pyx_k_FutureWarning[] = "FutureWarning";
 static const char __pyx_k_reduce_cython[] = "__reduce_cython__";
 static const char __pyx_k_Geo2_x_3f_y_3f[] = "<Geo2 x:%.3f y:%.3f>";
 static const char __pyx_k_depth_truncate[] = "depth_truncate";
@@ -3255,6 +3273,10 @@ static const char __pyx_k_S57Record14___setstate_cython[] = "S57Record14.__setst
 static const char __pyx_k_S57Attribute___setstate_cython[] = "S57Attribute.__setstate_cython__";
 static const char __pyx_k_Back_slashing_a_decoding_issue_s[] = "Back-slashing a decoding issue: %s -> %s (%s)";
 static const char __pyx_k_Incompatible_checksums_0x_x_vs_0[] = "Incompatible checksums (0x%x vs (0xf6854ae, 0xccb5006, 0xcb8080c) = (acronym, code, name, value))";
+static const char __pyx_k_The_Cython_create_blue_notes_fil[] = "The Cython create_blue_notes_file() is deprecated since hyo2.enc v.1.4.0.";
+static const char __pyx_k_The_Cython_create_soundings_file[] = "The Cython create_soundings_file() is deprecated since hyo2.enc v.1.4.0.";
+static const char __pyx_k_The_Cython_create_tin_file_is_de[] = "The Cython create_tin_file() is deprecated since hyo2.enc v.1.4.0.";
+static const char __pyx_k_The_Cython_depth_truncate_is_dep[] = "The Cython depth_truncate() is deprecated since hyo2.enc v.1.4.0.";
 static const char __pyx_k_no_default___reduce___due_to_non[] = "no default __reduce__ due to non-trivial __cinit__";
 static const char __pyx_k_unable_to_retrieve_points_to_cal[] = "unable to retrieve points to calculate centroid";
 /* #### Code section: decls ### */
@@ -3460,10 +3482,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_10read(struct __pyx_obj
 static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_12set_output_filename(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename); /* proto */
 static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_14output_filename(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self); /* proto */
 static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_16write(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_18create_soundings_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo3s, int __pyx_v_list_of_list); /* proto */
-static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo2notes, int __pyx_v_list_of_list); /* proto */
-static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo2edges_a, PyObject *__pyx_v_geo2edges_b, int __pyx_v_list_of_list); /* proto */
-static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_24depth_truncate(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, int __pyx_v_precision); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_18create_soundings_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo3s, PyObject *__pyx_v_list_of_list); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo2notes, PyObject *__pyx_v_list_of_list); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo2edges_a, PyObject *__pyx_v_geo2edges_b, PyObject *__pyx_v_list_of_list); /* proto */
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_24depth_truncate(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_precision); /* proto */
 static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_26__str__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self); /* proto */
 static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_28__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self); /* proto */
 static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_30__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
@@ -3577,6 +3599,7 @@ typedef struct {
   PyObject *__pyx_n_s_DSPM___reduce_cython;
   PyObject *__pyx_n_s_DSPM___setstate_cython;
   PyObject *__pyx_n_s_DSPM_validate;
+  PyObject *__pyx_n_s_FutureWarning;
   PyObject *__pyx_n_s_Geo2;
   PyObject *__pyx_n_s_Geo2___reduce_cython;
   PyObject *__pyx_n_s_Geo2___setstate_cython;
@@ -3668,11 +3691,16 @@ typedef struct {
   PyObject *__pyx_n_s_S57_set_input_filename;
   PyObject *__pyx_n_s_S57_set_output_filename;
   PyObject *__pyx_n_s_S57_write;
+  PyObject *__pyx_kp_s_The_Cython_create_blue_notes_fil;
+  PyObject *__pyx_kp_s_The_Cython_create_soundings_file;
+  PyObject *__pyx_kp_s_The_Cython_create_tin_file_is_de;
+  PyObject *__pyx_kp_s_The_Cython_depth_truncate_is_dep;
   PyObject *__pyx_n_s_TypeError;
   PyObject *__pyx_n_s_UnicodeDecodeError;
   PyObject *__pyx_kp_s__2;
-  PyObject *__pyx_kp_u__4;
-  PyObject *__pyx_n_s__88;
+  PyObject *__pyx_kp_u__8;
+  PyObject *__pyx_n_s__9;
+  PyObject *__pyx_n_s__93;
   PyObject *__pyx_n_s_acronym;
   PyObject *__pyx_n_s_asyncio_coroutines;
   PyObject *__pyx_n_s_attr;
@@ -3680,6 +3708,8 @@ typedef struct {
   PyObject *__pyx_n_s_attributes_2;
   PyObject *__pyx_n_s_backslashreplace;
   PyObject *__pyx_n_s_blob;
+  PyObject *__pyx_n_s_bool;
+  PyObject *__pyx_n_s_category;
   PyObject *__pyx_n_s_centroid;
   PyObject *__pyx_kp_s_centroid_s;
   PyObject *__pyx_n_s_cline_in_traceback;
@@ -3717,8 +3747,10 @@ typedef struct {
   PyObject *__pyx_n_s_hyo2_enc_lib_s57_s57;
   PyObject *__pyx_kp_s_hyo2_enc_lib_s57_s57_pyx;
   PyObject *__pyx_n_s_import;
+  PyObject *__pyx_n_s_initializing;
   PyObject *__pyx_n_s_input_blob_size;
   PyObject *__pyx_n_s_input_filename;
+  PyObject *__pyx_n_s_int;
   PyObject *__pyx_n_s_is_coroutine;
   PyObject *__pyx_kp_u_isenabled;
   PyObject *__pyx_n_s_label;
@@ -3765,7 +3797,9 @@ typedef struct {
   PyObject *__pyx_n_s_setstate;
   PyObject *__pyx_n_s_setstate_cython;
   PyObject *__pyx_n_s_somf;
+  PyObject *__pyx_n_s_spec;
   PyObject *__pyx_n_s_state;
+  PyObject *__pyx_n_s_str;
   PyObject *__pyx_kp_s_stringsource;
   PyObject *__pyx_n_s_test;
   PyObject *__pyx_kp_s_unable_to_retrieve_points_to_cal;
@@ -3780,6 +3814,8 @@ typedef struct {
   PyObject *__pyx_n_s_vec_geo3;
   PyObject *__pyx_n_s_vec_info;
   PyObject *__pyx_n_s_vec_note;
+  PyObject *__pyx_n_s_warn;
+  PyObject *__pyx_n_s_warnings;
   PyObject *__pyx_n_s_write;
   PyObject *__pyx_n_s_x;
   PyObject *__pyx_n_s_y;
@@ -3789,25 +3825,24 @@ typedef struct {
   PyObject *__pyx_int_258495662;
   PyObject *__pyx_tuple_;
   PyObject *__pyx_tuple__3;
+  PyObject *__pyx_tuple__4;
   PyObject *__pyx_tuple__5;
+  PyObject *__pyx_tuple__6;
   PyObject *__pyx_tuple__7;
-  PyObject *__pyx_tuple__41;
-  PyObject *__pyx_tuple__45;
-  PyObject *__pyx_tuple__64;
-  PyObject *__pyx_tuple__67;
-  PyObject *__pyx_tuple__74;
-  PyObject *__pyx_tuple__76;
-  PyObject *__pyx_tuple__77;
+  PyObject *__pyx_tuple__10;
+  PyObject *__pyx_tuple__12;
+  PyObject *__pyx_tuple__46;
+  PyObject *__pyx_tuple__50;
+  PyObject *__pyx_tuple__69;
+  PyObject *__pyx_tuple__72;
   PyObject *__pyx_tuple__79;
-  PyObject *__pyx_tuple__80;
+  PyObject *__pyx_tuple__81;
   PyObject *__pyx_tuple__82;
-  PyObject *__pyx_tuple__86;
-  PyObject *__pyx_codeobj__6;
-  PyObject *__pyx_codeobj__8;
-  PyObject *__pyx_codeobj__9;
-  PyObject *__pyx_codeobj__10;
+  PyObject *__pyx_tuple__84;
+  PyObject *__pyx_tuple__85;
+  PyObject *__pyx_tuple__87;
+  PyObject *__pyx_tuple__91;
   PyObject *__pyx_codeobj__11;
-  PyObject *__pyx_codeobj__12;
   PyObject *__pyx_codeobj__13;
   PyObject *__pyx_codeobj__14;
   PyObject *__pyx_codeobj__15;
@@ -3836,14 +3871,14 @@ typedef struct {
   PyObject *__pyx_codeobj__38;
   PyObject *__pyx_codeobj__39;
   PyObject *__pyx_codeobj__40;
+  PyObject *__pyx_codeobj__41;
   PyObject *__pyx_codeobj__42;
   PyObject *__pyx_codeobj__43;
   PyObject *__pyx_codeobj__44;
-  PyObject *__pyx_codeobj__46;
+  PyObject *__pyx_codeobj__45;
   PyObject *__pyx_codeobj__47;
   PyObject *__pyx_codeobj__48;
   PyObject *__pyx_codeobj__49;
-  PyObject *__pyx_codeobj__50;
   PyObject *__pyx_codeobj__51;
   PyObject *__pyx_codeobj__52;
   PyObject *__pyx_codeobj__53;
@@ -3857,21 +3892,26 @@ typedef struct {
   PyObject *__pyx_codeobj__61;
   PyObject *__pyx_codeobj__62;
   PyObject *__pyx_codeobj__63;
+  PyObject *__pyx_codeobj__64;
   PyObject *__pyx_codeobj__65;
   PyObject *__pyx_codeobj__66;
+  PyObject *__pyx_codeobj__67;
   PyObject *__pyx_codeobj__68;
-  PyObject *__pyx_codeobj__69;
   PyObject *__pyx_codeobj__70;
   PyObject *__pyx_codeobj__71;
-  PyObject *__pyx_codeobj__72;
   PyObject *__pyx_codeobj__73;
+  PyObject *__pyx_codeobj__74;
   PyObject *__pyx_codeobj__75;
+  PyObject *__pyx_codeobj__76;
+  PyObject *__pyx_codeobj__77;
   PyObject *__pyx_codeobj__78;
-  PyObject *__pyx_codeobj__81;
+  PyObject *__pyx_codeobj__80;
   PyObject *__pyx_codeobj__83;
-  PyObject *__pyx_codeobj__84;
-  PyObject *__pyx_codeobj__85;
-  PyObject *__pyx_codeobj__87;
+  PyObject *__pyx_codeobj__86;
+  PyObject *__pyx_codeobj__88;
+  PyObject *__pyx_codeobj__89;
+  PyObject *__pyx_codeobj__90;
+  PyObject *__pyx_codeobj__92;
 } __pyx_mstate;
 
 #if CYTHON_USE_MODULE_STATE
@@ -3959,6 +3999,7 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_n_s_DSPM___reduce_cython);
   Py_CLEAR(clear_module_state->__pyx_n_s_DSPM___setstate_cython);
   Py_CLEAR(clear_module_state->__pyx_n_s_DSPM_validate);
+  Py_CLEAR(clear_module_state->__pyx_n_s_FutureWarning);
   Py_CLEAR(clear_module_state->__pyx_n_s_Geo2);
   Py_CLEAR(clear_module_state->__pyx_n_s_Geo2___reduce_cython);
   Py_CLEAR(clear_module_state->__pyx_n_s_Geo2___setstate_cython);
@@ -4050,11 +4091,16 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_n_s_S57_set_input_filename);
   Py_CLEAR(clear_module_state->__pyx_n_s_S57_set_output_filename);
   Py_CLEAR(clear_module_state->__pyx_n_s_S57_write);
+  Py_CLEAR(clear_module_state->__pyx_kp_s_The_Cython_create_blue_notes_fil);
+  Py_CLEAR(clear_module_state->__pyx_kp_s_The_Cython_create_soundings_file);
+  Py_CLEAR(clear_module_state->__pyx_kp_s_The_Cython_create_tin_file_is_de);
+  Py_CLEAR(clear_module_state->__pyx_kp_s_The_Cython_depth_truncate_is_dep);
   Py_CLEAR(clear_module_state->__pyx_n_s_TypeError);
   Py_CLEAR(clear_module_state->__pyx_n_s_UnicodeDecodeError);
   Py_CLEAR(clear_module_state->__pyx_kp_s__2);
-  Py_CLEAR(clear_module_state->__pyx_kp_u__4);
-  Py_CLEAR(clear_module_state->__pyx_n_s__88);
+  Py_CLEAR(clear_module_state->__pyx_kp_u__8);
+  Py_CLEAR(clear_module_state->__pyx_n_s__9);
+  Py_CLEAR(clear_module_state->__pyx_n_s__93);
   Py_CLEAR(clear_module_state->__pyx_n_s_acronym);
   Py_CLEAR(clear_module_state->__pyx_n_s_asyncio_coroutines);
   Py_CLEAR(clear_module_state->__pyx_n_s_attr);
@@ -4062,6 +4108,8 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_n_s_attributes_2);
   Py_CLEAR(clear_module_state->__pyx_n_s_backslashreplace);
   Py_CLEAR(clear_module_state->__pyx_n_s_blob);
+  Py_CLEAR(clear_module_state->__pyx_n_s_bool);
+  Py_CLEAR(clear_module_state->__pyx_n_s_category);
   Py_CLEAR(clear_module_state->__pyx_n_s_centroid);
   Py_CLEAR(clear_module_state->__pyx_kp_s_centroid_s);
   Py_CLEAR(clear_module_state->__pyx_n_s_cline_in_traceback);
@@ -4099,8 +4147,10 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_n_s_hyo2_enc_lib_s57_s57);
   Py_CLEAR(clear_module_state->__pyx_kp_s_hyo2_enc_lib_s57_s57_pyx);
   Py_CLEAR(clear_module_state->__pyx_n_s_import);
+  Py_CLEAR(clear_module_state->__pyx_n_s_initializing);
   Py_CLEAR(clear_module_state->__pyx_n_s_input_blob_size);
   Py_CLEAR(clear_module_state->__pyx_n_s_input_filename);
+  Py_CLEAR(clear_module_state->__pyx_n_s_int);
   Py_CLEAR(clear_module_state->__pyx_n_s_is_coroutine);
   Py_CLEAR(clear_module_state->__pyx_kp_u_isenabled);
   Py_CLEAR(clear_module_state->__pyx_n_s_label);
@@ -4147,7 +4197,9 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_n_s_setstate);
   Py_CLEAR(clear_module_state->__pyx_n_s_setstate_cython);
   Py_CLEAR(clear_module_state->__pyx_n_s_somf);
+  Py_CLEAR(clear_module_state->__pyx_n_s_spec);
   Py_CLEAR(clear_module_state->__pyx_n_s_state);
+  Py_CLEAR(clear_module_state->__pyx_n_s_str);
   Py_CLEAR(clear_module_state->__pyx_kp_s_stringsource);
   Py_CLEAR(clear_module_state->__pyx_n_s_test);
   Py_CLEAR(clear_module_state->__pyx_kp_s_unable_to_retrieve_points_to_cal);
@@ -4162,6 +4214,8 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_n_s_vec_geo3);
   Py_CLEAR(clear_module_state->__pyx_n_s_vec_info);
   Py_CLEAR(clear_module_state->__pyx_n_s_vec_note);
+  Py_CLEAR(clear_module_state->__pyx_n_s_warn);
+  Py_CLEAR(clear_module_state->__pyx_n_s_warnings);
   Py_CLEAR(clear_module_state->__pyx_n_s_write);
   Py_CLEAR(clear_module_state->__pyx_n_s_x);
   Py_CLEAR(clear_module_state->__pyx_n_s_y);
@@ -4171,25 +4225,24 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_int_258495662);
   Py_CLEAR(clear_module_state->__pyx_tuple_);
   Py_CLEAR(clear_module_state->__pyx_tuple__3);
+  Py_CLEAR(clear_module_state->__pyx_tuple__4);
   Py_CLEAR(clear_module_state->__pyx_tuple__5);
+  Py_CLEAR(clear_module_state->__pyx_tuple__6);
   Py_CLEAR(clear_module_state->__pyx_tuple__7);
-  Py_CLEAR(clear_module_state->__pyx_tuple__41);
-  Py_CLEAR(clear_module_state->__pyx_tuple__45);
-  Py_CLEAR(clear_module_state->__pyx_tuple__64);
-  Py_CLEAR(clear_module_state->__pyx_tuple__67);
-  Py_CLEAR(clear_module_state->__pyx_tuple__74);
-  Py_CLEAR(clear_module_state->__pyx_tuple__76);
-  Py_CLEAR(clear_module_state->__pyx_tuple__77);
+  Py_CLEAR(clear_module_state->__pyx_tuple__10);
+  Py_CLEAR(clear_module_state->__pyx_tuple__12);
+  Py_CLEAR(clear_module_state->__pyx_tuple__46);
+  Py_CLEAR(clear_module_state->__pyx_tuple__50);
+  Py_CLEAR(clear_module_state->__pyx_tuple__69);
+  Py_CLEAR(clear_module_state->__pyx_tuple__72);
   Py_CLEAR(clear_module_state->__pyx_tuple__79);
-  Py_CLEAR(clear_module_state->__pyx_tuple__80);
+  Py_CLEAR(clear_module_state->__pyx_tuple__81);
   Py_CLEAR(clear_module_state->__pyx_tuple__82);
-  Py_CLEAR(clear_module_state->__pyx_tuple__86);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__6);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__8);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__9);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__10);
+  Py_CLEAR(clear_module_state->__pyx_tuple__84);
+  Py_CLEAR(clear_module_state->__pyx_tuple__85);
+  Py_CLEAR(clear_module_state->__pyx_tuple__87);
+  Py_CLEAR(clear_module_state->__pyx_tuple__91);
   Py_CLEAR(clear_module_state->__pyx_codeobj__11);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__12);
   Py_CLEAR(clear_module_state->__pyx_codeobj__13);
   Py_CLEAR(clear_module_state->__pyx_codeobj__14);
   Py_CLEAR(clear_module_state->__pyx_codeobj__15);
@@ -4218,14 +4271,14 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_codeobj__38);
   Py_CLEAR(clear_module_state->__pyx_codeobj__39);
   Py_CLEAR(clear_module_state->__pyx_codeobj__40);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__41);
   Py_CLEAR(clear_module_state->__pyx_codeobj__42);
   Py_CLEAR(clear_module_state->__pyx_codeobj__43);
   Py_CLEAR(clear_module_state->__pyx_codeobj__44);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__46);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__45);
   Py_CLEAR(clear_module_state->__pyx_codeobj__47);
   Py_CLEAR(clear_module_state->__pyx_codeobj__48);
   Py_CLEAR(clear_module_state->__pyx_codeobj__49);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__50);
   Py_CLEAR(clear_module_state->__pyx_codeobj__51);
   Py_CLEAR(clear_module_state->__pyx_codeobj__52);
   Py_CLEAR(clear_module_state->__pyx_codeobj__53);
@@ -4239,21 +4292,26 @@ static int __pyx_m_clear(PyObject *m) {
   Py_CLEAR(clear_module_state->__pyx_codeobj__61);
   Py_CLEAR(clear_module_state->__pyx_codeobj__62);
   Py_CLEAR(clear_module_state->__pyx_codeobj__63);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__64);
   Py_CLEAR(clear_module_state->__pyx_codeobj__65);
   Py_CLEAR(clear_module_state->__pyx_codeobj__66);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__67);
   Py_CLEAR(clear_module_state->__pyx_codeobj__68);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__69);
   Py_CLEAR(clear_module_state->__pyx_codeobj__70);
   Py_CLEAR(clear_module_state->__pyx_codeobj__71);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__72);
   Py_CLEAR(clear_module_state->__pyx_codeobj__73);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__74);
   Py_CLEAR(clear_module_state->__pyx_codeobj__75);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__76);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__77);
   Py_CLEAR(clear_module_state->__pyx_codeobj__78);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__81);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__80);
   Py_CLEAR(clear_module_state->__pyx_codeobj__83);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__84);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__85);
-  Py_CLEAR(clear_module_state->__pyx_codeobj__87);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__86);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__88);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__89);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__90);
+  Py_CLEAR(clear_module_state->__pyx_codeobj__92);
   return 0;
 }
 #endif
@@ -4319,6 +4377,7 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_n_s_DSPM___reduce_cython);
   Py_VISIT(traverse_module_state->__pyx_n_s_DSPM___setstate_cython);
   Py_VISIT(traverse_module_state->__pyx_n_s_DSPM_validate);
+  Py_VISIT(traverse_module_state->__pyx_n_s_FutureWarning);
   Py_VISIT(traverse_module_state->__pyx_n_s_Geo2);
   Py_VISIT(traverse_module_state->__pyx_n_s_Geo2___reduce_cython);
   Py_VISIT(traverse_module_state->__pyx_n_s_Geo2___setstate_cython);
@@ -4410,11 +4469,16 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_n_s_S57_set_input_filename);
   Py_VISIT(traverse_module_state->__pyx_n_s_S57_set_output_filename);
   Py_VISIT(traverse_module_state->__pyx_n_s_S57_write);
+  Py_VISIT(traverse_module_state->__pyx_kp_s_The_Cython_create_blue_notes_fil);
+  Py_VISIT(traverse_module_state->__pyx_kp_s_The_Cython_create_soundings_file);
+  Py_VISIT(traverse_module_state->__pyx_kp_s_The_Cython_create_tin_file_is_de);
+  Py_VISIT(traverse_module_state->__pyx_kp_s_The_Cython_depth_truncate_is_dep);
   Py_VISIT(traverse_module_state->__pyx_n_s_TypeError);
   Py_VISIT(traverse_module_state->__pyx_n_s_UnicodeDecodeError);
   Py_VISIT(traverse_module_state->__pyx_kp_s__2);
-  Py_VISIT(traverse_module_state->__pyx_kp_u__4);
-  Py_VISIT(traverse_module_state->__pyx_n_s__88);
+  Py_VISIT(traverse_module_state->__pyx_kp_u__8);
+  Py_VISIT(traverse_module_state->__pyx_n_s__9);
+  Py_VISIT(traverse_module_state->__pyx_n_s__93);
   Py_VISIT(traverse_module_state->__pyx_n_s_acronym);
   Py_VISIT(traverse_module_state->__pyx_n_s_asyncio_coroutines);
   Py_VISIT(traverse_module_state->__pyx_n_s_attr);
@@ -4422,6 +4486,8 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_n_s_attributes_2);
   Py_VISIT(traverse_module_state->__pyx_n_s_backslashreplace);
   Py_VISIT(traverse_module_state->__pyx_n_s_blob);
+  Py_VISIT(traverse_module_state->__pyx_n_s_bool);
+  Py_VISIT(traverse_module_state->__pyx_n_s_category);
   Py_VISIT(traverse_module_state->__pyx_n_s_centroid);
   Py_VISIT(traverse_module_state->__pyx_kp_s_centroid_s);
   Py_VISIT(traverse_module_state->__pyx_n_s_cline_in_traceback);
@@ -4459,8 +4525,10 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_n_s_hyo2_enc_lib_s57_s57);
   Py_VISIT(traverse_module_state->__pyx_kp_s_hyo2_enc_lib_s57_s57_pyx);
   Py_VISIT(traverse_module_state->__pyx_n_s_import);
+  Py_VISIT(traverse_module_state->__pyx_n_s_initializing);
   Py_VISIT(traverse_module_state->__pyx_n_s_input_blob_size);
   Py_VISIT(traverse_module_state->__pyx_n_s_input_filename);
+  Py_VISIT(traverse_module_state->__pyx_n_s_int);
   Py_VISIT(traverse_module_state->__pyx_n_s_is_coroutine);
   Py_VISIT(traverse_module_state->__pyx_kp_u_isenabled);
   Py_VISIT(traverse_module_state->__pyx_n_s_label);
@@ -4507,7 +4575,9 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_n_s_setstate);
   Py_VISIT(traverse_module_state->__pyx_n_s_setstate_cython);
   Py_VISIT(traverse_module_state->__pyx_n_s_somf);
+  Py_VISIT(traverse_module_state->__pyx_n_s_spec);
   Py_VISIT(traverse_module_state->__pyx_n_s_state);
+  Py_VISIT(traverse_module_state->__pyx_n_s_str);
   Py_VISIT(traverse_module_state->__pyx_kp_s_stringsource);
   Py_VISIT(traverse_module_state->__pyx_n_s_test);
   Py_VISIT(traverse_module_state->__pyx_kp_s_unable_to_retrieve_points_to_cal);
@@ -4522,6 +4592,8 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_n_s_vec_geo3);
   Py_VISIT(traverse_module_state->__pyx_n_s_vec_info);
   Py_VISIT(traverse_module_state->__pyx_n_s_vec_note);
+  Py_VISIT(traverse_module_state->__pyx_n_s_warn);
+  Py_VISIT(traverse_module_state->__pyx_n_s_warnings);
   Py_VISIT(traverse_module_state->__pyx_n_s_write);
   Py_VISIT(traverse_module_state->__pyx_n_s_x);
   Py_VISIT(traverse_module_state->__pyx_n_s_y);
@@ -4531,25 +4603,24 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_int_258495662);
   Py_VISIT(traverse_module_state->__pyx_tuple_);
   Py_VISIT(traverse_module_state->__pyx_tuple__3);
+  Py_VISIT(traverse_module_state->__pyx_tuple__4);
   Py_VISIT(traverse_module_state->__pyx_tuple__5);
+  Py_VISIT(traverse_module_state->__pyx_tuple__6);
   Py_VISIT(traverse_module_state->__pyx_tuple__7);
-  Py_VISIT(traverse_module_state->__pyx_tuple__41);
-  Py_VISIT(traverse_module_state->__pyx_tuple__45);
-  Py_VISIT(traverse_module_state->__pyx_tuple__64);
-  Py_VISIT(traverse_module_state->__pyx_tuple__67);
-  Py_VISIT(traverse_module_state->__pyx_tuple__74);
-  Py_VISIT(traverse_module_state->__pyx_tuple__76);
-  Py_VISIT(traverse_module_state->__pyx_tuple__77);
+  Py_VISIT(traverse_module_state->__pyx_tuple__10);
+  Py_VISIT(traverse_module_state->__pyx_tuple__12);
+  Py_VISIT(traverse_module_state->__pyx_tuple__46);
+  Py_VISIT(traverse_module_state->__pyx_tuple__50);
+  Py_VISIT(traverse_module_state->__pyx_tuple__69);
+  Py_VISIT(traverse_module_state->__pyx_tuple__72);
   Py_VISIT(traverse_module_state->__pyx_tuple__79);
-  Py_VISIT(traverse_module_state->__pyx_tuple__80);
+  Py_VISIT(traverse_module_state->__pyx_tuple__81);
   Py_VISIT(traverse_module_state->__pyx_tuple__82);
-  Py_VISIT(traverse_module_state->__pyx_tuple__86);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__6);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__8);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__9);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__10);
+  Py_VISIT(traverse_module_state->__pyx_tuple__84);
+  Py_VISIT(traverse_module_state->__pyx_tuple__85);
+  Py_VISIT(traverse_module_state->__pyx_tuple__87);
+  Py_VISIT(traverse_module_state->__pyx_tuple__91);
   Py_VISIT(traverse_module_state->__pyx_codeobj__11);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__12);
   Py_VISIT(traverse_module_state->__pyx_codeobj__13);
   Py_VISIT(traverse_module_state->__pyx_codeobj__14);
   Py_VISIT(traverse_module_state->__pyx_codeobj__15);
@@ -4578,14 +4649,14 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_codeobj__38);
   Py_VISIT(traverse_module_state->__pyx_codeobj__39);
   Py_VISIT(traverse_module_state->__pyx_codeobj__40);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__41);
   Py_VISIT(traverse_module_state->__pyx_codeobj__42);
   Py_VISIT(traverse_module_state->__pyx_codeobj__43);
   Py_VISIT(traverse_module_state->__pyx_codeobj__44);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__46);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__45);
   Py_VISIT(traverse_module_state->__pyx_codeobj__47);
   Py_VISIT(traverse_module_state->__pyx_codeobj__48);
   Py_VISIT(traverse_module_state->__pyx_codeobj__49);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__50);
   Py_VISIT(traverse_module_state->__pyx_codeobj__51);
   Py_VISIT(traverse_module_state->__pyx_codeobj__52);
   Py_VISIT(traverse_module_state->__pyx_codeobj__53);
@@ -4599,21 +4670,26 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
   Py_VISIT(traverse_module_state->__pyx_codeobj__61);
   Py_VISIT(traverse_module_state->__pyx_codeobj__62);
   Py_VISIT(traverse_module_state->__pyx_codeobj__63);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__64);
   Py_VISIT(traverse_module_state->__pyx_codeobj__65);
   Py_VISIT(traverse_module_state->__pyx_codeobj__66);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__67);
   Py_VISIT(traverse_module_state->__pyx_codeobj__68);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__69);
   Py_VISIT(traverse_module_state->__pyx_codeobj__70);
   Py_VISIT(traverse_module_state->__pyx_codeobj__71);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__72);
   Py_VISIT(traverse_module_state->__pyx_codeobj__73);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__74);
   Py_VISIT(traverse_module_state->__pyx_codeobj__75);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__76);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__77);
   Py_VISIT(traverse_module_state->__pyx_codeobj__78);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__81);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__80);
   Py_VISIT(traverse_module_state->__pyx_codeobj__83);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__84);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__85);
-  Py_VISIT(traverse_module_state->__pyx_codeobj__87);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__86);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__88);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__89);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__90);
+  Py_VISIT(traverse_module_state->__pyx_codeobj__92);
   return 0;
 }
 #endif
@@ -4703,6 +4779,7 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_n_s_DSPM___reduce_cython __pyx_mstate_global->__pyx_n_s_DSPM___reduce_cython
 #define __pyx_n_s_DSPM___setstate_cython __pyx_mstate_global->__pyx_n_s_DSPM___setstate_cython
 #define __pyx_n_s_DSPM_validate __pyx_mstate_global->__pyx_n_s_DSPM_validate
+#define __pyx_n_s_FutureWarning __pyx_mstate_global->__pyx_n_s_FutureWarning
 #define __pyx_n_s_Geo2 __pyx_mstate_global->__pyx_n_s_Geo2
 #define __pyx_n_s_Geo2___reduce_cython __pyx_mstate_global->__pyx_n_s_Geo2___reduce_cython
 #define __pyx_n_s_Geo2___setstate_cython __pyx_mstate_global->__pyx_n_s_Geo2___setstate_cython
@@ -4794,11 +4871,16 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_n_s_S57_set_input_filename __pyx_mstate_global->__pyx_n_s_S57_set_input_filename
 #define __pyx_n_s_S57_set_output_filename __pyx_mstate_global->__pyx_n_s_S57_set_output_filename
 #define __pyx_n_s_S57_write __pyx_mstate_global->__pyx_n_s_S57_write
+#define __pyx_kp_s_The_Cython_create_blue_notes_fil __pyx_mstate_global->__pyx_kp_s_The_Cython_create_blue_notes_fil
+#define __pyx_kp_s_The_Cython_create_soundings_file __pyx_mstate_global->__pyx_kp_s_The_Cython_create_soundings_file
+#define __pyx_kp_s_The_Cython_create_tin_file_is_de __pyx_mstate_global->__pyx_kp_s_The_Cython_create_tin_file_is_de
+#define __pyx_kp_s_The_Cython_depth_truncate_is_dep __pyx_mstate_global->__pyx_kp_s_The_Cython_depth_truncate_is_dep
 #define __pyx_n_s_TypeError __pyx_mstate_global->__pyx_n_s_TypeError
 #define __pyx_n_s_UnicodeDecodeError __pyx_mstate_global->__pyx_n_s_UnicodeDecodeError
 #define __pyx_kp_s__2 __pyx_mstate_global->__pyx_kp_s__2
-#define __pyx_kp_u__4 __pyx_mstate_global->__pyx_kp_u__4
-#define __pyx_n_s__88 __pyx_mstate_global->__pyx_n_s__88
+#define __pyx_kp_u__8 __pyx_mstate_global->__pyx_kp_u__8
+#define __pyx_n_s__9 __pyx_mstate_global->__pyx_n_s__9
+#define __pyx_n_s__93 __pyx_mstate_global->__pyx_n_s__93
 #define __pyx_n_s_acronym __pyx_mstate_global->__pyx_n_s_acronym
 #define __pyx_n_s_asyncio_coroutines __pyx_mstate_global->__pyx_n_s_asyncio_coroutines
 #define __pyx_n_s_attr __pyx_mstate_global->__pyx_n_s_attr
@@ -4806,6 +4888,8 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_n_s_attributes_2 __pyx_mstate_global->__pyx_n_s_attributes_2
 #define __pyx_n_s_backslashreplace __pyx_mstate_global->__pyx_n_s_backslashreplace
 #define __pyx_n_s_blob __pyx_mstate_global->__pyx_n_s_blob
+#define __pyx_n_s_bool __pyx_mstate_global->__pyx_n_s_bool
+#define __pyx_n_s_category __pyx_mstate_global->__pyx_n_s_category
 #define __pyx_n_s_centroid __pyx_mstate_global->__pyx_n_s_centroid
 #define __pyx_kp_s_centroid_s __pyx_mstate_global->__pyx_kp_s_centroid_s
 #define __pyx_n_s_cline_in_traceback __pyx_mstate_global->__pyx_n_s_cline_in_traceback
@@ -4843,8 +4927,10 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_n_s_hyo2_enc_lib_s57_s57 __pyx_mstate_global->__pyx_n_s_hyo2_enc_lib_s57_s57
 #define __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx __pyx_mstate_global->__pyx_kp_s_hyo2_enc_lib_s57_s57_pyx
 #define __pyx_n_s_import __pyx_mstate_global->__pyx_n_s_import
+#define __pyx_n_s_initializing __pyx_mstate_global->__pyx_n_s_initializing
 #define __pyx_n_s_input_blob_size __pyx_mstate_global->__pyx_n_s_input_blob_size
 #define __pyx_n_s_input_filename __pyx_mstate_global->__pyx_n_s_input_filename
+#define __pyx_n_s_int __pyx_mstate_global->__pyx_n_s_int
 #define __pyx_n_s_is_coroutine __pyx_mstate_global->__pyx_n_s_is_coroutine
 #define __pyx_kp_u_isenabled __pyx_mstate_global->__pyx_kp_u_isenabled
 #define __pyx_n_s_label __pyx_mstate_global->__pyx_n_s_label
@@ -4891,7 +4977,9 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_n_s_setstate __pyx_mstate_global->__pyx_n_s_setstate
 #define __pyx_n_s_setstate_cython __pyx_mstate_global->__pyx_n_s_setstate_cython
 #define __pyx_n_s_somf __pyx_mstate_global->__pyx_n_s_somf
+#define __pyx_n_s_spec __pyx_mstate_global->__pyx_n_s_spec
 #define __pyx_n_s_state __pyx_mstate_global->__pyx_n_s_state
+#define __pyx_n_s_str __pyx_mstate_global->__pyx_n_s_str
 #define __pyx_kp_s_stringsource __pyx_mstate_global->__pyx_kp_s_stringsource
 #define __pyx_n_s_test __pyx_mstate_global->__pyx_n_s_test
 #define __pyx_kp_s_unable_to_retrieve_points_to_cal __pyx_mstate_global->__pyx_kp_s_unable_to_retrieve_points_to_cal
@@ -4906,6 +4994,8 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_n_s_vec_geo3 __pyx_mstate_global->__pyx_n_s_vec_geo3
 #define __pyx_n_s_vec_info __pyx_mstate_global->__pyx_n_s_vec_info
 #define __pyx_n_s_vec_note __pyx_mstate_global->__pyx_n_s_vec_note
+#define __pyx_n_s_warn __pyx_mstate_global->__pyx_n_s_warn
+#define __pyx_n_s_warnings __pyx_mstate_global->__pyx_n_s_warnings
 #define __pyx_n_s_write __pyx_mstate_global->__pyx_n_s_write
 #define __pyx_n_s_x __pyx_mstate_global->__pyx_n_s_x
 #define __pyx_n_s_y __pyx_mstate_global->__pyx_n_s_y
@@ -4915,25 +5005,24 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_int_258495662 __pyx_mstate_global->__pyx_int_258495662
 #define __pyx_tuple_ __pyx_mstate_global->__pyx_tuple_
 #define __pyx_tuple__3 __pyx_mstate_global->__pyx_tuple__3
+#define __pyx_tuple__4 __pyx_mstate_global->__pyx_tuple__4
 #define __pyx_tuple__5 __pyx_mstate_global->__pyx_tuple__5
+#define __pyx_tuple__6 __pyx_mstate_global->__pyx_tuple__6
 #define __pyx_tuple__7 __pyx_mstate_global->__pyx_tuple__7
-#define __pyx_tuple__41 __pyx_mstate_global->__pyx_tuple__41
-#define __pyx_tuple__45 __pyx_mstate_global->__pyx_tuple__45
-#define __pyx_tuple__64 __pyx_mstate_global->__pyx_tuple__64
-#define __pyx_tuple__67 __pyx_mstate_global->__pyx_tuple__67
-#define __pyx_tuple__74 __pyx_mstate_global->__pyx_tuple__74
-#define __pyx_tuple__76 __pyx_mstate_global->__pyx_tuple__76
-#define __pyx_tuple__77 __pyx_mstate_global->__pyx_tuple__77
+#define __pyx_tuple__10 __pyx_mstate_global->__pyx_tuple__10
+#define __pyx_tuple__12 __pyx_mstate_global->__pyx_tuple__12
+#define __pyx_tuple__46 __pyx_mstate_global->__pyx_tuple__46
+#define __pyx_tuple__50 __pyx_mstate_global->__pyx_tuple__50
+#define __pyx_tuple__69 __pyx_mstate_global->__pyx_tuple__69
+#define __pyx_tuple__72 __pyx_mstate_global->__pyx_tuple__72
 #define __pyx_tuple__79 __pyx_mstate_global->__pyx_tuple__79
-#define __pyx_tuple__80 __pyx_mstate_global->__pyx_tuple__80
+#define __pyx_tuple__81 __pyx_mstate_global->__pyx_tuple__81
 #define __pyx_tuple__82 __pyx_mstate_global->__pyx_tuple__82
-#define __pyx_tuple__86 __pyx_mstate_global->__pyx_tuple__86
-#define __pyx_codeobj__6 __pyx_mstate_global->__pyx_codeobj__6
-#define __pyx_codeobj__8 __pyx_mstate_global->__pyx_codeobj__8
-#define __pyx_codeobj__9 __pyx_mstate_global->__pyx_codeobj__9
-#define __pyx_codeobj__10 __pyx_mstate_global->__pyx_codeobj__10
+#define __pyx_tuple__84 __pyx_mstate_global->__pyx_tuple__84
+#define __pyx_tuple__85 __pyx_mstate_global->__pyx_tuple__85
+#define __pyx_tuple__87 __pyx_mstate_global->__pyx_tuple__87
+#define __pyx_tuple__91 __pyx_mstate_global->__pyx_tuple__91
 #define __pyx_codeobj__11 __pyx_mstate_global->__pyx_codeobj__11
-#define __pyx_codeobj__12 __pyx_mstate_global->__pyx_codeobj__12
 #define __pyx_codeobj__13 __pyx_mstate_global->__pyx_codeobj__13
 #define __pyx_codeobj__14 __pyx_mstate_global->__pyx_codeobj__14
 #define __pyx_codeobj__15 __pyx_mstate_global->__pyx_codeobj__15
@@ -4962,14 +5051,14 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_codeobj__38 __pyx_mstate_global->__pyx_codeobj__38
 #define __pyx_codeobj__39 __pyx_mstate_global->__pyx_codeobj__39
 #define __pyx_codeobj__40 __pyx_mstate_global->__pyx_codeobj__40
+#define __pyx_codeobj__41 __pyx_mstate_global->__pyx_codeobj__41
 #define __pyx_codeobj__42 __pyx_mstate_global->__pyx_codeobj__42
 #define __pyx_codeobj__43 __pyx_mstate_global->__pyx_codeobj__43
 #define __pyx_codeobj__44 __pyx_mstate_global->__pyx_codeobj__44
-#define __pyx_codeobj__46 __pyx_mstate_global->__pyx_codeobj__46
+#define __pyx_codeobj__45 __pyx_mstate_global->__pyx_codeobj__45
 #define __pyx_codeobj__47 __pyx_mstate_global->__pyx_codeobj__47
 #define __pyx_codeobj__48 __pyx_mstate_global->__pyx_codeobj__48
 #define __pyx_codeobj__49 __pyx_mstate_global->__pyx_codeobj__49
-#define __pyx_codeobj__50 __pyx_mstate_global->__pyx_codeobj__50
 #define __pyx_codeobj__51 __pyx_mstate_global->__pyx_codeobj__51
 #define __pyx_codeobj__52 __pyx_mstate_global->__pyx_codeobj__52
 #define __pyx_codeobj__53 __pyx_mstate_global->__pyx_codeobj__53
@@ -4983,21 +5072,26 @@ static int __pyx_m_traverse(PyObject *m, visitproc visit, void *arg) {
 #define __pyx_codeobj__61 __pyx_mstate_global->__pyx_codeobj__61
 #define __pyx_codeobj__62 __pyx_mstate_global->__pyx_codeobj__62
 #define __pyx_codeobj__63 __pyx_mstate_global->__pyx_codeobj__63
+#define __pyx_codeobj__64 __pyx_mstate_global->__pyx_codeobj__64
 #define __pyx_codeobj__65 __pyx_mstate_global->__pyx_codeobj__65
 #define __pyx_codeobj__66 __pyx_mstate_global->__pyx_codeobj__66
+#define __pyx_codeobj__67 __pyx_mstate_global->__pyx_codeobj__67
 #define __pyx_codeobj__68 __pyx_mstate_global->__pyx_codeobj__68
-#define __pyx_codeobj__69 __pyx_mstate_global->__pyx_codeobj__69
 #define __pyx_codeobj__70 __pyx_mstate_global->__pyx_codeobj__70
 #define __pyx_codeobj__71 __pyx_mstate_global->__pyx_codeobj__71
-#define __pyx_codeobj__72 __pyx_mstate_global->__pyx_codeobj__72
 #define __pyx_codeobj__73 __pyx_mstate_global->__pyx_codeobj__73
+#define __pyx_codeobj__74 __pyx_mstate_global->__pyx_codeobj__74
 #define __pyx_codeobj__75 __pyx_mstate_global->__pyx_codeobj__75
+#define __pyx_codeobj__76 __pyx_mstate_global->__pyx_codeobj__76
+#define __pyx_codeobj__77 __pyx_mstate_global->__pyx_codeobj__77
 #define __pyx_codeobj__78 __pyx_mstate_global->__pyx_codeobj__78
-#define __pyx_codeobj__81 __pyx_mstate_global->__pyx_codeobj__81
+#define __pyx_codeobj__80 __pyx_mstate_global->__pyx_codeobj__80
 #define __pyx_codeobj__83 __pyx_mstate_global->__pyx_codeobj__83
-#define __pyx_codeobj__84 __pyx_mstate_global->__pyx_codeobj__84
-#define __pyx_codeobj__85 __pyx_mstate_global->__pyx_codeobj__85
-#define __pyx_codeobj__87 __pyx_mstate_global->__pyx_codeobj__87
+#define __pyx_codeobj__86 __pyx_mstate_global->__pyx_codeobj__86
+#define __pyx_codeobj__88 __pyx_mstate_global->__pyx_codeobj__88
+#define __pyx_codeobj__89 __pyx_mstate_global->__pyx_codeobj__89
+#define __pyx_codeobj__90 __pyx_mstate_global->__pyx_codeobj__90
+#define __pyx_codeobj__92 __pyx_mstate_global->__pyx_codeobj__92
 /* #### Code section: module_code ### */
 
 /* "string.to_py":31
@@ -5318,8 +5412,8 @@ static std::string __pyx_convert_string_from_py_6libcpp_6string_std__in_string(P
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":11
- * cdef class Geo2:
+/* "hyo2/enc/lib/s57/s57.pyx":23
+ *     cdef clone(self, _Geo2* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _Geo2())
@@ -5353,7 +5447,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1__cinit__(PyObject *__pyx_v
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":12
+  /* "hyo2/enc/lib/s57/s57.pyx":24
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _Geo2())             # <<<<<<<<<<<<<<
@@ -5362,8 +5456,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2___cinit__(struct __pyx_obj_4
  */
   __pyx_v_self->_p.reset(new hyo::geo2());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":11
- * cdef class Geo2:
+  /* "hyo2/enc/lib/s57/s57.pyx":23
+ *     cdef clone(self, _Geo2* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _Geo2())
@@ -5375,7 +5469,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2___cinit__(struct __pyx_obj_4
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":14
+/* "hyo2/enc/lib/s57/s57.pyx":26
  *         self._p.reset(new _Geo2())
  * 
  *     cdef clone(self,_Geo2* ptr):             # <<<<<<<<<<<<<<
@@ -5388,7 +5482,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4Geo2_clone(struct __pyx_obj_
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":15
+  /* "hyo2/enc/lib/s57/s57.pyx":27
  * 
  *     cdef clone(self,_Geo2* ptr):
  *         self._p.reset(new _Geo2(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -5397,7 +5491,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4Geo2_clone(struct __pyx_obj_
  */
   __pyx_v_self->_p.reset(new hyo::geo2((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":14
+  /* "hyo2/enc/lib/s57/s57.pyx":26
  *         self._p.reset(new _Geo2())
  * 
  *     cdef clone(self,_Geo2* ptr):             # <<<<<<<<<<<<<<
@@ -5412,7 +5506,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4Geo2_clone(struct __pyx_obj_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":18
+/* "hyo2/enc/lib/s57/s57.pyx":30
  * 
  *     property x:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -5446,7 +5540,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1x___get__(struct __py
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":19
+  /* "hyo2/enc/lib/s57/s57.pyx":31
  *     property x:
  *         def __get__(self):
  *             sz = 0             # <<<<<<<<<<<<<<
@@ -5455,7 +5549,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1x___get__(struct __py
  */
   __pyx_v_sz = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":20
+  /* "hyo2/enc/lib/s57/s57.pyx":32
  *         def __get__(self):
  *             sz = 0
  *             return get_geo2_x(deref(self._p))             # <<<<<<<<<<<<<<
@@ -5467,15 +5561,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1x___get__(struct __py
     __pyx_t_1 = hyo::get_geo2_x((*__pyx_v_self->_p));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 20, __pyx_L1_error)
+    __PYX_ERR(1, 32, __pyx_L1_error)
   }
-  __pyx_t_2 = PyFloat_FromDouble(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 20, __pyx_L1_error)
+  __pyx_t_2 = PyFloat_FromDouble(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 32, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":18
+  /* "hyo2/enc/lib/s57/s57.pyx":30
  * 
  *     property x:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -5494,7 +5588,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1x___get__(struct __py
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":21
+/* "hyo2/enc/lib/s57/s57.pyx":33
  *             sz = 0
  *             return get_geo2_x(deref(self._p))
  *         def __set__(self, double value):             # <<<<<<<<<<<<<<
@@ -5515,7 +5609,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1x_3__set__(PyObject *__pyx_
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __pyx_PyFloat_AsDouble(__pyx_arg_value); if (unlikely((__pyx_v_value == (double)-1) && PyErr_Occurred())) __PYX_ERR(1, 21, __pyx_L3_error)
+    __pyx_v_value = __pyx_PyFloat_AsDouble(__pyx_arg_value); if (unlikely((__pyx_v_value == (double)-1) && PyErr_Occurred())) __PYX_ERR(1, 33, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5537,7 +5631,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1x_2__set__(struct __pyx_obj
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":22
+  /* "hyo2/enc/lib/s57/s57.pyx":34
  *             return get_geo2_x(deref(self._p))
  *         def __set__(self, double value):
  *             cdef double _value = value             # <<<<<<<<<<<<<<
@@ -5546,7 +5640,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1x_2__set__(struct __pyx_obj
  */
   __pyx_v__value = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":23
+  /* "hyo2/enc/lib/s57/s57.pyx":35
  *         def __set__(self, double value):
  *             cdef double _value = value
  *             set_geo2_x(deref(self._p), _value)             # <<<<<<<<<<<<<<
@@ -5557,10 +5651,10 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1x_2__set__(struct __pyx_obj
     hyo::set_geo2_x((*__pyx_v_self->_p), __pyx_v__value);
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 23, __pyx_L1_error)
+    __PYX_ERR(1, 35, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":21
+  /* "hyo2/enc/lib/s57/s57.pyx":33
  *             sz = 0
  *             return get_geo2_x(deref(self._p))
  *         def __set__(self, double value):             # <<<<<<<<<<<<<<
@@ -5578,7 +5672,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1x_2__set__(struct __pyx_obj
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":26
+/* "hyo2/enc/lib/s57/s57.pyx":38
  * 
  *     property y:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -5612,7 +5706,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1y___get__(struct __py
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":27
+  /* "hyo2/enc/lib/s57/s57.pyx":39
  *     property y:
  *         def __get__(self):
  *             sz = 0             # <<<<<<<<<<<<<<
@@ -5621,7 +5715,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1y___get__(struct __py
  */
   __pyx_v_sz = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":28
+  /* "hyo2/enc/lib/s57/s57.pyx":40
  *         def __get__(self):
  *             sz = 0
  *             return get_geo2_y(deref(self._p))             # <<<<<<<<<<<<<<
@@ -5633,15 +5727,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1y___get__(struct __py
     __pyx_t_1 = hyo::get_geo2_y((*__pyx_v_self->_p));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 28, __pyx_L1_error)
+    __PYX_ERR(1, 40, __pyx_L1_error)
   }
-  __pyx_t_2 = PyFloat_FromDouble(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 28, __pyx_L1_error)
+  __pyx_t_2 = PyFloat_FromDouble(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 40, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":26
+  /* "hyo2/enc/lib/s57/s57.pyx":38
  * 
  *     property y:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -5660,7 +5754,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1y___get__(struct __py
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":29
+/* "hyo2/enc/lib/s57/s57.pyx":41
  *             sz = 0
  *             return get_geo2_y(deref(self._p))
  *         def __set__(self, double value):             # <<<<<<<<<<<<<<
@@ -5681,7 +5775,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1y_3__set__(PyObject *__pyx_
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __pyx_PyFloat_AsDouble(__pyx_arg_value); if (unlikely((__pyx_v_value == (double)-1) && PyErr_Occurred())) __PYX_ERR(1, 29, __pyx_L3_error)
+    __pyx_v_value = __pyx_PyFloat_AsDouble(__pyx_arg_value); if (unlikely((__pyx_v_value == (double)-1) && PyErr_Occurred())) __PYX_ERR(1, 41, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5702,7 +5796,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1y_2__set__(struct __pyx_obj
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":30
+  /* "hyo2/enc/lib/s57/s57.pyx":42
  *             return get_geo2_y(deref(self._p))
  *         def __set__(self, double value):
  *            set_geo2_y(deref(self._p), value)             # <<<<<<<<<<<<<<
@@ -5713,10 +5807,10 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1y_2__set__(struct __pyx_obj
     hyo::set_geo2_y((*__pyx_v_self->_p), __pyx_v_value);
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 30, __pyx_L1_error)
+    __PYX_ERR(1, 42, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":29
+  /* "hyo2/enc/lib/s57/s57.pyx":41
  *             sz = 0
  *             return get_geo2_y(deref(self._p))
  *         def __set__(self, double value):             # <<<<<<<<<<<<<<
@@ -5734,7 +5828,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_1y_2__set__(struct __pyx_obj
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":32
+/* "hyo2/enc/lib/s57/s57.pyx":44
  *            set_geo2_y(deref(self._p), value)
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -5772,34 +5866,34 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_2__str__(struct __pyx_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":34
+  /* "hyo2/enc/lib/s57/s57.pyx":46
  *     def __str__(self):
  *         """Info about the geographic 2D point"""
  *         return "<Geo2 x:%.3f y:%.3f>" % (self.x, self.y)             # <<<<<<<<<<<<<<
  * 
- * 
+ * cdef class Geo3:
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_x); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 34, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_x); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 46, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_y); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 34, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_y); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 46, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_3 = PyTuple_New(2); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 34, __pyx_L1_error)
+  __pyx_t_3 = PyTuple_New(2); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 46, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_GIVEREF(__pyx_t_1);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_t_1)) __PYX_ERR(1, 34, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 0, __pyx_t_1)) __PYX_ERR(1, 46, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_2);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 1, __pyx_t_2)) __PYX_ERR(1, 34, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_3, 1, __pyx_t_2)) __PYX_ERR(1, 46, __pyx_L1_error);
   __pyx_t_1 = 0;
   __pyx_t_2 = 0;
-  __pyx_t_2 = __Pyx_PyString_Format(__pyx_kp_s_Geo2_x_3f_y_3f, __pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 34, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyString_Format(__pyx_kp_s_Geo2_x_3f_y_3f, __pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 46, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":32
+  /* "hyo2/enc/lib/s57/s57.pyx":44
  *            set_geo2_y(deref(self._p), value)
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -6034,8 +6128,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo2_6__setstate_cython__(C
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":39
- * cdef class Geo3:
+/* "hyo2/enc/lib/s57/s57.pyx":53
+ *     cdef clone(self, _Geo3* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _Geo3())
@@ -6069,7 +6163,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1__cinit__(PyObject *__pyx_v
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":40
+  /* "hyo2/enc/lib/s57/s57.pyx":54
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _Geo3())             # <<<<<<<<<<<<<<
@@ -6078,8 +6172,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3___cinit__(struct __pyx_obj_4
  */
   __pyx_v_self->_p.reset(new hyo::geo3());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":39
- * cdef class Geo3:
+  /* "hyo2/enc/lib/s57/s57.pyx":53
+ *     cdef clone(self, _Geo3* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _Geo3())
@@ -6091,7 +6185,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3___cinit__(struct __pyx_obj_4
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":42
+/* "hyo2/enc/lib/s57/s57.pyx":56
  *         self._p.reset(new _Geo3())
  * 
  *     cdef clone(self,_Geo3* ptr):             # <<<<<<<<<<<<<<
@@ -6104,7 +6198,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4Geo3_clone(struct __pyx_obj_
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":43
+  /* "hyo2/enc/lib/s57/s57.pyx":57
  * 
  *     cdef clone(self,_Geo3* ptr):
  *         self._p.reset(new _Geo3(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -6113,7 +6207,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4Geo3_clone(struct __pyx_obj_
  */
   __pyx_v_self->_p.reset(new hyo::geo3((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":42
+  /* "hyo2/enc/lib/s57/s57.pyx":56
  *         self._p.reset(new _Geo3())
  * 
  *     cdef clone(self,_Geo3* ptr):             # <<<<<<<<<<<<<<
@@ -6128,7 +6222,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4Geo3_clone(struct __pyx_obj_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":46
+/* "hyo2/enc/lib/s57/s57.pyx":60
  * 
  *     property x:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6162,7 +6256,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1x___get__(struct __py
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":47
+  /* "hyo2/enc/lib/s57/s57.pyx":61
  *     property x:
  *         def __get__(self):
  *             sz = 0             # <<<<<<<<<<<<<<
@@ -6171,7 +6265,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1x___get__(struct __py
  */
   __pyx_v_sz = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":48
+  /* "hyo2/enc/lib/s57/s57.pyx":62
  *         def __get__(self):
  *             sz = 0
  *             return get_geo3_x(deref(self._p))             # <<<<<<<<<<<<<<
@@ -6183,15 +6277,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1x___get__(struct __py
     __pyx_t_1 = hyo::get_geo3_x((*__pyx_v_self->_p));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 48, __pyx_L1_error)
+    __PYX_ERR(1, 62, __pyx_L1_error)
   }
-  __pyx_t_2 = PyFloat_FromDouble(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 48, __pyx_L1_error)
+  __pyx_t_2 = PyFloat_FromDouble(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 62, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":46
+  /* "hyo2/enc/lib/s57/s57.pyx":60
  * 
  *     property x:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6210,7 +6304,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1x___get__(struct __py
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":49
+/* "hyo2/enc/lib/s57/s57.pyx":63
  *             sz = 0
  *             return get_geo3_x(deref(self._p))
  *         def __set__(self, double value):             # <<<<<<<<<<<<<<
@@ -6231,7 +6325,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1x_3__set__(PyObject *__pyx_
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __pyx_PyFloat_AsDouble(__pyx_arg_value); if (unlikely((__pyx_v_value == (double)-1) && PyErr_Occurred())) __PYX_ERR(1, 49, __pyx_L3_error)
+    __pyx_v_value = __pyx_PyFloat_AsDouble(__pyx_arg_value); if (unlikely((__pyx_v_value == (double)-1) && PyErr_Occurred())) __PYX_ERR(1, 63, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6253,7 +6347,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1x_2__set__(struct __pyx_obj
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":50
+  /* "hyo2/enc/lib/s57/s57.pyx":64
  *             return get_geo3_x(deref(self._p))
  *         def __set__(self, double value):
  *             cdef double _value = value             # <<<<<<<<<<<<<<
@@ -6262,7 +6356,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1x_2__set__(struct __pyx_obj
  */
   __pyx_v__value = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":51
+  /* "hyo2/enc/lib/s57/s57.pyx":65
  *         def __set__(self, double value):
  *             cdef double _value = value
  *             set_geo3_x(deref(self._p), _value)             # <<<<<<<<<<<<<<
@@ -6273,10 +6367,10 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1x_2__set__(struct __pyx_obj
     hyo::set_geo3_x((*__pyx_v_self->_p), __pyx_v__value);
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 51, __pyx_L1_error)
+    __PYX_ERR(1, 65, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":49
+  /* "hyo2/enc/lib/s57/s57.pyx":63
  *             sz = 0
  *             return get_geo3_x(deref(self._p))
  *         def __set__(self, double value):             # <<<<<<<<<<<<<<
@@ -6294,7 +6388,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1x_2__set__(struct __pyx_obj
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":54
+/* "hyo2/enc/lib/s57/s57.pyx":68
  * 
  *     property y:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6328,7 +6422,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1y___get__(struct __py
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":55
+  /* "hyo2/enc/lib/s57/s57.pyx":69
  *     property y:
  *         def __get__(self):
  *             sz = 0             # <<<<<<<<<<<<<<
@@ -6337,7 +6431,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1y___get__(struct __py
  */
   __pyx_v_sz = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":56
+  /* "hyo2/enc/lib/s57/s57.pyx":70
  *         def __get__(self):
  *             sz = 0
  *             return get_geo3_y(deref(self._p))             # <<<<<<<<<<<<<<
@@ -6349,15 +6443,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1y___get__(struct __py
     __pyx_t_1 = hyo::get_geo3_y((*__pyx_v_self->_p));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 56, __pyx_L1_error)
+    __PYX_ERR(1, 70, __pyx_L1_error)
   }
-  __pyx_t_2 = PyFloat_FromDouble(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 56, __pyx_L1_error)
+  __pyx_t_2 = PyFloat_FromDouble(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 70, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":54
+  /* "hyo2/enc/lib/s57/s57.pyx":68
  * 
  *     property y:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6376,7 +6470,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1y___get__(struct __py
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":57
+/* "hyo2/enc/lib/s57/s57.pyx":71
  *             sz = 0
  *             return get_geo3_y(deref(self._p))
  *         def __set__(self, double value):             # <<<<<<<<<<<<<<
@@ -6397,7 +6491,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1y_3__set__(PyObject *__pyx_
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __pyx_PyFloat_AsDouble(__pyx_arg_value); if (unlikely((__pyx_v_value == (double)-1) && PyErr_Occurred())) __PYX_ERR(1, 57, __pyx_L3_error)
+    __pyx_v_value = __pyx_PyFloat_AsDouble(__pyx_arg_value); if (unlikely((__pyx_v_value == (double)-1) && PyErr_Occurred())) __PYX_ERR(1, 71, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6418,7 +6512,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1y_2__set__(struct __pyx_obj
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":58
+  /* "hyo2/enc/lib/s57/s57.pyx":72
  *             return get_geo3_y(deref(self._p))
  *         def __set__(self, double value):
  *            set_geo3_y(deref(self._p), value)             # <<<<<<<<<<<<<<
@@ -6429,10 +6523,10 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1y_2__set__(struct __pyx_obj
     hyo::set_geo3_y((*__pyx_v_self->_p), __pyx_v_value);
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 58, __pyx_L1_error)
+    __PYX_ERR(1, 72, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":57
+  /* "hyo2/enc/lib/s57/s57.pyx":71
  *             sz = 0
  *             return get_geo3_y(deref(self._p))
  *         def __set__(self, double value):             # <<<<<<<<<<<<<<
@@ -6450,7 +6544,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1y_2__set__(struct __pyx_obj
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":61
+/* "hyo2/enc/lib/s57/s57.pyx":75
  * 
  *     property z:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6484,7 +6578,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1z___get__(struct __py
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":62
+  /* "hyo2/enc/lib/s57/s57.pyx":76
  *     property z:
  *         def __get__(self):
  *             sz = 0             # <<<<<<<<<<<<<<
@@ -6493,7 +6587,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1z___get__(struct __py
  */
   __pyx_v_sz = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":63
+  /* "hyo2/enc/lib/s57/s57.pyx":77
  *         def __get__(self):
  *             sz = 0
  *             return get_geo3_z(deref(self._p))             # <<<<<<<<<<<<<<
@@ -6505,15 +6599,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1z___get__(struct __py
     __pyx_t_1 = hyo::get_geo3_z((*__pyx_v_self->_p));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 63, __pyx_L1_error)
+    __PYX_ERR(1, 77, __pyx_L1_error)
   }
-  __pyx_t_2 = PyFloat_FromDouble(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 63, __pyx_L1_error)
+  __pyx_t_2 = PyFloat_FromDouble(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 77, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":61
+  /* "hyo2/enc/lib/s57/s57.pyx":75
  * 
  *     property z:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -6532,7 +6626,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1z___get__(struct __py
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":64
+/* "hyo2/enc/lib/s57/s57.pyx":78
  *             sz = 0
  *             return get_geo3_z(deref(self._p))
  *         def __set__(self, double value):             # <<<<<<<<<<<<<<
@@ -6553,7 +6647,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1z_3__set__(PyObject *__pyx_
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __pyx_PyFloat_AsDouble(__pyx_arg_value); if (unlikely((__pyx_v_value == (double)-1) && PyErr_Occurred())) __PYX_ERR(1, 64, __pyx_L3_error)
+    __pyx_v_value = __pyx_PyFloat_AsDouble(__pyx_arg_value); if (unlikely((__pyx_v_value == (double)-1) && PyErr_Occurred())) __PYX_ERR(1, 78, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6574,7 +6668,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1z_2__set__(struct __pyx_obj
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":65
+  /* "hyo2/enc/lib/s57/s57.pyx":79
  *             return get_geo3_z(deref(self._p))
  *         def __set__(self, double value):
  *            set_geo3_z(deref(self._p), value)             # <<<<<<<<<<<<<<
@@ -6585,10 +6679,10 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1z_2__set__(struct __pyx_obj
     hyo::set_geo3_z((*__pyx_v_self->_p), __pyx_v_value);
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 65, __pyx_L1_error)
+    __PYX_ERR(1, 79, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":64
+  /* "hyo2/enc/lib/s57/s57.pyx":78
  *             sz = 0
  *             return get_geo3_z(deref(self._p))
  *         def __set__(self, double value):             # <<<<<<<<<<<<<<
@@ -6606,7 +6700,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_1z_2__set__(struct __pyx_obj
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":67
+/* "hyo2/enc/lib/s57/s57.pyx":81
  *            set_geo3_z(deref(self._p), value)
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -6641,7 +6735,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_2__str__(struct __pyx_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":68
+  /* "hyo2/enc/lib/s57/s57.pyx":82
  * 
  *     def __str__(self):
  *         return "<Geo3 x:%.3f y:%.3f z:%.3f>" % (self.x, self.y, self.z)             # <<<<<<<<<<<<<<
@@ -6649,31 +6743,31 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_2__str__(struct __pyx_
  * cdef class DSPM:
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_x); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 68, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_x); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 82, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_y); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 68, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_y); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 82, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_z); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 68, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_z); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 82, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_4 = PyTuple_New(3); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 68, __pyx_L1_error)
+  __pyx_t_4 = PyTuple_New(3); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 82, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_GIVEREF(__pyx_t_1);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 0, __pyx_t_1)) __PYX_ERR(1, 68, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 0, __pyx_t_1)) __PYX_ERR(1, 82, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_2);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 1, __pyx_t_2)) __PYX_ERR(1, 68, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 1, __pyx_t_2)) __PYX_ERR(1, 82, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_3);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 2, __pyx_t_3)) __PYX_ERR(1, 68, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 2, __pyx_t_3)) __PYX_ERR(1, 82, __pyx_L1_error);
   __pyx_t_1 = 0;
   __pyx_t_2 = 0;
   __pyx_t_3 = 0;
-  __pyx_t_3 = __Pyx_PyString_Format(__pyx_kp_s_Geo3_x_3f_y_3f_z_3f, __pyx_t_4); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 68, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyString_Format(__pyx_kp_s_Geo3_x_3f_y_3f_z_3f, __pyx_t_4); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 82, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   __pyx_r = __pyx_t_3;
   __pyx_t_3 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":67
+  /* "hyo2/enc/lib/s57/s57.pyx":81
  *            set_geo3_z(deref(self._p), value)
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -6909,8 +7003,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4Geo3_6__setstate_cython__(C
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":72
- * cdef class DSPM:
+/* "hyo2/enc/lib/s57/s57.pyx":89
+ *     cdef clone(self, _DSPM* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _DSPM())
@@ -6944,7 +7038,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_1__cinit__(PyObject *__pyx_v
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":73
+  /* "hyo2/enc/lib/s57/s57.pyx":90
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _DSPM())             # <<<<<<<<<<<<<<
@@ -6953,8 +7047,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM___cinit__(struct __pyx_obj_4
  */
   __pyx_v_self->_p.reset(new hyo::DSPM());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":72
- * cdef class DSPM:
+  /* "hyo2/enc/lib/s57/s57.pyx":89
+ *     cdef clone(self, _DSPM* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _DSPM())
@@ -6966,7 +7060,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM___cinit__(struct __pyx_obj_4
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":75
+/* "hyo2/enc/lib/s57/s57.pyx":92
  *         self._p.reset(new _DSPM())
  * 
  *     cdef clone(self, _DSPM* ptr):             # <<<<<<<<<<<<<<
@@ -6979,7 +7073,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4DSPM_clone(struct __pyx_obj_
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":76
+  /* "hyo2/enc/lib/s57/s57.pyx":93
  * 
  *     cdef clone(self, _DSPM* ptr):
  *         self._p.reset(new _DSPM(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -6988,7 +7082,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4DSPM_clone(struct __pyx_obj_
  */
   __pyx_v_self->_p.reset(new hyo::DSPM((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":75
+  /* "hyo2/enc/lib/s57/s57.pyx":92
  *         self._p.reset(new _DSPM())
  * 
  *     cdef clone(self, _DSPM* ptr):             # <<<<<<<<<<<<<<
@@ -7003,7 +7097,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4DSPM_clone(struct __pyx_obj_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":78
+/* "hyo2/enc/lib/s57/s57.pyx":95
  *         self._p.reset(new _DSPM(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -7060,7 +7154,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_2validate(struct __pyx
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":79
+  /* "hyo2/enc/lib/s57/s57.pyx":96
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -7071,10 +7165,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_2validate(struct __pyx
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 79, __pyx_L1_error)
+    __PYX_ERR(1, 96, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":78
+  /* "hyo2/enc/lib/s57/s57.pyx":95
  *         self._p.reset(new _DSPM(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -7094,7 +7188,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_2validate(struct __pyx
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":82
+/* "hyo2/enc/lib/s57/s57.pyx":99
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7126,7 +7220,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_8is_valid___get__(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":83
+  /* "hyo2/enc/lib/s57/s57.pyx":100
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -7134,13 +7228,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_8is_valid___get__(stru
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 83, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 100, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":82
+  /* "hyo2/enc/lib/s57/s57.pyx":99
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7159,7 +7253,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_8is_valid___get__(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":84
+/* "hyo2/enc/lib/s57/s57.pyx":101
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -7180,7 +7274,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_8is_valid_3__set__(PyObject 
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 84, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 101, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7198,7 +7292,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_8is_valid_3__set__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":85
+  /* "hyo2/enc/lib/s57/s57.pyx":102
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -7207,7 +7301,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_8is_valid_2__set__(struct __
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":84
+  /* "hyo2/enc/lib/s57/s57.pyx":101
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -7220,7 +7314,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_8is_valid_2__set__(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":88
+/* "hyo2/enc/lib/s57/s57.pyx":105
  * 
  *     property rcnm:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7252,7 +7346,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcnm___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":89
+  /* "hyo2/enc/lib/s57/s57.pyx":106
  *     property rcnm:
  *         def __get__(self):
  *             return deref(self._p).rcnm             # <<<<<<<<<<<<<<
@@ -7260,13 +7354,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcnm___get__(struct _
  *             deref(self._p).rcnm = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).rcnm); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 89, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).rcnm); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 106, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":88
+  /* "hyo2/enc/lib/s57/s57.pyx":105
  * 
  *     property rcnm:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7285,7 +7379,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcnm___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":90
+/* "hyo2/enc/lib/s57/s57.pyx":107
  *         def __get__(self):
  *             return deref(self._p).rcnm
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -7306,7 +7400,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcnm_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 90, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 107, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7324,7 +7418,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcnm_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcnm_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint8_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":91
+  /* "hyo2/enc/lib/s57/s57.pyx":108
  *             return deref(self._p).rcnm
  *         def __set__(self, uint8_t value):
  *             deref(self._p).rcnm = value             # <<<<<<<<<<<<<<
@@ -7333,7 +7427,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcnm_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).rcnm = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":90
+  /* "hyo2/enc/lib/s57/s57.pyx":107
  *         def __get__(self):
  *             return deref(self._p).rcnm
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -7346,7 +7440,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcnm_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":94
+/* "hyo2/enc/lib/s57/s57.pyx":111
  * 
  *     property rcid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7378,7 +7472,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcid___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":95
+  /* "hyo2/enc/lib/s57/s57.pyx":112
  *     property rcid:
  *         def __get__(self):
  *             return deref(self._p).rcid             # <<<<<<<<<<<<<<
@@ -7386,13 +7480,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcid___get__(struct _
  *             deref(self._p).rcid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint32_t((*__pyx_v_self->_p).rcid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 95, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint32_t((*__pyx_v_self->_p).rcid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 112, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":94
+  /* "hyo2/enc/lib/s57/s57.pyx":111
  * 
  *     property rcid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7411,7 +7505,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcid___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":96
+/* "hyo2/enc/lib/s57/s57.pyx":113
  *         def __get__(self):
  *             return deref(self._p).rcid
  *         def __set__(self, uint32_t value):             # <<<<<<<<<<<<<<
@@ -7432,7 +7526,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcid_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint32_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint32_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 96, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint32_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint32_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 113, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7450,7 +7544,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcid_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint32_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":97
+  /* "hyo2/enc/lib/s57/s57.pyx":114
  *             return deref(self._p).rcid
  *         def __set__(self, uint32_t value):
  *             deref(self._p).rcid = value             # <<<<<<<<<<<<<<
@@ -7459,7 +7553,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcid_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).rcid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":96
+  /* "hyo2/enc/lib/s57/s57.pyx":113
  *         def __get__(self):
  *             return deref(self._p).rcid
  *         def __set__(self, uint32_t value):             # <<<<<<<<<<<<<<
@@ -7472,7 +7566,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4rcid_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":100
+/* "hyo2/enc/lib/s57/s57.pyx":117
  * 
  *     property hdat:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7504,7 +7598,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4hdat___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":101
+  /* "hyo2/enc/lib/s57/s57.pyx":118
  *     property hdat:
  *         def __get__(self):
  *             return deref(self._p).hdat             # <<<<<<<<<<<<<<
@@ -7512,13 +7606,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4hdat___get__(struct _
  *             deref(self._p).hdat = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).hdat); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 101, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).hdat); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 118, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":100
+  /* "hyo2/enc/lib/s57/s57.pyx":117
  * 
  *     property hdat:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7537,7 +7631,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4hdat___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":102
+/* "hyo2/enc/lib/s57/s57.pyx":119
  *         def __get__(self):
  *             return deref(self._p).hdat
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -7558,7 +7652,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4hdat_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 102, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 119, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7576,7 +7670,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4hdat_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4hdat_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint8_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":103
+  /* "hyo2/enc/lib/s57/s57.pyx":120
  *             return deref(self._p).hdat
  *         def __set__(self, uint8_t value):
  *             deref(self._p).hdat = value             # <<<<<<<<<<<<<<
@@ -7585,7 +7679,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4hdat_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).hdat = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":102
+  /* "hyo2/enc/lib/s57/s57.pyx":119
  *         def __get__(self):
  *             return deref(self._p).hdat
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -7598,7 +7692,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4hdat_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":106
+/* "hyo2/enc/lib/s57/s57.pyx":123
  * 
  *     property vdat:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7630,7 +7724,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4vdat___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":107
+  /* "hyo2/enc/lib/s57/s57.pyx":124
  *     property vdat:
  *         def __get__(self):
  *             return deref(self._p).vdat             # <<<<<<<<<<<<<<
@@ -7638,13 +7732,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4vdat___get__(struct _
  *             deref(self._p).vdat = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).vdat); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 107, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).vdat); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 124, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":106
+  /* "hyo2/enc/lib/s57/s57.pyx":123
  * 
  *     property vdat:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7663,7 +7757,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4vdat___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":108
+/* "hyo2/enc/lib/s57/s57.pyx":125
  *         def __get__(self):
  *             return deref(self._p).vdat
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -7684,7 +7778,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4vdat_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 108, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 125, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7702,7 +7796,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4vdat_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4vdat_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint8_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":109
+  /* "hyo2/enc/lib/s57/s57.pyx":126
  *             return deref(self._p).vdat
  *         def __set__(self, uint8_t value):
  *             deref(self._p).vdat = value             # <<<<<<<<<<<<<<
@@ -7711,7 +7805,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4vdat_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).vdat = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":108
+  /* "hyo2/enc/lib/s57/s57.pyx":125
  *         def __get__(self):
  *             return deref(self._p).vdat
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -7724,7 +7818,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4vdat_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":112
+/* "hyo2/enc/lib/s57/s57.pyx":129
  * 
  *     property sdat:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7756,7 +7850,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4sdat___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":113
+  /* "hyo2/enc/lib/s57/s57.pyx":130
  *     property sdat:
  *         def __get__(self):
  *             return deref(self._p).sdat             # <<<<<<<<<<<<<<
@@ -7764,13 +7858,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4sdat___get__(struct _
  *             deref(self._p).sdat = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).sdat); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 113, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).sdat); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 130, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":112
+  /* "hyo2/enc/lib/s57/s57.pyx":129
  * 
  *     property sdat:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7789,7 +7883,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4sdat___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":114
+/* "hyo2/enc/lib/s57/s57.pyx":131
  *         def __get__(self):
  *             return deref(self._p).sdat
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -7810,7 +7904,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4sdat_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 114, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 131, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7828,7 +7922,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4sdat_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4sdat_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint8_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":115
+  /* "hyo2/enc/lib/s57/s57.pyx":132
  *             return deref(self._p).sdat
  *         def __set__(self, uint8_t value):
  *             deref(self._p).sdat = value             # <<<<<<<<<<<<<<
@@ -7837,7 +7931,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4sdat_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).sdat = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":114
+  /* "hyo2/enc/lib/s57/s57.pyx":131
  *         def __get__(self):
  *             return deref(self._p).sdat
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -7850,7 +7944,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4sdat_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":118
+/* "hyo2/enc/lib/s57/s57.pyx":135
  * 
  *     property cscl:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7882,7 +7976,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4cscl___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":119
+  /* "hyo2/enc/lib/s57/s57.pyx":136
  *     property cscl:
  *         def __get__(self):
  *             return deref(self._p).cscl             # <<<<<<<<<<<<<<
@@ -7890,13 +7984,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4cscl___get__(struct _
  *             deref(self._p).cscl = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint32_t((*__pyx_v_self->_p).cscl); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 119, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint32_t((*__pyx_v_self->_p).cscl); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 136, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":118
+  /* "hyo2/enc/lib/s57/s57.pyx":135
  * 
  *     property cscl:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -7915,7 +8009,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4cscl___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":120
+/* "hyo2/enc/lib/s57/s57.pyx":137
  *         def __get__(self):
  *             return deref(self._p).cscl
  *         def __set__(self, uint32_t value):             # <<<<<<<<<<<<<<
@@ -7936,7 +8030,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4cscl_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint32_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint32_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 120, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint32_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint32_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 137, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7954,7 +8048,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4cscl_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4cscl_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint32_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":121
+  /* "hyo2/enc/lib/s57/s57.pyx":138
  *             return deref(self._p).cscl
  *         def __set__(self, uint32_t value):
  *             deref(self._p).cscl = value             # <<<<<<<<<<<<<<
@@ -7963,7 +8057,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4cscl_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).cscl = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":120
+  /* "hyo2/enc/lib/s57/s57.pyx":137
  *         def __get__(self):
  *             return deref(self._p).cscl
  *         def __set__(self, uint32_t value):             # <<<<<<<<<<<<<<
@@ -7976,7 +8070,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4cscl_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":124
+/* "hyo2/enc/lib/s57/s57.pyx":141
  * 
  *     property duni:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8008,7 +8102,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4duni___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":125
+  /* "hyo2/enc/lib/s57/s57.pyx":142
  *     property duni:
  *         def __get__(self):
  *             return deref(self._p).duni             # <<<<<<<<<<<<<<
@@ -8016,13 +8110,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4duni___get__(struct _
  *             deref(self._p).duni = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).duni); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 125, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).duni); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 142, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":124
+  /* "hyo2/enc/lib/s57/s57.pyx":141
  * 
  *     property duni:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8041,7 +8135,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4duni___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":126
+/* "hyo2/enc/lib/s57/s57.pyx":143
  *         def __get__(self):
  *             return deref(self._p).duni
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -8062,7 +8156,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4duni_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 126, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 143, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8080,7 +8174,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4duni_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4duni_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint8_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":127
+  /* "hyo2/enc/lib/s57/s57.pyx":144
  *             return deref(self._p).duni
  *         def __set__(self, uint8_t value):
  *             deref(self._p).duni = value             # <<<<<<<<<<<<<<
@@ -8089,7 +8183,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4duni_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).duni = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":126
+  /* "hyo2/enc/lib/s57/s57.pyx":143
  *         def __get__(self):
  *             return deref(self._p).duni
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -8102,7 +8196,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4duni_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":130
+/* "hyo2/enc/lib/s57/s57.pyx":147
  * 
  *     property huni:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8134,7 +8228,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4huni___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":131
+  /* "hyo2/enc/lib/s57/s57.pyx":148
  *     property huni:
  *         def __get__(self):
  *             return deref(self._p).huni             # <<<<<<<<<<<<<<
@@ -8142,13 +8236,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4huni___get__(struct _
  *             deref(self._p).huni = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).huni); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 131, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).huni); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 148, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":130
+  /* "hyo2/enc/lib/s57/s57.pyx":147
  * 
  *     property huni:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8167,7 +8261,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4huni___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":132
+/* "hyo2/enc/lib/s57/s57.pyx":149
  *         def __get__(self):
  *             return deref(self._p).huni
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -8188,7 +8282,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4huni_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 132, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 149, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8206,7 +8300,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4huni_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4huni_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint8_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":133
+  /* "hyo2/enc/lib/s57/s57.pyx":150
  *             return deref(self._p).huni
  *         def __set__(self, uint8_t value):
  *             deref(self._p).huni = value             # <<<<<<<<<<<<<<
@@ -8215,7 +8309,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4huni_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).huni = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":132
+  /* "hyo2/enc/lib/s57/s57.pyx":149
  *         def __get__(self):
  *             return deref(self._p).huni
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -8228,7 +8322,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4huni_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":136
+/* "hyo2/enc/lib/s57/s57.pyx":153
  * 
  *     property puni:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8260,7 +8354,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4puni___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":137
+  /* "hyo2/enc/lib/s57/s57.pyx":154
  *     property puni:
  *         def __get__(self):
  *             return deref(self._p).puni             # <<<<<<<<<<<<<<
@@ -8268,13 +8362,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4puni___get__(struct _
  *             deref(self._p).puni = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).puni); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 137, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).puni); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 154, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":136
+  /* "hyo2/enc/lib/s57/s57.pyx":153
  * 
  *     property puni:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8293,7 +8387,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4puni___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":138
+/* "hyo2/enc/lib/s57/s57.pyx":155
  *         def __get__(self):
  *             return deref(self._p).puni
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -8314,7 +8408,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4puni_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 138, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 155, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8332,7 +8426,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4puni_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4puni_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint8_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":139
+  /* "hyo2/enc/lib/s57/s57.pyx":156
  *             return deref(self._p).puni
  *         def __set__(self, uint8_t value):
  *             deref(self._p).puni = value             # <<<<<<<<<<<<<<
@@ -8341,7 +8435,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4puni_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).puni = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":138
+  /* "hyo2/enc/lib/s57/s57.pyx":155
  *         def __get__(self):
  *             return deref(self._p).puni
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -8354,7 +8448,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4puni_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":142
+/* "hyo2/enc/lib/s57/s57.pyx":159
  * 
  *     property coun:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8386,7 +8480,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4coun___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":143
+  /* "hyo2/enc/lib/s57/s57.pyx":160
  *     property coun:
  *         def __get__(self):
  *             return deref(self._p).coun             # <<<<<<<<<<<<<<
@@ -8394,13 +8488,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4coun___get__(struct _
  *             deref(self._p).coun = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).coun); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 143, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint8_t((*__pyx_v_self->_p).coun); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 160, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":142
+  /* "hyo2/enc/lib/s57/s57.pyx":159
  * 
  *     property coun:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8419,7 +8513,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4coun___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":144
+/* "hyo2/enc/lib/s57/s57.pyx":161
  *         def __get__(self):
  *             return deref(self._p).coun
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -8440,7 +8534,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4coun_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 144, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint8_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint8_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 161, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8458,7 +8552,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4coun_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4coun_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint8_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":145
+  /* "hyo2/enc/lib/s57/s57.pyx":162
  *             return deref(self._p).coun
  *         def __set__(self, uint8_t value):
  *             deref(self._p).coun = value             # <<<<<<<<<<<<<<
@@ -8467,7 +8561,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4coun_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).coun = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":144
+  /* "hyo2/enc/lib/s57/s57.pyx":161
  *         def __get__(self):
  *             return deref(self._p).coun
  *         def __set__(self, uint8_t value):             # <<<<<<<<<<<<<<
@@ -8480,7 +8574,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4coun_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":148
+/* "hyo2/enc/lib/s57/s57.pyx":165
  * 
  *     property comf:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8512,7 +8606,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comf___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":149
+  /* "hyo2/enc/lib/s57/s57.pyx":166
  *     property comf:
  *         def __get__(self):
  *             return deref(self._p).comf             # <<<<<<<<<<<<<<
@@ -8520,13 +8614,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comf___get__(struct _
  *             deref(self._p).comf = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint32_t((*__pyx_v_self->_p).comf); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 149, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint32_t((*__pyx_v_self->_p).comf); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 166, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":148
+  /* "hyo2/enc/lib/s57/s57.pyx":165
  * 
  *     property comf:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8545,7 +8639,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comf___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":150
+/* "hyo2/enc/lib/s57/s57.pyx":167
  *         def __get__(self):
  *             return deref(self._p).comf
  *         def __set__(self, uint32_t value):             # <<<<<<<<<<<<<<
@@ -8566,7 +8660,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comf_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint32_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint32_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 150, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint32_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint32_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 167, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8584,7 +8678,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comf_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comf_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint32_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":151
+  /* "hyo2/enc/lib/s57/s57.pyx":168
  *             return deref(self._p).comf
  *         def __set__(self, uint32_t value):
  *             deref(self._p).comf = value             # <<<<<<<<<<<<<<
@@ -8593,7 +8687,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comf_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).comf = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":150
+  /* "hyo2/enc/lib/s57/s57.pyx":167
  *         def __get__(self):
  *             return deref(self._p).comf
  *         def __set__(self, uint32_t value):             # <<<<<<<<<<<<<<
@@ -8606,7 +8700,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comf_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":154
+/* "hyo2/enc/lib/s57/s57.pyx":171
  * 
  *     property somf:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8638,7 +8732,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4somf___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":155
+  /* "hyo2/enc/lib/s57/s57.pyx":172
  *     property somf:
  *         def __get__(self):
  *             return deref(self._p).somf             # <<<<<<<<<<<<<<
@@ -8646,13 +8740,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4somf___get__(struct _
  *             deref(self._p).somf = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_uint32_t((*__pyx_v_self->_p).somf); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 155, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_uint32_t((*__pyx_v_self->_p).somf); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 172, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":154
+  /* "hyo2/enc/lib/s57/s57.pyx":171
  * 
  *     property somf:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8671,7 +8765,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4somf___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":156
+/* "hyo2/enc/lib/s57/s57.pyx":173
  *         def __get__(self):
  *             return deref(self._p).somf
  *         def __set__(self, uint32_t value):             # <<<<<<<<<<<<<<
@@ -8692,7 +8786,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4somf_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyInt_As_uint32_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint32_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 156, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyInt_As_uint32_t(__pyx_arg_value); if (unlikely((__pyx_v_value == ((uint32_t)-1)) && PyErr_Occurred())) __PYX_ERR(1, 173, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8710,7 +8804,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4somf_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4somf_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, uint32_t __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":157
+  /* "hyo2/enc/lib/s57/s57.pyx":174
  *             return deref(self._p).somf
  *         def __set__(self, uint32_t value):
  *             deref(self._p).somf = value             # <<<<<<<<<<<<<<
@@ -8719,7 +8813,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4somf_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).somf = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":156
+  /* "hyo2/enc/lib/s57/s57.pyx":173
  *         def __get__(self):
  *             return deref(self._p).somf
  *         def __set__(self, uint32_t value):             # <<<<<<<<<<<<<<
@@ -8732,7 +8826,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4somf_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":160
+/* "hyo2/enc/lib/s57/s57.pyx":177
  * 
  *     property comt:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8764,7 +8858,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comt___get__(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":161
+  /* "hyo2/enc/lib/s57/s57.pyx":178
  *     property comt:
  *         def __get__(self):
  *             return deref(self._p).comt             # <<<<<<<<<<<<<<
@@ -8772,13 +8866,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comt___get__(struct _
  *             deref(self._p).comt = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __pyx_convert_PyBytes_string_to_py_6libcpp_6string_std__in_string((*__pyx_v_self->_p).comt); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 161, __pyx_L1_error)
+  __pyx_t_1 = __pyx_convert_PyBytes_string_to_py_6libcpp_6string_std__in_string((*__pyx_v_self->_p).comt); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 178, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":160
+  /* "hyo2/enc/lib/s57/s57.pyx":177
  * 
  *     property comt:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -8797,7 +8891,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comt___get__(struct _
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":162
+/* "hyo2/enc/lib/s57/s57.pyx":179
  *         def __get__(self):
  *             return deref(self._p).comt
  *         def __set__(self, string value):             # <<<<<<<<<<<<<<
@@ -8818,7 +8912,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comt_3__set__(PyObject *__p
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_arg_value); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 162, __pyx_L3_error)
+    __pyx_v_value = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_arg_value); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 179, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8836,7 +8930,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comt_3__set__(PyObject *__p
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comt_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *__pyx_v_self, std::string __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":163
+  /* "hyo2/enc/lib/s57/s57.pyx":180
  *             return deref(self._p).comt
  *         def __set__(self, string value):
  *             deref(self._p).comt = value             # <<<<<<<<<<<<<<
@@ -8845,7 +8939,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comt_2__set__(struct __pyx_
  */
   (*__pyx_v_self->_p).comt = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":162
+  /* "hyo2/enc/lib/s57/s57.pyx":179
  *         def __get__(self):
  *             return deref(self._p).comt
  *         def __set__(self, string value):             # <<<<<<<<<<<<<<
@@ -8858,7 +8952,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4comt_2__set__(struct __pyx_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":165
+/* "hyo2/enc/lib/s57/s57.pyx":182
  *             deref(self._p).comt = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -8891,7 +8985,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4__str__(struct __pyx_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":166
+  /* "hyo2/enc/lib/s57/s57.pyx":183
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -8903,15 +8997,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_4__str__(struct __pyx_
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 166, __pyx_L1_error)
+    __PYX_ERR(1, 183, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 166, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 183, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":165
+  /* "hyo2/enc/lib/s57/s57.pyx":182
  *             deref(self._p).comt = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -9144,8 +9238,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_4DSPM_8__setstate_cython__(C
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":170
- * cdef class S57Record01:
+/* "hyo2/enc/lib/s57/s57.pyx":189
+ *     cdef clone(self, _S57Record01* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record01())
@@ -9179,7 +9273,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record01 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":171
+  /* "hyo2/enc/lib/s57/s57.pyx":190
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record01())             # <<<<<<<<<<<<<<
@@ -9188,8 +9282,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record01());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":170
- * cdef class S57Record01:
+  /* "hyo2/enc/lib/s57/s57.pyx":189
+ *     cdef clone(self, _S57Record01* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record01())
@@ -9201,7 +9295,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":173
+/* "hyo2/enc/lib/s57/s57.pyx":192
  *         self._p.reset(new _S57Record01())
  * 
  *     cdef clone(self, _S57Record01* ptr):             # <<<<<<<<<<<<<<
@@ -9214,7 +9308,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":174
+  /* "hyo2/enc/lib/s57/s57.pyx":193
  * 
  *     cdef clone(self, _S57Record01* ptr):
  *         self._p.reset(new _S57Record01(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -9223,7 +9317,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record01((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":173
+  /* "hyo2/enc/lib/s57/s57.pyx":192
  *         self._p.reset(new _S57Record01())
  * 
  *     cdef clone(self, _S57Record01* ptr):             # <<<<<<<<<<<<<<
@@ -9238,7 +9332,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":176
+/* "hyo2/enc/lib/s57/s57.pyx":195
  *         self._p.reset(new _S57Record01(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -9295,7 +9389,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":177
+  /* "hyo2/enc/lib/s57/s57.pyx":196
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -9306,10 +9400,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 177, __pyx_L1_error)
+    __PYX_ERR(1, 196, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":176
+  /* "hyo2/enc/lib/s57/s57.pyx":195
  *         self._p.reset(new _S57Record01(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -9329,7 +9423,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":180
+/* "hyo2/enc/lib/s57/s57.pyx":199
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9361,7 +9455,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":181
+  /* "hyo2/enc/lib/s57/s57.pyx":200
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -9369,13 +9463,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 181, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 200, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":180
+  /* "hyo2/enc/lib/s57/s57.pyx":199
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9394,7 +9488,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":182
+/* "hyo2/enc/lib/s57/s57.pyx":201
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -9415,7 +9509,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 182, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 201, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -9433,7 +9527,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record01 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":183
+  /* "hyo2/enc/lib/s57/s57.pyx":202
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -9442,7 +9536,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":182
+  /* "hyo2/enc/lib/s57/s57.pyx":201
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -9455,7 +9549,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":185
+/* "hyo2/enc/lib/s57/s57.pyx":204
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -9488,7 +9582,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":186
+  /* "hyo2/enc/lib/s57/s57.pyx":205
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -9500,15 +9594,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 186, __pyx_L1_error)
+    __PYX_ERR(1, 205, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 186, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 205, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":185
+  /* "hyo2/enc/lib/s57/s57.pyx":204
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -9741,8 +9835,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":190
- * cdef class S57Record02:
+/* "hyo2/enc/lib/s57/s57.pyx":211
+ *     cdef clone(self, _S57Record02* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record02())
@@ -9776,7 +9870,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record02 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":191
+  /* "hyo2/enc/lib/s57/s57.pyx":212
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record02())             # <<<<<<<<<<<<<<
@@ -9785,8 +9879,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record02());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":190
- * cdef class S57Record02:
+  /* "hyo2/enc/lib/s57/s57.pyx":211
+ *     cdef clone(self, _S57Record02* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record02())
@@ -9798,7 +9892,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":193
+/* "hyo2/enc/lib/s57/s57.pyx":214
  *         self._p.reset(new _S57Record02())
  * 
  *     cdef clone(self, _S57Record02* ptr):             # <<<<<<<<<<<<<<
@@ -9811,7 +9905,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":194
+  /* "hyo2/enc/lib/s57/s57.pyx":215
  * 
  *     cdef clone(self, _S57Record02* ptr):
  *         self._p.reset(new _S57Record02(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -9820,7 +9914,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record02((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":193
+  /* "hyo2/enc/lib/s57/s57.pyx":214
  *         self._p.reset(new _S57Record02())
  * 
  *     cdef clone(self, _S57Record02* ptr):             # <<<<<<<<<<<<<<
@@ -9835,7 +9929,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":196
+/* "hyo2/enc/lib/s57/s57.pyx":217
  *         self._p.reset(new _S57Record02(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -9892,7 +9986,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":197
+  /* "hyo2/enc/lib/s57/s57.pyx":218
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -9903,10 +9997,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 197, __pyx_L1_error)
+    __PYX_ERR(1, 218, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":196
+  /* "hyo2/enc/lib/s57/s57.pyx":217
  *         self._p.reset(new _S57Record02(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -9926,7 +10020,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":200
+/* "hyo2/enc/lib/s57/s57.pyx":221
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9958,7 +10052,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":201
+  /* "hyo2/enc/lib/s57/s57.pyx":222
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -9966,13 +10060,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 201, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 222, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":200
+  /* "hyo2/enc/lib/s57/s57.pyx":221
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -9991,7 +10085,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":202
+/* "hyo2/enc/lib/s57/s57.pyx":223
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -10012,7 +10106,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 202, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 223, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -10030,7 +10124,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record02 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":203
+  /* "hyo2/enc/lib/s57/s57.pyx":224
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -10039,7 +10133,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":202
+  /* "hyo2/enc/lib/s57/s57.pyx":223
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -10052,7 +10146,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":206
+/* "hyo2/enc/lib/s57/s57.pyx":227
  * 
  *     property dspm:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -10087,7 +10181,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_4dspm___get__(
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":207
+  /* "hyo2/enc/lib/s57/s57.pyx":228
  *     property dspm:
  *         def __get__(self):
  *             _dspm = deref(self._p).dspm             # <<<<<<<<<<<<<<
@@ -10097,175 +10191,175 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_4dspm___get__(
   __pyx_t_1 = (*__pyx_v_self->_p).dspm;
   __pyx_v__dspm = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":208
+  /* "hyo2/enc/lib/s57/s57.pyx":229
  *         def __get__(self):
  *             _dspm = deref(self._p).dspm
  *             new_dspm = DSPM()             # <<<<<<<<<<<<<<
  *             new_dspm.rcnm = _dspm.rcnm
  *             new_dspm.rcid = _dspm.rcid
  */
-  __pyx_t_2 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 208, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 229, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_v_new_dspm = ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *)__pyx_t_2);
   __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":209
+  /* "hyo2/enc/lib/s57/s57.pyx":230
  *             _dspm = deref(self._p).dspm
  *             new_dspm = DSPM()
  *             new_dspm.rcnm = _dspm.rcnm             # <<<<<<<<<<<<<<
  *             new_dspm.rcid = _dspm.rcid
  *             new_dspm.hdat = _dspm.hdat
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.rcnm); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 209, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.rcnm); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 230, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_rcnm, __pyx_t_2) < 0) __PYX_ERR(1, 209, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_rcnm, __pyx_t_2) < 0) __PYX_ERR(1, 230, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":210
+  /* "hyo2/enc/lib/s57/s57.pyx":231
  *             new_dspm = DSPM()
  *             new_dspm.rcnm = _dspm.rcnm
  *             new_dspm.rcid = _dspm.rcid             # <<<<<<<<<<<<<<
  *             new_dspm.hdat = _dspm.hdat
  *             new_dspm.vdat = _dspm.vdat
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint32_t(__pyx_v__dspm.rcid); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 210, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint32_t(__pyx_v__dspm.rcid); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 231, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_rcid, __pyx_t_2) < 0) __PYX_ERR(1, 210, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_rcid, __pyx_t_2) < 0) __PYX_ERR(1, 231, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":211
+  /* "hyo2/enc/lib/s57/s57.pyx":232
  *             new_dspm.rcnm = _dspm.rcnm
  *             new_dspm.rcid = _dspm.rcid
  *             new_dspm.hdat = _dspm.hdat             # <<<<<<<<<<<<<<
  *             new_dspm.vdat = _dspm.vdat
  *             new_dspm.sdat = _dspm.sdat
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.hdat); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 211, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.hdat); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 232, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_hdat, __pyx_t_2) < 0) __PYX_ERR(1, 211, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_hdat, __pyx_t_2) < 0) __PYX_ERR(1, 232, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":212
+  /* "hyo2/enc/lib/s57/s57.pyx":233
  *             new_dspm.rcid = _dspm.rcid
  *             new_dspm.hdat = _dspm.hdat
  *             new_dspm.vdat = _dspm.vdat             # <<<<<<<<<<<<<<
  *             new_dspm.sdat = _dspm.sdat
  *             new_dspm.cscl = _dspm.cscl
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.vdat); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 212, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.vdat); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 233, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_vdat, __pyx_t_2) < 0) __PYX_ERR(1, 212, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_vdat, __pyx_t_2) < 0) __PYX_ERR(1, 233, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":213
+  /* "hyo2/enc/lib/s57/s57.pyx":234
  *             new_dspm.hdat = _dspm.hdat
  *             new_dspm.vdat = _dspm.vdat
  *             new_dspm.sdat = _dspm.sdat             # <<<<<<<<<<<<<<
  *             new_dspm.cscl = _dspm.cscl
  *             new_dspm.duni = _dspm.duni
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.sdat); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 213, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.sdat); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 234, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_sdat, __pyx_t_2) < 0) __PYX_ERR(1, 213, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_sdat, __pyx_t_2) < 0) __PYX_ERR(1, 234, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":214
+  /* "hyo2/enc/lib/s57/s57.pyx":235
  *             new_dspm.vdat = _dspm.vdat
  *             new_dspm.sdat = _dspm.sdat
  *             new_dspm.cscl = _dspm.cscl             # <<<<<<<<<<<<<<
  *             new_dspm.duni = _dspm.duni
  *             new_dspm.huni = _dspm.huni
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint32_t(__pyx_v__dspm.cscl); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 214, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint32_t(__pyx_v__dspm.cscl); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 235, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_cscl, __pyx_t_2) < 0) __PYX_ERR(1, 214, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_cscl, __pyx_t_2) < 0) __PYX_ERR(1, 235, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":215
+  /* "hyo2/enc/lib/s57/s57.pyx":236
  *             new_dspm.sdat = _dspm.sdat
  *             new_dspm.cscl = _dspm.cscl
  *             new_dspm.duni = _dspm.duni             # <<<<<<<<<<<<<<
  *             new_dspm.huni = _dspm.huni
  *             new_dspm.puni = _dspm.puni
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.duni); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 215, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.duni); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 236, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_duni, __pyx_t_2) < 0) __PYX_ERR(1, 215, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_duni, __pyx_t_2) < 0) __PYX_ERR(1, 236, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":216
+  /* "hyo2/enc/lib/s57/s57.pyx":237
  *             new_dspm.cscl = _dspm.cscl
  *             new_dspm.duni = _dspm.duni
  *             new_dspm.huni = _dspm.huni             # <<<<<<<<<<<<<<
  *             new_dspm.puni = _dspm.puni
  *             new_dspm.coun = _dspm.coun
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.huni); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 216, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.huni); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 237, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_huni, __pyx_t_2) < 0) __PYX_ERR(1, 216, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_huni, __pyx_t_2) < 0) __PYX_ERR(1, 237, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":217
+  /* "hyo2/enc/lib/s57/s57.pyx":238
  *             new_dspm.duni = _dspm.duni
  *             new_dspm.huni = _dspm.huni
  *             new_dspm.puni = _dspm.puni             # <<<<<<<<<<<<<<
  *             new_dspm.coun = _dspm.coun
  *             new_dspm.comf = _dspm.comf
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.puni); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 217, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.puni); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 238, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_puni, __pyx_t_2) < 0) __PYX_ERR(1, 217, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_puni, __pyx_t_2) < 0) __PYX_ERR(1, 238, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":218
+  /* "hyo2/enc/lib/s57/s57.pyx":239
  *             new_dspm.huni = _dspm.huni
  *             new_dspm.puni = _dspm.puni
  *             new_dspm.coun = _dspm.coun             # <<<<<<<<<<<<<<
  *             new_dspm.comf = _dspm.comf
  *             new_dspm.somf = _dspm.somf
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.coun); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 218, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_v__dspm.coun); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 239, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_coun, __pyx_t_2) < 0) __PYX_ERR(1, 218, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_coun, __pyx_t_2) < 0) __PYX_ERR(1, 239, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":219
+  /* "hyo2/enc/lib/s57/s57.pyx":240
  *             new_dspm.puni = _dspm.puni
  *             new_dspm.coun = _dspm.coun
  *             new_dspm.comf = _dspm.comf             # <<<<<<<<<<<<<<
  *             new_dspm.somf = _dspm.somf
  *             new_dspm.comt = _dspm.comt
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint32_t(__pyx_v__dspm.comf); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 219, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint32_t(__pyx_v__dspm.comf); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 240, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_comf, __pyx_t_2) < 0) __PYX_ERR(1, 219, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_comf, __pyx_t_2) < 0) __PYX_ERR(1, 240, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":220
+  /* "hyo2/enc/lib/s57/s57.pyx":241
  *             new_dspm.coun = _dspm.coun
  *             new_dspm.comf = _dspm.comf
  *             new_dspm.somf = _dspm.somf             # <<<<<<<<<<<<<<
  *             new_dspm.comt = _dspm.comt
  *             return new_dspm
  */
-  __pyx_t_2 = __Pyx_PyInt_From_uint32_t(__pyx_v__dspm.somf); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 220, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint32_t(__pyx_v__dspm.somf); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 241, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_somf, __pyx_t_2) < 0) __PYX_ERR(1, 220, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_somf, __pyx_t_2) < 0) __PYX_ERR(1, 241, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":221
+  /* "hyo2/enc/lib/s57/s57.pyx":242
  *             new_dspm.comf = _dspm.comf
  *             new_dspm.somf = _dspm.somf
  *             new_dspm.comt = _dspm.comt             # <<<<<<<<<<<<<<
  *             return new_dspm
  * 
  */
-  __pyx_t_2 = __pyx_convert_PyBytes_string_to_py_6libcpp_6string_std__in_string(__pyx_v__dspm.comt); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 221, __pyx_L1_error)
+  __pyx_t_2 = __pyx_convert_PyBytes_string_to_py_6libcpp_6string_std__in_string(__pyx_v__dspm.comt); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 242, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_comt, __pyx_t_2) < 0) __PYX_ERR(1, 221, __pyx_L1_error)
+  if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_new_dspm), __pyx_n_s_comt, __pyx_t_2) < 0) __PYX_ERR(1, 242, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":222
+  /* "hyo2/enc/lib/s57/s57.pyx":243
  *             new_dspm.somf = _dspm.somf
  *             new_dspm.comt = _dspm.comt
  *             return new_dspm             # <<<<<<<<<<<<<<
@@ -10277,7 +10371,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_4dspm___get__(
   __pyx_r = ((PyObject *)__pyx_v_new_dspm);
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":206
+  /* "hyo2/enc/lib/s57/s57.pyx":227
  * 
  *     property dspm:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -10297,7 +10391,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_4dspm___get__(
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":224
+/* "hyo2/enc/lib/s57/s57.pyx":245
  *             return new_dspm
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -10330,7 +10424,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":225
+  /* "hyo2/enc/lib/s57/s57.pyx":246
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -10342,15 +10436,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 225, __pyx_L1_error)
+    __PYX_ERR(1, 246, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 225, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 246, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":224
+  /* "hyo2/enc/lib/s57/s57.pyx":245
  *             return new_dspm
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -10583,8 +10677,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":229
- * cdef class S57Record03:
+/* "hyo2/enc/lib/s57/s57.pyx":252
+ *     cdef clone(self, _S57Record03* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record03())
@@ -10618,7 +10712,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record03 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":230
+  /* "hyo2/enc/lib/s57/s57.pyx":253
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record03())             # <<<<<<<<<<<<<<
@@ -10627,8 +10721,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record03());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":229
- * cdef class S57Record03:
+  /* "hyo2/enc/lib/s57/s57.pyx":252
+ *     cdef clone(self, _S57Record03* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record03())
@@ -10640,7 +10734,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":232
+/* "hyo2/enc/lib/s57/s57.pyx":255
  *         self._p.reset(new _S57Record03())
  * 
  *     cdef clone(self, _S57Record03* ptr):             # <<<<<<<<<<<<<<
@@ -10653,7 +10747,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":233
+  /* "hyo2/enc/lib/s57/s57.pyx":256
  * 
  *     cdef clone(self, _S57Record03* ptr):
  *         self._p.reset(new _S57Record03(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -10662,7 +10756,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record03((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":232
+  /* "hyo2/enc/lib/s57/s57.pyx":255
  *         self._p.reset(new _S57Record03())
  * 
  *     cdef clone(self, _S57Record03* ptr):             # <<<<<<<<<<<<<<
@@ -10677,7 +10771,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":235
+/* "hyo2/enc/lib/s57/s57.pyx":258
  *         self._p.reset(new _S57Record03(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -10734,7 +10828,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":236
+  /* "hyo2/enc/lib/s57/s57.pyx":259
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -10745,10 +10839,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 236, __pyx_L1_error)
+    __PYX_ERR(1, 259, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":235
+  /* "hyo2/enc/lib/s57/s57.pyx":258
  *         self._p.reset(new _S57Record03(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -10768,7 +10862,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":239
+/* "hyo2/enc/lib/s57/s57.pyx":262
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -10800,7 +10894,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":240
+  /* "hyo2/enc/lib/s57/s57.pyx":263
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -10808,13 +10902,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 240, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 263, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":239
+  /* "hyo2/enc/lib/s57/s57.pyx":262
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -10833,7 +10927,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":241
+/* "hyo2/enc/lib/s57/s57.pyx":264
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -10854,7 +10948,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 241, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 264, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -10872,7 +10966,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record03 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":242
+  /* "hyo2/enc/lib/s57/s57.pyx":265
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -10881,7 +10975,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":241
+  /* "hyo2/enc/lib/s57/s57.pyx":264
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -10894,7 +10988,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":244
+/* "hyo2/enc/lib/s57/s57.pyx":267
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -10927,7 +11021,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":245
+  /* "hyo2/enc/lib/s57/s57.pyx":268
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -10939,15 +11033,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 245, __pyx_L1_error)
+    __PYX_ERR(1, 268, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 245, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 268, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":244
+  /* "hyo2/enc/lib/s57/s57.pyx":267
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -11180,8 +11274,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":249
- * cdef class S57Record04:
+/* "hyo2/enc/lib/s57/s57.pyx":274
+ *     cdef clone(self, _S57Record04* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record04())
@@ -11215,7 +11309,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record04 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":250
+  /* "hyo2/enc/lib/s57/s57.pyx":275
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record04())             # <<<<<<<<<<<<<<
@@ -11224,8 +11318,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record04());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":249
- * cdef class S57Record04:
+  /* "hyo2/enc/lib/s57/s57.pyx":274
+ *     cdef clone(self, _S57Record04* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record04())
@@ -11237,7 +11331,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":252
+/* "hyo2/enc/lib/s57/s57.pyx":277
  *         self._p.reset(new _S57Record04())
  * 
  *     cdef clone(self, _S57Record04* ptr):             # <<<<<<<<<<<<<<
@@ -11250,7 +11344,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":253
+  /* "hyo2/enc/lib/s57/s57.pyx":278
  * 
  *     cdef clone(self, _S57Record04* ptr):
  *         self._p.reset(new _S57Record04(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -11259,7 +11353,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record04((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":252
+  /* "hyo2/enc/lib/s57/s57.pyx":277
  *         self._p.reset(new _S57Record04())
  * 
  *     cdef clone(self, _S57Record04* ptr):             # <<<<<<<<<<<<<<
@@ -11274,7 +11368,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":255
+/* "hyo2/enc/lib/s57/s57.pyx":280
  *         self._p.reset(new _S57Record04(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -11331,7 +11425,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":256
+  /* "hyo2/enc/lib/s57/s57.pyx":281
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -11342,10 +11436,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 256, __pyx_L1_error)
+    __PYX_ERR(1, 281, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":255
+  /* "hyo2/enc/lib/s57/s57.pyx":280
  *         self._p.reset(new _S57Record04(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -11365,7 +11459,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":259
+/* "hyo2/enc/lib/s57/s57.pyx":284
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -11397,7 +11491,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":260
+  /* "hyo2/enc/lib/s57/s57.pyx":285
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -11405,13 +11499,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 260, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 285, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":259
+  /* "hyo2/enc/lib/s57/s57.pyx":284
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -11430,7 +11524,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":261
+/* "hyo2/enc/lib/s57/s57.pyx":286
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -11451,7 +11545,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 261, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 286, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -11469,7 +11563,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record04 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":262
+  /* "hyo2/enc/lib/s57/s57.pyx":287
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -11478,7 +11572,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":261
+  /* "hyo2/enc/lib/s57/s57.pyx":286
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -11491,7 +11585,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":264
+/* "hyo2/enc/lib/s57/s57.pyx":289
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -11524,7 +11618,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":265
+  /* "hyo2/enc/lib/s57/s57.pyx":290
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -11536,15 +11630,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 265, __pyx_L1_error)
+    __PYX_ERR(1, 290, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 265, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 290, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":264
+  /* "hyo2/enc/lib/s57/s57.pyx":289
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -11777,8 +11871,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":269
- * cdef class S57Record05:
+/* "hyo2/enc/lib/s57/s57.pyx":297
+ * 
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record05())
@@ -11812,7 +11906,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record05 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":270
+  /* "hyo2/enc/lib/s57/s57.pyx":298
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record05())             # <<<<<<<<<<<<<<
@@ -11821,8 +11915,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record05());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":269
- * cdef class S57Record05:
+  /* "hyo2/enc/lib/s57/s57.pyx":297
+ * 
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record05())
@@ -11834,7 +11928,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":272
+/* "hyo2/enc/lib/s57/s57.pyx":300
  *         self._p.reset(new _S57Record05())
  * 
  *     cdef clone(self, _S57Record05* ptr):             # <<<<<<<<<<<<<<
@@ -11847,7 +11941,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":273
+  /* "hyo2/enc/lib/s57/s57.pyx":301
  * 
  *     cdef clone(self, _S57Record05* ptr):
  *         self._p.reset(new _S57Record05(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -11856,7 +11950,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record05((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":272
+  /* "hyo2/enc/lib/s57/s57.pyx":300
  *         self._p.reset(new _S57Record05())
  * 
  *     cdef clone(self, _S57Record05* ptr):             # <<<<<<<<<<<<<<
@@ -11871,7 +11965,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":275
+/* "hyo2/enc/lib/s57/s57.pyx":303
  *         self._p.reset(new _S57Record05(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -11928,7 +12022,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":276
+  /* "hyo2/enc/lib/s57/s57.pyx":304
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -11939,10 +12033,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 276, __pyx_L1_error)
+    __PYX_ERR(1, 304, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":275
+  /* "hyo2/enc/lib/s57/s57.pyx":303
  *         self._p.reset(new _S57Record05(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -11962,7 +12056,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":279
+/* "hyo2/enc/lib/s57/s57.pyx":307
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -11994,7 +12088,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":280
+  /* "hyo2/enc/lib/s57/s57.pyx":308
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -12002,13 +12096,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 280, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 308, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":279
+  /* "hyo2/enc/lib/s57/s57.pyx":307
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -12027,7 +12121,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":281
+/* "hyo2/enc/lib/s57/s57.pyx":309
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -12048,7 +12142,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 281, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 309, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -12066,7 +12160,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record05 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":282
+  /* "hyo2/enc/lib/s57/s57.pyx":310
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -12075,7 +12169,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":281
+  /* "hyo2/enc/lib/s57/s57.pyx":309
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -12088,7 +12182,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":284
+/* "hyo2/enc/lib/s57/s57.pyx":312
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -12121,7 +12215,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":285
+  /* "hyo2/enc/lib/s57/s57.pyx":313
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -12133,15 +12227,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 285, __pyx_L1_error)
+    __PYX_ERR(1, 313, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 285, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 313, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":284
+  /* "hyo2/enc/lib/s57/s57.pyx":312
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -12374,8 +12468,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":289
- * cdef class S57Record06:
+/* "hyo2/enc/lib/s57/s57.pyx":319
+ *     cdef clone(self, _S57Record06* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record06())
@@ -12409,7 +12503,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record06 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":290
+  /* "hyo2/enc/lib/s57/s57.pyx":320
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record06())             # <<<<<<<<<<<<<<
@@ -12418,8 +12512,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record06());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":289
- * cdef class S57Record06:
+  /* "hyo2/enc/lib/s57/s57.pyx":319
+ *     cdef clone(self, _S57Record06* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record06())
@@ -12431,7 +12525,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":292
+/* "hyo2/enc/lib/s57/s57.pyx":322
  *         self._p.reset(new _S57Record06())
  * 
  *     cdef clone(self, _S57Record06* ptr):             # <<<<<<<<<<<<<<
@@ -12444,7 +12538,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":293
+  /* "hyo2/enc/lib/s57/s57.pyx":323
  * 
  *     cdef clone(self, _S57Record06* ptr):
  *         self._p.reset(new _S57Record06(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -12453,7 +12547,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record06((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":292
+  /* "hyo2/enc/lib/s57/s57.pyx":322
  *         self._p.reset(new _S57Record06())
  * 
  *     cdef clone(self, _S57Record06* ptr):             # <<<<<<<<<<<<<<
@@ -12468,7 +12562,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":295
+/* "hyo2/enc/lib/s57/s57.pyx":325
  *         self._p.reset(new _S57Record06(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -12525,7 +12619,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":296
+  /* "hyo2/enc/lib/s57/s57.pyx":326
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -12536,10 +12630,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 296, __pyx_L1_error)
+    __PYX_ERR(1, 326, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":295
+  /* "hyo2/enc/lib/s57/s57.pyx":325
  *         self._p.reset(new _S57Record06(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -12559,7 +12653,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":299
+/* "hyo2/enc/lib/s57/s57.pyx":329
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -12591,7 +12685,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":300
+  /* "hyo2/enc/lib/s57/s57.pyx":330
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -12599,13 +12693,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 300, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 330, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":299
+  /* "hyo2/enc/lib/s57/s57.pyx":329
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -12624,7 +12718,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":301
+/* "hyo2/enc/lib/s57/s57.pyx":331
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -12645,7 +12739,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 301, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 331, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -12663,7 +12757,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record06 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":302
+  /* "hyo2/enc/lib/s57/s57.pyx":332
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -12672,7 +12766,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":301
+  /* "hyo2/enc/lib/s57/s57.pyx":331
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -12685,7 +12779,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":304
+/* "hyo2/enc/lib/s57/s57.pyx":334
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -12718,7 +12812,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":305
+  /* "hyo2/enc/lib/s57/s57.pyx":335
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -12730,15 +12824,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 305, __pyx_L1_error)
+    __PYX_ERR(1, 335, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 305, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 335, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":304
+  /* "hyo2/enc/lib/s57/s57.pyx":334
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -12971,8 +13065,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":309
- * cdef class S57Record07:
+/* "hyo2/enc/lib/s57/s57.pyx":341
+ *     cdef clone(self, _S57Record07* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record07())
@@ -13006,7 +13100,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record07 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":310
+  /* "hyo2/enc/lib/s57/s57.pyx":342
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record07())             # <<<<<<<<<<<<<<
@@ -13015,8 +13109,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record07());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":309
- * cdef class S57Record07:
+  /* "hyo2/enc/lib/s57/s57.pyx":341
+ *     cdef clone(self, _S57Record07* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record07())
@@ -13028,7 +13122,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":312
+/* "hyo2/enc/lib/s57/s57.pyx":344
  *         self._p.reset(new _S57Record07())
  * 
  *     cdef clone(self, _S57Record07* ptr):             # <<<<<<<<<<<<<<
@@ -13041,7 +13135,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":313
+  /* "hyo2/enc/lib/s57/s57.pyx":345
  * 
  *     cdef clone(self, _S57Record07* ptr):
  *         self._p.reset(new _S57Record07(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -13050,7 +13144,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record07((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":312
+  /* "hyo2/enc/lib/s57/s57.pyx":344
  *         self._p.reset(new _S57Record07())
  * 
  *     cdef clone(self, _S57Record07* ptr):             # <<<<<<<<<<<<<<
@@ -13065,7 +13159,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":315
+/* "hyo2/enc/lib/s57/s57.pyx":347
  *         self._p.reset(new _S57Record07(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -13122,7 +13216,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":316
+  /* "hyo2/enc/lib/s57/s57.pyx":348
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -13133,10 +13227,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 316, __pyx_L1_error)
+    __PYX_ERR(1, 348, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":315
+  /* "hyo2/enc/lib/s57/s57.pyx":347
  *         self._p.reset(new _S57Record07(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -13156,7 +13250,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":319
+/* "hyo2/enc/lib/s57/s57.pyx":351
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -13188,7 +13282,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":320
+  /* "hyo2/enc/lib/s57/s57.pyx":352
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -13196,13 +13290,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 320, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 352, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":319
+  /* "hyo2/enc/lib/s57/s57.pyx":351
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -13221,7 +13315,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":321
+/* "hyo2/enc/lib/s57/s57.pyx":353
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -13242,7 +13336,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 321, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 353, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -13260,7 +13354,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record07 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":322
+  /* "hyo2/enc/lib/s57/s57.pyx":354
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -13269,7 +13363,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":321
+  /* "hyo2/enc/lib/s57/s57.pyx":353
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -13282,7 +13376,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":324
+/* "hyo2/enc/lib/s57/s57.pyx":356
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -13315,7 +13409,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":325
+  /* "hyo2/enc/lib/s57/s57.pyx":357
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -13327,15 +13421,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 325, __pyx_L1_error)
+    __PYX_ERR(1, 357, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 325, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 357, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":324
+  /* "hyo2/enc/lib/s57/s57.pyx":356
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -13568,8 +13662,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":329
- * cdef class S57Record08:
+/* "hyo2/enc/lib/s57/s57.pyx":363
+ *     cdef clone(self, _S57Record08* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record08())
@@ -13603,7 +13697,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record08 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":330
+  /* "hyo2/enc/lib/s57/s57.pyx":364
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record08())             # <<<<<<<<<<<<<<
@@ -13612,8 +13706,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record08());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":329
- * cdef class S57Record08:
+  /* "hyo2/enc/lib/s57/s57.pyx":363
+ *     cdef clone(self, _S57Record08* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record08())
@@ -13625,7 +13719,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":332
+/* "hyo2/enc/lib/s57/s57.pyx":366
  *         self._p.reset(new _S57Record08())
  * 
  *     cdef clone(self, _S57Record08* ptr):             # <<<<<<<<<<<<<<
@@ -13638,7 +13732,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":333
+  /* "hyo2/enc/lib/s57/s57.pyx":367
  * 
  *     cdef clone(self, _S57Record08* ptr):
  *         self._p.reset(new _S57Record08(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -13647,7 +13741,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record08((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":332
+  /* "hyo2/enc/lib/s57/s57.pyx":366
  *         self._p.reset(new _S57Record08())
  * 
  *     cdef clone(self, _S57Record08* ptr):             # <<<<<<<<<<<<<<
@@ -13662,7 +13756,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":335
+/* "hyo2/enc/lib/s57/s57.pyx":369
  *         self._p.reset(new _S57Record08(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -13719,7 +13813,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":336
+  /* "hyo2/enc/lib/s57/s57.pyx":370
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -13730,10 +13824,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 336, __pyx_L1_error)
+    __PYX_ERR(1, 370, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":335
+  /* "hyo2/enc/lib/s57/s57.pyx":369
  *         self._p.reset(new _S57Record08(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -13753,7 +13847,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":339
+/* "hyo2/enc/lib/s57/s57.pyx":373
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -13785,7 +13879,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":340
+  /* "hyo2/enc/lib/s57/s57.pyx":374
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -13793,13 +13887,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 340, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 374, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":339
+  /* "hyo2/enc/lib/s57/s57.pyx":373
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -13818,7 +13912,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":341
+/* "hyo2/enc/lib/s57/s57.pyx":375
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -13839,7 +13933,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 341, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 375, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -13857,7 +13951,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record08 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":342
+  /* "hyo2/enc/lib/s57/s57.pyx":376
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -13866,7 +13960,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":341
+  /* "hyo2/enc/lib/s57/s57.pyx":375
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -13879,7 +13973,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":344
+/* "hyo2/enc/lib/s57/s57.pyx":378
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -13912,7 +14006,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":345
+  /* "hyo2/enc/lib/s57/s57.pyx":379
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -13924,15 +14018,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 345, __pyx_L1_error)
+    __PYX_ERR(1, 379, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 345, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 379, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":344
+  /* "hyo2/enc/lib/s57/s57.pyx":378
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -14165,8 +14259,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":349
- * cdef class S57Record09:
+/* "hyo2/enc/lib/s57/s57.pyx":385
+ *     cdef clone(self, _S57Record09* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record09())
@@ -14200,7 +14294,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record09 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":350
+  /* "hyo2/enc/lib/s57/s57.pyx":386
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record09())             # <<<<<<<<<<<<<<
@@ -14209,8 +14303,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record09());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":349
- * cdef class S57Record09:
+  /* "hyo2/enc/lib/s57/s57.pyx":385
+ *     cdef clone(self, _S57Record09* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record09())
@@ -14222,7 +14316,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":352
+/* "hyo2/enc/lib/s57/s57.pyx":388
  *         self._p.reset(new _S57Record09())
  * 
  *     cdef clone(self, _S57Record09* ptr):             # <<<<<<<<<<<<<<
@@ -14235,7 +14329,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":353
+  /* "hyo2/enc/lib/s57/s57.pyx":389
  * 
  *     cdef clone(self, _S57Record09* ptr):
  *         self._p.reset(new _S57Record09(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -14244,7 +14338,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record09((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":352
+  /* "hyo2/enc/lib/s57/s57.pyx":388
  *         self._p.reset(new _S57Record09())
  * 
  *     cdef clone(self, _S57Record09* ptr):             # <<<<<<<<<<<<<<
@@ -14259,7 +14353,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":355
+/* "hyo2/enc/lib/s57/s57.pyx":391
  *         self._p.reset(new _S57Record09(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -14316,7 +14410,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":356
+  /* "hyo2/enc/lib/s57/s57.pyx":392
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -14327,10 +14421,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 356, __pyx_L1_error)
+    __PYX_ERR(1, 392, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":355
+  /* "hyo2/enc/lib/s57/s57.pyx":391
  *         self._p.reset(new _S57Record09(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -14350,7 +14444,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":359
+/* "hyo2/enc/lib/s57/s57.pyx":395
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -14382,7 +14476,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":360
+  /* "hyo2/enc/lib/s57/s57.pyx":396
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -14390,13 +14484,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 360, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 396, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":359
+  /* "hyo2/enc/lib/s57/s57.pyx":395
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -14415,7 +14509,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":361
+/* "hyo2/enc/lib/s57/s57.pyx":397
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -14436,7 +14530,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 361, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 397, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -14454,7 +14548,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record09 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":362
+  /* "hyo2/enc/lib/s57/s57.pyx":398
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -14463,7 +14557,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":361
+  /* "hyo2/enc/lib/s57/s57.pyx":397
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -14476,7 +14570,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":364
+/* "hyo2/enc/lib/s57/s57.pyx":400
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -14509,7 +14603,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":365
+  /* "hyo2/enc/lib/s57/s57.pyx":401
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -14521,15 +14615,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 365, __pyx_L1_error)
+    __PYX_ERR(1, 401, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 365, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 401, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":364
+  /* "hyo2/enc/lib/s57/s57.pyx":400
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -14762,9 +14856,9 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":368
+/* "hyo2/enc/lib/s57/s57.pyx":409
+ *     cdef string value
  * 
- * cdef class S57Attribute:
  *     def __init__(self):             # <<<<<<<<<<<<<<
  *         self.code = 65535
  *         self.acronym = bytes()
@@ -14804,8 +14898,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute___init__(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__init__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":369
- * cdef class S57Attribute:
+  /* "hyo2/enc/lib/s57/s57.pyx":410
+ * 
  *     def __init__(self):
  *         self.code = 65535             # <<<<<<<<<<<<<<
  *         self.acronym = bytes()
@@ -14813,48 +14907,48 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute___init__(struct __p
  */
   __pyx_v_self->code = 0xFFFF;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":370
+  /* "hyo2/enc/lib/s57/s57.pyx":411
  *     def __init__(self):
  *         self.code = 65535
  *         self.acronym = bytes()             # <<<<<<<<<<<<<<
  *         self.name = bytes()
  *         self.value = bytes()
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)(&PyBytes_Type))); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 370, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)(&PyBytes_Type))); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 411, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 370, __pyx_L1_error)
+  __pyx_t_2 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 411, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_v_self->acronym = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":371
+  /* "hyo2/enc/lib/s57/s57.pyx":412
  *         self.code = 65535
  *         self.acronym = bytes()
  *         self.name = bytes()             # <<<<<<<<<<<<<<
  *         self.value = bytes()
  * 
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)(&PyBytes_Type))); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 371, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)(&PyBytes_Type))); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 412, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 371, __pyx_L1_error)
+  __pyx_t_2 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 412, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_v_self->name = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":372
+  /* "hyo2/enc/lib/s57/s57.pyx":413
  *         self.acronym = bytes()
  *         self.name = bytes()
  *         self.value = bytes()             # <<<<<<<<<<<<<<
  * 
  *     property code:
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)(&PyBytes_Type))); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 372, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)(&PyBytes_Type))); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 413, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 372, __pyx_L1_error)
+  __pyx_t_2 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 413, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_v_self->value = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":368
+  /* "hyo2/enc/lib/s57/s57.pyx":409
+ *     cdef string value
  * 
- * cdef class S57Attribute:
  *     def __init__(self):             # <<<<<<<<<<<<<<
  *         self.code = 65535
  *         self.acronym = bytes()
@@ -14872,7 +14966,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute___init__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":375
+/* "hyo2/enc/lib/s57/s57.pyx":416
  * 
  *     property code:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -14904,7 +14998,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_4code___get__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":376
+  /* "hyo2/enc/lib/s57/s57.pyx":417
  *     property code:
  *         def __get__(self):
  *             return self.code             # <<<<<<<<<<<<<<
@@ -14912,13 +15006,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_4code___get__
  *     property acronym:
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyInt_From_unsigned_short(__pyx_v_self->code); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 376, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyInt_From_unsigned_short(__pyx_v_self->code); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 417, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":375
+  /* "hyo2/enc/lib/s57/s57.pyx":416
  * 
  *     property code:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -14937,7 +15031,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_4code___get__
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":379
+/* "hyo2/enc/lib/s57/s57.pyx":420
  * 
  *     property acronym:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -14969,7 +15063,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_7acronym___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":380
+  /* "hyo2/enc/lib/s57/s57.pyx":421
  *     property acronym:
  *         def __get__(self):
  *             return self.acronym.decode()             # <<<<<<<<<<<<<<
@@ -14977,13 +15071,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_7acronym___ge
  *     property name:
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_decode_cpp_string(__pyx_v_self->acronym, 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 380, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_decode_cpp_string(__pyx_v_self->acronym, 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 421, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":379
+  /* "hyo2/enc/lib/s57/s57.pyx":420
  * 
  *     property acronym:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -15002,7 +15096,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_7acronym___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":383
+/* "hyo2/enc/lib/s57/s57.pyx":424
  * 
  *     property name:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -15034,7 +15128,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_4name___get__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":384
+  /* "hyo2/enc/lib/s57/s57.pyx":425
  *     property name:
  *         def __get__(self):
  *             return self.name.decode()             # <<<<<<<<<<<<<<
@@ -15042,13 +15136,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_4name___get__
  *     property value:
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_decode_cpp_string(__pyx_v_self->name, 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 384, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_decode_cpp_string(__pyx_v_self->name, 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 425, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":383
+  /* "hyo2/enc/lib/s57/s57.pyx":424
  * 
  *     property name:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -15067,7 +15161,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_4name___get__
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":387
+/* "hyo2/enc/lib/s57/s57.pyx":428
  * 
  *     property value:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -15117,7 +15211,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_5value___get_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":388
+  /* "hyo2/enc/lib/s57/s57.pyx":429
  *     property value:
  *         def __get__(self):
  *             try:             # <<<<<<<<<<<<<<
@@ -15133,7 +15227,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_5value___get_
     __Pyx_XGOTREF(__pyx_t_3);
     /*try:*/ {
 
-      /* "hyo2/enc/lib/s57/s57.pyx":389
+      /* "hyo2/enc/lib/s57/s57.pyx":430
  *         def __get__(self):
  *             try:
  *                 return self.value.decode()             # <<<<<<<<<<<<<<
@@ -15141,13 +15235,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_5value___get_
  *                 print("Back-slashing a decoding issue: %s -> %s (%s)" % (self.acronym, self.value, e))
  */
       __Pyx_XDECREF(__pyx_r);
-      __pyx_t_4 = __Pyx_decode_cpp_string(__pyx_v_self->value, 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 389, __pyx_L3_error)
+      __pyx_t_4 = __Pyx_decode_cpp_string(__pyx_v_self->value, 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 430, __pyx_L3_error)
       __Pyx_GOTREF(__pyx_t_4);
       __pyx_r = __pyx_t_4;
       __pyx_t_4 = 0;
       goto __pyx_L7_try_return;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":388
+      /* "hyo2/enc/lib/s57/s57.pyx":429
  *     property value:
  *         def __get__(self):
  *             try:             # <<<<<<<<<<<<<<
@@ -15158,7 +15252,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_5value___get_
     __pyx_L3_error:;
     __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":390
+    /* "hyo2/enc/lib/s57/s57.pyx":431
  *             try:
  *                 return self.value.decode()
  *             except UnicodeDecodeError as e:             # <<<<<<<<<<<<<<
@@ -15168,7 +15262,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_5value___get_
     __pyx_t_5 = __Pyx_PyErr_ExceptionMatches(__pyx_builtin_UnicodeDecodeError);
     if (__pyx_t_5) {
       __Pyx_AddTraceback("hyo2.enc.lib.s57.s57.S57Attribute.value.__get__", __pyx_clineno, __pyx_lineno, __pyx_filename);
-      if (__Pyx_GetException(&__pyx_t_4, &__pyx_t_6, &__pyx_t_7) < 0) __PYX_ERR(1, 390, __pyx_L5_except_error)
+      if (__Pyx_GetException(&__pyx_t_4, &__pyx_t_6, &__pyx_t_7) < 0) __PYX_ERR(1, 431, __pyx_L5_except_error)
       __Pyx_XGOTREF(__pyx_t_4);
       __Pyx_XGOTREF(__pyx_t_6);
       __Pyx_XGOTREF(__pyx_t_7);
@@ -15176,53 +15270,53 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_5value___get_
       __pyx_v_e = __pyx_t_6;
       /*try:*/ {
 
-        /* "hyo2/enc/lib/s57/s57.pyx":391
+        /* "hyo2/enc/lib/s57/s57.pyx":432
  *                 return self.value.decode()
  *             except UnicodeDecodeError as e:
  *                 print("Back-slashing a decoding issue: %s -> %s (%s)" % (self.acronym, self.value, e))             # <<<<<<<<<<<<<<
  *                 return self.value.decode(errors="backslashreplace")
  * 
  */
-        __pyx_t_8 = __pyx_convert_PyBytes_string_to_py_6libcpp_6string_std__in_string(__pyx_v_self->acronym); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 391, __pyx_L14_error)
+        __pyx_t_8 = __pyx_convert_PyBytes_string_to_py_6libcpp_6string_std__in_string(__pyx_v_self->acronym); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 432, __pyx_L14_error)
         __Pyx_GOTREF(__pyx_t_8);
-        __pyx_t_9 = __pyx_convert_PyBytes_string_to_py_6libcpp_6string_std__in_string(__pyx_v_self->value); if (unlikely(!__pyx_t_9)) __PYX_ERR(1, 391, __pyx_L14_error)
+        __pyx_t_9 = __pyx_convert_PyBytes_string_to_py_6libcpp_6string_std__in_string(__pyx_v_self->value); if (unlikely(!__pyx_t_9)) __PYX_ERR(1, 432, __pyx_L14_error)
         __Pyx_GOTREF(__pyx_t_9);
-        __pyx_t_10 = PyTuple_New(3); if (unlikely(!__pyx_t_10)) __PYX_ERR(1, 391, __pyx_L14_error)
+        __pyx_t_10 = PyTuple_New(3); if (unlikely(!__pyx_t_10)) __PYX_ERR(1, 432, __pyx_L14_error)
         __Pyx_GOTREF(__pyx_t_10);
         __Pyx_GIVEREF(__pyx_t_8);
-        if (__Pyx_PyTuple_SET_ITEM(__pyx_t_10, 0, __pyx_t_8)) __PYX_ERR(1, 391, __pyx_L14_error);
+        if (__Pyx_PyTuple_SET_ITEM(__pyx_t_10, 0, __pyx_t_8)) __PYX_ERR(1, 432, __pyx_L14_error);
         __Pyx_GIVEREF(__pyx_t_9);
-        if (__Pyx_PyTuple_SET_ITEM(__pyx_t_10, 1, __pyx_t_9)) __PYX_ERR(1, 391, __pyx_L14_error);
+        if (__Pyx_PyTuple_SET_ITEM(__pyx_t_10, 1, __pyx_t_9)) __PYX_ERR(1, 432, __pyx_L14_error);
         __Pyx_INCREF(__pyx_v_e);
         __Pyx_GIVEREF(__pyx_v_e);
-        if (__Pyx_PyTuple_SET_ITEM(__pyx_t_10, 2, __pyx_v_e)) __PYX_ERR(1, 391, __pyx_L14_error);
+        if (__Pyx_PyTuple_SET_ITEM(__pyx_t_10, 2, __pyx_v_e)) __PYX_ERR(1, 432, __pyx_L14_error);
         __pyx_t_8 = 0;
         __pyx_t_9 = 0;
-        __pyx_t_9 = __Pyx_PyString_Format(__pyx_kp_s_Back_slashing_a_decoding_issue_s, __pyx_t_10); if (unlikely(!__pyx_t_9)) __PYX_ERR(1, 391, __pyx_L14_error)
+        __pyx_t_9 = __Pyx_PyString_Format(__pyx_kp_s_Back_slashing_a_decoding_issue_s, __pyx_t_10); if (unlikely(!__pyx_t_9)) __PYX_ERR(1, 432, __pyx_L14_error)
         __Pyx_GOTREF(__pyx_t_9);
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-        __pyx_t_10 = __Pyx_PyObject_CallOneArg(__pyx_builtin_print, __pyx_t_9); if (unlikely(!__pyx_t_10)) __PYX_ERR(1, 391, __pyx_L14_error)
+        __pyx_t_10 = __Pyx_PyObject_CallOneArg(__pyx_builtin_print, __pyx_t_9); if (unlikely(!__pyx_t_10)) __PYX_ERR(1, 432, __pyx_L14_error)
         __Pyx_GOTREF(__pyx_t_10);
         __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
 
-        /* "hyo2/enc/lib/s57/s57.pyx":392
+        /* "hyo2/enc/lib/s57/s57.pyx":433
  *             except UnicodeDecodeError as e:
  *                 print("Back-slashing a decoding issue: %s -> %s (%s)" % (self.acronym, self.value, e))
  *                 return self.value.decode(errors="backslashreplace")             # <<<<<<<<<<<<<<
  * 
- * 
+ * cdef class S57Record10:
  */
         __Pyx_XDECREF(__pyx_r);
-        __pyx_t_10 = __pyx_convert_PyBytes_string_to_py_6libcpp_6string_std__in_string(__pyx_v_self->value); if (unlikely(!__pyx_t_10)) __PYX_ERR(1, 392, __pyx_L14_error)
+        __pyx_t_10 = __pyx_convert_PyBytes_string_to_py_6libcpp_6string_std__in_string(__pyx_v_self->value); if (unlikely(!__pyx_t_10)) __PYX_ERR(1, 433, __pyx_L14_error)
         __Pyx_GOTREF(__pyx_t_10);
-        __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_decode); if (unlikely(!__pyx_t_9)) __PYX_ERR(1, 392, __pyx_L14_error)
+        __pyx_t_9 = __Pyx_PyObject_GetAttrStr(__pyx_t_10, __pyx_n_s_decode); if (unlikely(!__pyx_t_9)) __PYX_ERR(1, 433, __pyx_L14_error)
         __Pyx_GOTREF(__pyx_t_9);
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-        __pyx_t_10 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_10)) __PYX_ERR(1, 392, __pyx_L14_error)
+        __pyx_t_10 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_10)) __PYX_ERR(1, 433, __pyx_L14_error)
         __Pyx_GOTREF(__pyx_t_10);
-        if (PyDict_SetItem(__pyx_t_10, __pyx_n_s_errors, __pyx_n_s_backslashreplace) < 0) __PYX_ERR(1, 392, __pyx_L14_error)
-        __pyx_t_8 = __Pyx_PyObject_Call(__pyx_t_9, __pyx_empty_tuple, __pyx_t_10); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 392, __pyx_L14_error)
+        if (PyDict_SetItem(__pyx_t_10, __pyx_n_s_errors, __pyx_n_s_backslashreplace) < 0) __PYX_ERR(1, 433, __pyx_L14_error)
+        __pyx_t_8 = __Pyx_PyObject_Call(__pyx_t_9, __pyx_empty_tuple, __pyx_t_10); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 433, __pyx_L14_error)
         __Pyx_GOTREF(__pyx_t_8);
         __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
@@ -15234,7 +15328,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_5value___get_
         goto __pyx_L13_return;
       }
 
-      /* "hyo2/enc/lib/s57/s57.pyx":390
+      /* "hyo2/enc/lib/s57/s57.pyx":431
  *             try:
  *                 return self.value.decode()
  *             except UnicodeDecodeError as e:             # <<<<<<<<<<<<<<
@@ -15288,7 +15382,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_5value___get_
     }
     goto __pyx_L5_except_error;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":388
+    /* "hyo2/enc/lib/s57/s57.pyx":429
  *     property value:
  *         def __get__(self):
  *             try:             # <<<<<<<<<<<<<<
@@ -15315,7 +15409,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_5value___get_
     goto __pyx_L0;
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":387
+  /* "hyo2/enc/lib/s57/s57.pyx":428
  * 
  *     property value:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -15761,8 +15855,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_4__setstate_c
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":397
- * cdef class S57Record10:
+/* "hyo2/enc/lib/s57/s57.pyx":439
+ *     cdef clone(self, _S57Record10* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record10())
@@ -15796,7 +15890,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record10 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":398
+  /* "hyo2/enc/lib/s57/s57.pyx":440
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record10())             # <<<<<<<<<<<<<<
@@ -15805,8 +15899,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record10());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":397
- * cdef class S57Record10:
+  /* "hyo2/enc/lib/s57/s57.pyx":439
+ *     cdef clone(self, _S57Record10* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record10())
@@ -15818,7 +15912,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":400
+/* "hyo2/enc/lib/s57/s57.pyx":442
  *         self._p.reset(new _S57Record10())
  * 
  *     cdef clone(self, _S57Record10* ptr):             # <<<<<<<<<<<<<<
@@ -15831,7 +15925,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":401
+  /* "hyo2/enc/lib/s57/s57.pyx":443
  * 
  *     cdef clone(self, _S57Record10* ptr):
  *         self._p.reset(new _S57Record10(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -15840,7 +15934,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record10((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":400
+  /* "hyo2/enc/lib/s57/s57.pyx":442
  *         self._p.reset(new _S57Record10())
  * 
  *     cdef clone(self, _S57Record10* ptr):             # <<<<<<<<<<<<<<
@@ -15855,7 +15949,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":403
+/* "hyo2/enc/lib/s57/s57.pyx":445
  *         self._p.reset(new _S57Record10(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -15912,7 +16006,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":404
+  /* "hyo2/enc/lib/s57/s57.pyx":446
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -15923,10 +16017,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 404, __pyx_L1_error)
+    __PYX_ERR(1, 446, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":403
+  /* "hyo2/enc/lib/s57/s57.pyx":445
  *         self._p.reset(new _S57Record10(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -15946,7 +16040,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":407
+/* "hyo2/enc/lib/s57/s57.pyx":449
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -15978,7 +16072,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":408
+  /* "hyo2/enc/lib/s57/s57.pyx":450
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -15986,13 +16080,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 408, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 450, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":407
+  /* "hyo2/enc/lib/s57/s57.pyx":449
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16011,7 +16105,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":409
+/* "hyo2/enc/lib/s57/s57.pyx":451
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -16032,7 +16126,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 409, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 451, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -16050,7 +16144,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record10 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":410
+  /* "hyo2/enc/lib/s57/s57.pyx":452
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -16059,7 +16153,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":409
+  /* "hyo2/enc/lib/s57/s57.pyx":451
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -16072,7 +16166,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":413
+/* "hyo2/enc/lib/s57/s57.pyx":455
  * 
  *     property code:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16105,7 +16199,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_4code___get__(
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":414
+  /* "hyo2/enc/lib/s57/s57.pyx":456
  *     property code:
  *         def __get__(self):
  *             return deref(self._p).code()             # <<<<<<<<<<<<<<
@@ -16117,15 +16211,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_4code___get__(
     __pyx_t_1 = (*__pyx_v_self->_p).code();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 414, __pyx_L1_error)
+    __PYX_ERR(1, 456, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_PyInt_From_unsigned_short(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 414, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_unsigned_short(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 456, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":413
+  /* "hyo2/enc/lib/s57/s57.pyx":455
  * 
  *     property code:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16144,7 +16238,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_4code___get__(
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":417
+/* "hyo2/enc/lib/s57/s57.pyx":459
  * 
  *     property label:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16177,7 +16271,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5label___get__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":418
+  /* "hyo2/enc/lib/s57/s57.pyx":460
  *     property label:
  *         def __get__(self):
  *             return deref(self._p).label().decode()             # <<<<<<<<<<<<<<
@@ -16189,15 +16283,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5label___get__
     __pyx_t_1 = (*__pyx_v_self->_p).label();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 418, __pyx_L1_error)
+    __PYX_ERR(1, 460, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 418, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 460, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":417
+  /* "hyo2/enc/lib/s57/s57.pyx":459
  * 
  *     property label:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16216,7 +16310,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5label___get__
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":421
+/* "hyo2/enc/lib/s57/s57.pyx":463
  * 
  *     property acronym:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16249,7 +16343,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_7acronym___get
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":422
+  /* "hyo2/enc/lib/s57/s57.pyx":464
  *     property acronym:
  *         def __get__(self):
  *             return deref(self._p).acronym().decode()             # <<<<<<<<<<<<<<
@@ -16261,15 +16355,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_7acronym___get
     __pyx_t_1 = (*__pyx_v_self->_p).acronym();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 422, __pyx_L1_error)
+    __PYX_ERR(1, 464, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 422, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 464, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":421
+  /* "hyo2/enc/lib/s57/s57.pyx":463
  * 
  *     property acronym:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16288,7 +16382,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_7acronym___get
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":425
+/* "hyo2/enc/lib/s57/s57.pyx":467
  * 
  *     property attributes:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16333,19 +16427,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":426
+  /* "hyo2/enc/lib/s57/s57.pyx":468
  *     property attributes:
  *         def __get__(self):
  *             attrs = list()             # <<<<<<<<<<<<<<
  *             attributes_codes = deref(self._p).attributes_codes()
  *             attributes_acronyms = deref(self._p).attributes_acronyms()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 426, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 468, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_attrs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":427
+  /* "hyo2/enc/lib/s57/s57.pyx":469
  *         def __get__(self):
  *             attrs = list()
  *             attributes_codes = deref(self._p).attributes_codes()             # <<<<<<<<<<<<<<
@@ -16356,11 +16450,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
     __pyx_t_2 = (*__pyx_v_self->_p).attributes_codes();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 427, __pyx_L1_error)
+    __PYX_ERR(1, 469, __pyx_L1_error)
   }
   __pyx_v_attributes_codes = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":428
+  /* "hyo2/enc/lib/s57/s57.pyx":470
  *             attrs = list()
  *             attributes_codes = deref(self._p).attributes_codes()
  *             attributes_acronyms = deref(self._p).attributes_acronyms()             # <<<<<<<<<<<<<<
@@ -16371,11 +16465,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
     __pyx_t_3 = (*__pyx_v_self->_p).attributes_acronyms();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 428, __pyx_L1_error)
+    __PYX_ERR(1, 470, __pyx_L1_error)
   }
   __pyx_v_attributes_acronyms = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_3);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":429
+  /* "hyo2/enc/lib/s57/s57.pyx":471
  *             attributes_codes = deref(self._p).attributes_codes()
  *             attributes_acronyms = deref(self._p).attributes_acronyms()
  *             attributes_names = deref(self._p).attributes_names()             # <<<<<<<<<<<<<<
@@ -16386,11 +16480,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
     __pyx_t_3 = (*__pyx_v_self->_p).attributes_names();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 429, __pyx_L1_error)
+    __PYX_ERR(1, 471, __pyx_L1_error)
   }
   __pyx_v_attributes_names = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_3);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":430
+  /* "hyo2/enc/lib/s57/s57.pyx":472
  *             attributes_acronyms = deref(self._p).attributes_acronyms()
  *             attributes_names = deref(self._p).attributes_names()
  *             attributes_values = deref(self._p).attributes_values()             # <<<<<<<<<<<<<<
@@ -16401,11 +16495,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
     __pyx_t_3 = (*__pyx_v_self->_p).attributes_values();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 430, __pyx_L1_error)
+    __PYX_ERR(1, 472, __pyx_L1_error)
   }
   __pyx_v_attributes_values = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_3);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":431
+  /* "hyo2/enc/lib/s57/s57.pyx":473
  *             attributes_names = deref(self._p).attributes_names()
  *             attributes_values = deref(self._p).attributes_values()
  *             for i in range(attributes_codes.size()):             # <<<<<<<<<<<<<<
@@ -16417,19 +16511,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
   for (__pyx_t_6 = 0; __pyx_t_6 < __pyx_t_5; __pyx_t_6+=1) {
     __pyx_v_i = __pyx_t_6;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":432
+    /* "hyo2/enc/lib/s57/s57.pyx":474
  *             attributes_values = deref(self._p).attributes_values()
  *             for i in range(attributes_codes.size()):
  *                 new_attr = S57Attribute()             # <<<<<<<<<<<<<<
  *                 new_attr.code = attributes_codes[i]
  *                 new_attr.acronym = attributes_acronyms[i]
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 432, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 474, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_new_attr, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Attribute *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":433
+    /* "hyo2/enc/lib/s57/s57.pyx":475
  *             for i in range(attributes_codes.size()):
  *                 new_attr = S57Attribute()
  *                 new_attr.code = attributes_codes[i]             # <<<<<<<<<<<<<<
@@ -16438,7 +16532,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
  */
     __pyx_v_new_attr->code = (__pyx_v_attributes_codes[__pyx_v_i]);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":434
+    /* "hyo2/enc/lib/s57/s57.pyx":476
  *                 new_attr = S57Attribute()
  *                 new_attr.code = attributes_codes[i]
  *                 new_attr.acronym = attributes_acronyms[i]             # <<<<<<<<<<<<<<
@@ -16447,7 +16541,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
  */
     __pyx_v_new_attr->acronym = (__pyx_v_attributes_acronyms[__pyx_v_i]);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":435
+    /* "hyo2/enc/lib/s57/s57.pyx":477
  *                 new_attr.code = attributes_codes[i]
  *                 new_attr.acronym = attributes_acronyms[i]
  *                 new_attr.name = attributes_names[i]             # <<<<<<<<<<<<<<
@@ -16456,7 +16550,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
  */
     __pyx_v_new_attr->name = (__pyx_v_attributes_names[__pyx_v_i]);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":436
+    /* "hyo2/enc/lib/s57/s57.pyx":478
  *                 new_attr.acronym = attributes_acronyms[i]
  *                 new_attr.name = attributes_names[i]
  *                 new_attr.value = attributes_values[i]             # <<<<<<<<<<<<<<
@@ -16465,17 +16559,17 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
  */
     __pyx_v_new_attr->value = (__pyx_v_attributes_values[__pyx_v_i]);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":437
+    /* "hyo2/enc/lib/s57/s57.pyx":479
  *                 new_attr.name = attributes_names[i]
  *                 new_attr.value = attributes_values[i]
  *                 attrs.append(new_attr)             # <<<<<<<<<<<<<<
  *             return attrs
  * 
  */
-    __pyx_t_7 = __Pyx_PyList_Append(__pyx_v_attrs, ((PyObject *)__pyx_v_new_attr)); if (unlikely(__pyx_t_7 == ((int)-1))) __PYX_ERR(1, 437, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyList_Append(__pyx_v_attrs, ((PyObject *)__pyx_v_new_attr)); if (unlikely(__pyx_t_7 == ((int)-1))) __PYX_ERR(1, 479, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":438
+  /* "hyo2/enc/lib/s57/s57.pyx":480
  *                 new_attr.value = attributes_values[i]
  *                 attrs.append(new_attr)
  *             return attrs             # <<<<<<<<<<<<<<
@@ -16487,7 +16581,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
   __pyx_r = __pyx_v_attrs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":425
+  /* "hyo2/enc/lib/s57/s57.pyx":467
  * 
  *     property attributes:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16508,7 +16602,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10attributes__
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":441
+/* "hyo2/enc/lib/s57/s57.pyx":483
  * 
  *     property prim:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16541,7 +16635,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_4prim___get__(
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":442
+  /* "hyo2/enc/lib/s57/s57.pyx":484
  *     property prim:
  *         def __get__(self):
  *             return deref(self._p).prim()             # <<<<<<<<<<<<<<
@@ -16553,15 +16647,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_4prim___get__(
     __pyx_t_1 = (*__pyx_v_self->_p).prim();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 442, __pyx_L1_error)
+    __PYX_ERR(1, 484, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 442, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_From_uint8_t(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 484, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":441
+  /* "hyo2/enc/lib/s57/s57.pyx":483
  * 
  *     property prim:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16580,7 +16674,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_4prim___get__(
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":445
+/* "hyo2/enc/lib/s57/s57.pyx":487
  * 
  *     property xys:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16620,19 +16714,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_3xys___get__(s
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":446
+  /* "hyo2/enc/lib/s57/s57.pyx":488
  *     property xys:
  *         def __get__(self):
  *             points = list()             # <<<<<<<<<<<<<<
  * 
  *             geo2s = deref(self._p).xys()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 446, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 488, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_points = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":448
+  /* "hyo2/enc/lib/s57/s57.pyx":490
  *             points = list()
  * 
  *             geo2s = deref(self._p).xys()             # <<<<<<<<<<<<<<
@@ -16643,11 +16737,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_3xys___get__(s
     __pyx_t_2 = (*__pyx_v_self->_p).xys();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 448, __pyx_L1_error)
+    __PYX_ERR(1, 490, __pyx_L1_error)
   }
   __pyx_v_geo2s = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":449
+  /* "hyo2/enc/lib/s57/s57.pyx":491
  * 
  *             geo2s = deref(self._p).xys()
  *             for pnt in geo2s:             # <<<<<<<<<<<<<<
@@ -16661,39 +16755,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_3xys___get__(s
     ++__pyx_t_3;
     __pyx_v_pnt = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":450
+    /* "hyo2/enc/lib/s57/s57.pyx":492
  *             geo2s = deref(self._p).xys()
  *             for pnt in geo2s:
  *                 new_pnt = Geo2()             # <<<<<<<<<<<<<<
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 450, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 492, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_new_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":451
+    /* "hyo2/enc/lib/s57/s57.pyx":493
  *             for pnt in geo2s:
  *                 new_pnt = Geo2()
  *                 new_pnt.clone(&pnt)             # <<<<<<<<<<<<<<
  *                 points.append(new_pnt)
  * 
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 451, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 493, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":452
+    /* "hyo2/enc/lib/s57/s57.pyx":494
  *                 new_pnt = Geo2()
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)             # <<<<<<<<<<<<<<
  * 
  *             return points
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 452, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 494, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":449
+    /* "hyo2/enc/lib/s57/s57.pyx":491
  * 
  *             geo2s = deref(self._p).xys()
  *             for pnt in geo2s:             # <<<<<<<<<<<<<<
@@ -16702,7 +16796,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_3xys___get__(s
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":454
+  /* "hyo2/enc/lib/s57/s57.pyx":496
  *                 points.append(new_pnt)
  * 
  *             return points             # <<<<<<<<<<<<<<
@@ -16714,7 +16808,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_3xys___get__(s
   __pyx_r = __pyx_v_points;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":445
+  /* "hyo2/enc/lib/s57/s57.pyx":487
  * 
  *     property xys:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16735,7 +16829,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_3xys___get__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":457
+/* "hyo2/enc/lib/s57/s57.pyx":499
  * 
  *     property geo2s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16775,19 +16869,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo2s___get__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":458
+  /* "hyo2/enc/lib/s57/s57.pyx":500
  *     property geo2s:
  *         def __get__(self):
  *             points = list()             # <<<<<<<<<<<<<<
  * 
  *             geo2s = deref(self._p).geometry_geo2s()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 458, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 500, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_points = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":460
+  /* "hyo2/enc/lib/s57/s57.pyx":502
  *             points = list()
  * 
  *             geo2s = deref(self._p).geometry_geo2s()             # <<<<<<<<<<<<<<
@@ -16798,11 +16892,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo2s___get__
     __pyx_t_2 = (*__pyx_v_self->_p).geometry_geo2s();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 460, __pyx_L1_error)
+    __PYX_ERR(1, 502, __pyx_L1_error)
   }
   __pyx_v_geo2s = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":461
+  /* "hyo2/enc/lib/s57/s57.pyx":503
  * 
  *             geo2s = deref(self._p).geometry_geo2s()
  *             for pnt in geo2s:             # <<<<<<<<<<<<<<
@@ -16816,39 +16910,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo2s___get__
     ++__pyx_t_3;
     __pyx_v_pnt = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":462
+    /* "hyo2/enc/lib/s57/s57.pyx":504
  *             geo2s = deref(self._p).geometry_geo2s()
  *             for pnt in geo2s:
  *                 new_pnt = Geo2()             # <<<<<<<<<<<<<<
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 462, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 504, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_new_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":463
+    /* "hyo2/enc/lib/s57/s57.pyx":505
  *             for pnt in geo2s:
  *                 new_pnt = Geo2()
  *                 new_pnt.clone(&pnt)             # <<<<<<<<<<<<<<
  *                 points.append(new_pnt)
  * 
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 463, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 505, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":464
+    /* "hyo2/enc/lib/s57/s57.pyx":506
  *                 new_pnt = Geo2()
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)             # <<<<<<<<<<<<<<
  * 
  *             return points
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 464, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 506, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":461
+    /* "hyo2/enc/lib/s57/s57.pyx":503
  * 
  *             geo2s = deref(self._p).geometry_geo2s()
  *             for pnt in geo2s:             # <<<<<<<<<<<<<<
@@ -16857,7 +16951,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo2s___get__
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":466
+  /* "hyo2/enc/lib/s57/s57.pyx":508
  *                 points.append(new_pnt)
  * 
  *             return points             # <<<<<<<<<<<<<<
@@ -16869,7 +16963,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo2s___get__
   __pyx_r = __pyx_v_points;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":457
+  /* "hyo2/enc/lib/s57/s57.pyx":499
  * 
  *     property geo2s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16890,7 +16984,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo2s___get__
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":469
+/* "hyo2/enc/lib/s57/s57.pyx":511
  * 
  *     property geo3s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -16930,19 +17024,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo3s___get__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":470
+  /* "hyo2/enc/lib/s57/s57.pyx":512
  *     property geo3s:
  *         def __get__(self):
  *             points = list()             # <<<<<<<<<<<<<<
  * 
  *             geo3s = deref(self._p).geometry_geo3s()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 470, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 512, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_points = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":472
+  /* "hyo2/enc/lib/s57/s57.pyx":514
  *             points = list()
  * 
  *             geo3s = deref(self._p).geometry_geo3s()             # <<<<<<<<<<<<<<
@@ -16953,11 +17047,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo3s___get__
     __pyx_t_2 = (*__pyx_v_self->_p).geometry_geo3s();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 472, __pyx_L1_error)
+    __PYX_ERR(1, 514, __pyx_L1_error)
   }
   __pyx_v_geo3s = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":473
+  /* "hyo2/enc/lib/s57/s57.pyx":515
  * 
  *             geo3s = deref(self._p).geometry_geo3s()
  *             for pnt in geo3s:             # <<<<<<<<<<<<<<
@@ -16971,39 +17065,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo3s___get__
     ++__pyx_t_3;
     __pyx_v_pnt = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":474
+    /* "hyo2/enc/lib/s57/s57.pyx":516
  *             geo3s = deref(self._p).geometry_geo3s()
  *             for pnt in geo3s:
  *                 new_pnt = Geo3()             # <<<<<<<<<<<<<<
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 474, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 516, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_new_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":475
+    /* "hyo2/enc/lib/s57/s57.pyx":517
  *             for pnt in geo3s:
  *                 new_pnt = Geo3()
  *                 new_pnt.clone(&pnt)             # <<<<<<<<<<<<<<
  *                 points.append(new_pnt)
  * 
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 475, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 517, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":476
+    /* "hyo2/enc/lib/s57/s57.pyx":518
  *                 new_pnt = Geo3()
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)             # <<<<<<<<<<<<<<
  * 
  *             return points
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 476, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 518, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":473
+    /* "hyo2/enc/lib/s57/s57.pyx":515
  * 
  *             geo3s = deref(self._p).geometry_geo3s()
  *             for pnt in geo3s:             # <<<<<<<<<<<<<<
@@ -17012,7 +17106,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo3s___get__
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":478
+  /* "hyo2/enc/lib/s57/s57.pyx":520
  *                 points.append(new_pnt)
  * 
  *             return points             # <<<<<<<<<<<<<<
@@ -17024,7 +17118,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo3s___get__
   __pyx_r = __pyx_v_points;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":469
+  /* "hyo2/enc/lib/s57/s57.pyx":511
  * 
  *     property geo3s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -17045,7 +17139,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_5geo3s___get__
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":481
+/* "hyo2/enc/lib/s57/s57.pyx":523
  * 
  *     property point_geo2s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -17085,19 +17179,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo2s_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":482
+  /* "hyo2/enc/lib/s57/s57.pyx":524
  *     property point_geo2s:
  *         def __get__(self):
  *             points = list()             # <<<<<<<<<<<<<<
  * 
  *             geo2s = deref(self._p).point_geo2s()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 482, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 524, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_points = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":484
+  /* "hyo2/enc/lib/s57/s57.pyx":526
  *             points = list()
  * 
  *             geo2s = deref(self._p).point_geo2s()             # <<<<<<<<<<<<<<
@@ -17108,11 +17202,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo2s_
     __pyx_t_2 = (*__pyx_v_self->_p).point_geo2s();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 484, __pyx_L1_error)
+    __PYX_ERR(1, 526, __pyx_L1_error)
   }
   __pyx_v_geo2s = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":485
+  /* "hyo2/enc/lib/s57/s57.pyx":527
  * 
  *             geo2s = deref(self._p).point_geo2s()
  *             for pnt in geo2s:             # <<<<<<<<<<<<<<
@@ -17126,39 +17220,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo2s_
     ++__pyx_t_3;
     __pyx_v_pnt = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":486
+    /* "hyo2/enc/lib/s57/s57.pyx":528
  *             geo2s = deref(self._p).point_geo2s()
  *             for pnt in geo2s:
  *                 new_pnt = Geo2()             # <<<<<<<<<<<<<<
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 486, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 528, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_new_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":487
+    /* "hyo2/enc/lib/s57/s57.pyx":529
  *             for pnt in geo2s:
  *                 new_pnt = Geo2()
  *                 new_pnt.clone(&pnt)             # <<<<<<<<<<<<<<
  *                 points.append(new_pnt)
  * 
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 487, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 529, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":488
+    /* "hyo2/enc/lib/s57/s57.pyx":530
  *                 new_pnt = Geo2()
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)             # <<<<<<<<<<<<<<
  * 
  *             return points
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 488, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 530, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":485
+    /* "hyo2/enc/lib/s57/s57.pyx":527
  * 
  *             geo2s = deref(self._p).point_geo2s()
  *             for pnt in geo2s:             # <<<<<<<<<<<<<<
@@ -17167,7 +17261,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo2s_
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":490
+  /* "hyo2/enc/lib/s57/s57.pyx":532
  *                 points.append(new_pnt)
  * 
  *             return points             # <<<<<<<<<<<<<<
@@ -17179,7 +17273,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo2s_
   __pyx_r = __pyx_v_points;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":481
+  /* "hyo2/enc/lib/s57/s57.pyx":523
  * 
  *     property point_geo2s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -17200,7 +17294,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo2s_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":493
+/* "hyo2/enc/lib/s57/s57.pyx":535
  * 
  *     property point_geo3s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -17240,19 +17334,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo3s_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":494
+  /* "hyo2/enc/lib/s57/s57.pyx":536
  *     property point_geo3s:
  *         def __get__(self):
  *             points = list()             # <<<<<<<<<<<<<<
  * 
  *             geo3s = deref(self._p).point_geo3s()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 494, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 536, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_points = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":496
+  /* "hyo2/enc/lib/s57/s57.pyx":538
  *             points = list()
  * 
  *             geo3s = deref(self._p).point_geo3s()             # <<<<<<<<<<<<<<
@@ -17263,11 +17357,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo3s_
     __pyx_t_2 = (*__pyx_v_self->_p).point_geo3s();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 496, __pyx_L1_error)
+    __PYX_ERR(1, 538, __pyx_L1_error)
   }
   __pyx_v_geo3s = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":497
+  /* "hyo2/enc/lib/s57/s57.pyx":539
  * 
  *             geo3s = deref(self._p).point_geo3s()
  *             for pnt in geo3s:             # <<<<<<<<<<<<<<
@@ -17281,39 +17375,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo3s_
     ++__pyx_t_3;
     __pyx_v_pnt = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":498
+    /* "hyo2/enc/lib/s57/s57.pyx":540
  *             geo3s = deref(self._p).point_geo3s()
  *             for pnt in geo3s:
  *                 new_pnt = Geo3()             # <<<<<<<<<<<<<<
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 498, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 540, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_new_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":499
+    /* "hyo2/enc/lib/s57/s57.pyx":541
  *             for pnt in geo3s:
  *                 new_pnt = Geo3()
  *                 new_pnt.clone(&pnt)             # <<<<<<<<<<<<<<
  *                 points.append(new_pnt)
  * 
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 499, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 541, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":500
+    /* "hyo2/enc/lib/s57/s57.pyx":542
  *                 new_pnt = Geo3()
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)             # <<<<<<<<<<<<<<
  * 
  *             return points
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 500, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 542, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":497
+    /* "hyo2/enc/lib/s57/s57.pyx":539
  * 
  *             geo3s = deref(self._p).point_geo3s()
  *             for pnt in geo3s:             # <<<<<<<<<<<<<<
@@ -17322,7 +17416,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo3s_
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":502
+  /* "hyo2/enc/lib/s57/s57.pyx":544
  *                 points.append(new_pnt)
  * 
  *             return points             # <<<<<<<<<<<<<<
@@ -17334,7 +17428,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo3s_
   __pyx_r = __pyx_v_points;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":493
+  /* "hyo2/enc/lib/s57/s57.pyx":535
  * 
  *     property point_geo3s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -17355,7 +17449,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11point_geo3s_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":505
+/* "hyo2/enc/lib/s57/s57.pyx":547
  * 
  *     property line_geo2s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -17395,19 +17489,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10line_geo2s__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":506
+  /* "hyo2/enc/lib/s57/s57.pyx":548
  *     property line_geo2s:
  *         def __get__(self):
  *             points = list()             # <<<<<<<<<<<<<<
  * 
  *             geo2s = deref(self._p).line_geo2s()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 506, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 548, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_points = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":508
+  /* "hyo2/enc/lib/s57/s57.pyx":550
  *             points = list()
  * 
  *             geo2s = deref(self._p).line_geo2s()             # <<<<<<<<<<<<<<
@@ -17418,11 +17512,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10line_geo2s__
     __pyx_t_2 = (*__pyx_v_self->_p).line_geo2s();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 508, __pyx_L1_error)
+    __PYX_ERR(1, 550, __pyx_L1_error)
   }
   __pyx_v_geo2s = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":509
+  /* "hyo2/enc/lib/s57/s57.pyx":551
  * 
  *             geo2s = deref(self._p).line_geo2s()
  *             for pnt in geo2s:             # <<<<<<<<<<<<<<
@@ -17436,39 +17530,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10line_geo2s__
     ++__pyx_t_3;
     __pyx_v_pnt = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":510
+    /* "hyo2/enc/lib/s57/s57.pyx":552
  *             geo2s = deref(self._p).line_geo2s()
  *             for pnt in geo2s:
  *                 new_pnt = Geo2()             # <<<<<<<<<<<<<<
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 510, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 552, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_new_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":511
+    /* "hyo2/enc/lib/s57/s57.pyx":553
  *             for pnt in geo2s:
  *                 new_pnt = Geo2()
  *                 new_pnt.clone(&pnt)             # <<<<<<<<<<<<<<
  *                 points.append(new_pnt)
  * 
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 511, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 553, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":512
+    /* "hyo2/enc/lib/s57/s57.pyx":554
  *                 new_pnt = Geo2()
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)             # <<<<<<<<<<<<<<
  * 
  *             return points
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 512, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 554, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":509
+    /* "hyo2/enc/lib/s57/s57.pyx":551
  * 
  *             geo2s = deref(self._p).line_geo2s()
  *             for pnt in geo2s:             # <<<<<<<<<<<<<<
@@ -17477,7 +17571,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10line_geo2s__
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":514
+  /* "hyo2/enc/lib/s57/s57.pyx":556
  *                 points.append(new_pnt)
  * 
  *             return points             # <<<<<<<<<<<<<<
@@ -17489,7 +17583,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10line_geo2s__
   __pyx_r = __pyx_v_points;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":505
+  /* "hyo2/enc/lib/s57/s57.pyx":547
  * 
  *     property line_geo2s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -17510,7 +17604,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10line_geo2s__
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":517
+/* "hyo2/enc/lib/s57/s57.pyx":559
  * 
  *     property area_geo2s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -17550,19 +17644,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10area_geo2s__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":518
+  /* "hyo2/enc/lib/s57/s57.pyx":560
  *     property area_geo2s:
  *         def __get__(self):
  *             points = list()             # <<<<<<<<<<<<<<
  * 
  *             geo2s = deref(self._p).area_geo2s()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 518, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 560, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_points = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":520
+  /* "hyo2/enc/lib/s57/s57.pyx":562
  *             points = list()
  * 
  *             geo2s = deref(self._p).area_geo2s()             # <<<<<<<<<<<<<<
@@ -17573,11 +17667,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10area_geo2s__
     __pyx_t_2 = (*__pyx_v_self->_p).area_geo2s();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 520, __pyx_L1_error)
+    __PYX_ERR(1, 562, __pyx_L1_error)
   }
   __pyx_v_geo2s = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":521
+  /* "hyo2/enc/lib/s57/s57.pyx":563
  * 
  *             geo2s = deref(self._p).area_geo2s()
  *             for pnt in geo2s:             # <<<<<<<<<<<<<<
@@ -17591,39 +17685,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10area_geo2s__
     ++__pyx_t_3;
     __pyx_v_pnt = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":522
+    /* "hyo2/enc/lib/s57/s57.pyx":564
  *             geo2s = deref(self._p).area_geo2s()
  *             for pnt in geo2s:
  *                 new_pnt = Geo2()             # <<<<<<<<<<<<<<
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 522, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 564, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_new_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":523
+    /* "hyo2/enc/lib/s57/s57.pyx":565
  *             for pnt in geo2s:
  *                 new_pnt = Geo2()
  *                 new_pnt.clone(&pnt)             # <<<<<<<<<<<<<<
  *                 points.append(new_pnt)
  * 
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 523, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_pnt->__pyx_vtab)->clone(__pyx_v_new_pnt, (&__pyx_v_pnt)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 565, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":524
+    /* "hyo2/enc/lib/s57/s57.pyx":566
  *                 new_pnt = Geo2()
  *                 new_pnt.clone(&pnt)
  *                 points.append(new_pnt)             # <<<<<<<<<<<<<<
  * 
  *             return points
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 524, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_points, ((PyObject *)__pyx_v_new_pnt)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 566, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":521
+    /* "hyo2/enc/lib/s57/s57.pyx":563
  * 
  *             geo2s = deref(self._p).area_geo2s()
  *             for pnt in geo2s:             # <<<<<<<<<<<<<<
@@ -17632,7 +17726,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10area_geo2s__
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":526
+  /* "hyo2/enc/lib/s57/s57.pyx":568
  *                 points.append(new_pnt)
  * 
  *             return points             # <<<<<<<<<<<<<<
@@ -17644,7 +17738,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10area_geo2s__
   __pyx_r = __pyx_v_points;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":517
+  /* "hyo2/enc/lib/s57/s57.pyx":559
  * 
  *     property area_geo2s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -17665,7 +17759,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10area_geo2s__
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":529
+/* "hyo2/enc/lib/s57/s57.pyx":571
  * 
  *     property centroid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -17705,33 +17799,33 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8centroid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":534
+  /* "hyo2/enc/lib/s57/s57.pyx":576
  * 
  *             # first, we look at geo2 points
  *             if len(self.geo2s) > 0:             # <<<<<<<<<<<<<<
  *                 new_geo2 = Geo2()
  *                 geo2 = deref(self._p).centroid_geo2s()
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_geo2s); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 534, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_geo2s); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 576, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = PyObject_Length(__pyx_t_1); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(1, 534, __pyx_L1_error)
+  __pyx_t_2 = PyObject_Length(__pyx_t_1); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(1, 576, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_t_3 = (__pyx_t_2 > 0);
   if (__pyx_t_3) {
 
-    /* "hyo2/enc/lib/s57/s57.pyx":535
+    /* "hyo2/enc/lib/s57/s57.pyx":577
  *             # first, we look at geo2 points
  *             if len(self.geo2s) > 0:
  *                 new_geo2 = Geo2()             # <<<<<<<<<<<<<<
  *                 geo2 = deref(self._p).centroid_geo2s()
  *                 new_geo2.clone(&geo2)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 535, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 577, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_v_new_geo2 = ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":536
+    /* "hyo2/enc/lib/s57/s57.pyx":578
  *             if len(self.geo2s) > 0:
  *                 new_geo2 = Geo2()
  *                 geo2 = deref(self._p).centroid_geo2s()             # <<<<<<<<<<<<<<
@@ -17742,22 +17836,22 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8centroid___ge
       __pyx_t_4 = (*__pyx_v_self->_p).centroid_geo2s();
     } catch(...) {
       __Pyx_CppExn2PyErr();
-      __PYX_ERR(1, 536, __pyx_L1_error)
+      __PYX_ERR(1, 578, __pyx_L1_error)
     }
     __pyx_v_geo2 = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":537
+    /* "hyo2/enc/lib/s57/s57.pyx":579
  *                 new_geo2 = Geo2()
  *                 geo2 = deref(self._p).centroid_geo2s()
  *                 new_geo2.clone(&geo2)             # <<<<<<<<<<<<<<
  *                 return new_geo2
  * 
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_geo2->__pyx_vtab)->clone(__pyx_v_new_geo2, (&__pyx_v_geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 537, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_v_new_geo2->__pyx_vtab)->clone(__pyx_v_new_geo2, (&__pyx_v_geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 579, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":538
+    /* "hyo2/enc/lib/s57/s57.pyx":580
  *                 geo2 = deref(self._p).centroid_geo2s()
  *                 new_geo2.clone(&geo2)
  *                 return new_geo2             # <<<<<<<<<<<<<<
@@ -17769,7 +17863,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8centroid___ge
     __pyx_r = ((PyObject *)__pyx_v_new_geo2);
     goto __pyx_L0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":534
+    /* "hyo2/enc/lib/s57/s57.pyx":576
  * 
  *             # first, we look at geo2 points
  *             if len(self.geo2s) > 0:             # <<<<<<<<<<<<<<
@@ -17778,33 +17872,33 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8centroid___ge
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":541
+  /* "hyo2/enc/lib/s57/s57.pyx":583
  * 
  *             # if we didn't find, it might be a sounding feature (geo3 points)
  *             if len(self.geo3s) > 0:             # <<<<<<<<<<<<<<
  *                 new_geo3 = Geo3()
  *                 geo3 = deref(self._p).centroid_geo3s()
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_geo3s); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 541, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_geo3s); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 583, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = PyObject_Length(__pyx_t_1); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(1, 541, __pyx_L1_error)
+  __pyx_t_2 = PyObject_Length(__pyx_t_1); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(1, 583, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   __pyx_t_3 = (__pyx_t_2 > 0);
   if (__pyx_t_3) {
 
-    /* "hyo2/enc/lib/s57/s57.pyx":542
+    /* "hyo2/enc/lib/s57/s57.pyx":584
  *             # if we didn't find, it might be a sounding feature (geo3 points)
  *             if len(self.geo3s) > 0:
  *                 new_geo3 = Geo3()             # <<<<<<<<<<<<<<
  *                 geo3 = deref(self._p).centroid_geo3s()
  *                 new_geo3.clone(&geo3)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 542, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 584, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __pyx_v_new_geo3 = ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_t_1);
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":543
+    /* "hyo2/enc/lib/s57/s57.pyx":585
  *             if len(self.geo3s) > 0:
  *                 new_geo3 = Geo3()
  *                 geo3 = deref(self._p).centroid_geo3s()             # <<<<<<<<<<<<<<
@@ -17815,22 +17909,22 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8centroid___ge
       __pyx_t_5 = (*__pyx_v_self->_p).centroid_geo3s();
     } catch(...) {
       __Pyx_CppExn2PyErr();
-      __PYX_ERR(1, 543, __pyx_L1_error)
+      __PYX_ERR(1, 585, __pyx_L1_error)
     }
     __pyx_v_geo3 = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_5);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":544
+    /* "hyo2/enc/lib/s57/s57.pyx":586
  *                 new_geo3 = Geo3()
  *                 geo3 = deref(self._p).centroid_geo3s()
  *                 new_geo3.clone(&geo3)             # <<<<<<<<<<<<<<
  *                 return new_geo3
  * 
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_v_new_geo3->__pyx_vtab)->clone(__pyx_v_new_geo3, (&__pyx_v_geo3)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 544, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_v_new_geo3->__pyx_vtab)->clone(__pyx_v_new_geo3, (&__pyx_v_geo3)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 586, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":545
+    /* "hyo2/enc/lib/s57/s57.pyx":587
  *                 geo3 = deref(self._p).centroid_geo3s()
  *                 new_geo3.clone(&geo3)
  *                 return new_geo3             # <<<<<<<<<<<<<<
@@ -17842,7 +17936,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8centroid___ge
     __pyx_r = ((PyObject *)__pyx_v_new_geo3);
     goto __pyx_L0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":541
+    /* "hyo2/enc/lib/s57/s57.pyx":583
  * 
  *             # if we didn't find, it might be a sounding feature (geo3 points)
  *             if len(self.geo3s) > 0:             # <<<<<<<<<<<<<<
@@ -17851,20 +17945,20 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8centroid___ge
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":547
+  /* "hyo2/enc/lib/s57/s57.pyx":589
  *                 return new_geo3
  * 
  *             raise RuntimeError("unable to retrieve points to calculate centroid")             # <<<<<<<<<<<<<<
  * 
  *     def __str__(self):
  */
-  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_builtin_RuntimeError, __pyx_tuple_, NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 547, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_Call(__pyx_builtin_RuntimeError, __pyx_tuple_, NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 589, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_Raise(__pyx_t_1, 0, 0, 0);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-  __PYX_ERR(1, 547, __pyx_L1_error)
+  __PYX_ERR(1, 589, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":529
+  /* "hyo2/enc/lib/s57/s57.pyx":571
  * 
  *     property centroid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -17885,7 +17979,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_8centroid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":549
+/* "hyo2/enc/lib/s57/s57.pyx":591
  *             raise RuntimeError("unable to retrieve points to calculate centroid")
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -17918,7 +18012,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":550
+  /* "hyo2/enc/lib/s57/s57.pyx":592
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -17930,15 +18024,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 550, __pyx_L1_error)
+    __PYX_ERR(1, 592, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 550, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 592, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":549
+  /* "hyo2/enc/lib/s57/s57.pyx":591
  *             raise RuntimeError("unable to retrieve points to calculate centroid")
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -17957,7 +18051,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_4__str__(struc
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":552
+/* "hyo2/enc/lib/s57/s57.pyx":594
  *         return deref(self._p).info().decode()
  * 
  *     def feature_info(self):             # <<<<<<<<<<<<<<
@@ -18030,7 +18124,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("feature_info", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":553
+  /* "hyo2/enc/lib/s57/s57.pyx":595
  * 
  *     def feature_info(self):
  *         msg = str()             # <<<<<<<<<<<<<<
@@ -18040,68 +18134,68 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
   __Pyx_INCREF(__pyx_kp_s__2);
   __pyx_v_msg = __pyx_kp_s__2;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":555
+  /* "hyo2/enc/lib/s57/s57.pyx":597
  *         msg = str()
  * 
  *         msg += "object code: [%s] %s (%s)\n\n" % (self.code, self.acronym, self.label)             # <<<<<<<<<<<<<<
  * 
  *         msg += "attributes:\n"
  */
-  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_code); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 555, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_code); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 597, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_acronym); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 555, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_acronym); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 597, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_label); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 555, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_label); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 597, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
-  __pyx_t_4 = PyTuple_New(3); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 555, __pyx_L1_error)
+  __pyx_t_4 = PyTuple_New(3); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 597, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_GIVEREF(__pyx_t_1);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 0, __pyx_t_1)) __PYX_ERR(1, 555, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 0, __pyx_t_1)) __PYX_ERR(1, 597, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_2);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 1, __pyx_t_2)) __PYX_ERR(1, 555, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 1, __pyx_t_2)) __PYX_ERR(1, 597, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_3);
-  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 2, __pyx_t_3)) __PYX_ERR(1, 555, __pyx_L1_error);
+  if (__Pyx_PyTuple_SET_ITEM(__pyx_t_4, 2, __pyx_t_3)) __PYX_ERR(1, 597, __pyx_L1_error);
   __pyx_t_1 = 0;
   __pyx_t_2 = 0;
   __pyx_t_3 = 0;
-  __pyx_t_3 = __Pyx_PyString_Format(__pyx_kp_s_object_code_s_s_s, __pyx_t_4); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 555, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyString_Format(__pyx_kp_s_object_code_s_s_s, __pyx_t_4); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 597, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-  __pyx_t_4 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_t_3); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 555, __pyx_L1_error)
+  __pyx_t_4 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_t_3); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 597, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __Pyx_DECREF_SET(__pyx_v_msg, __pyx_t_4);
   __pyx_t_4 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":557
+  /* "hyo2/enc/lib/s57/s57.pyx":599
  *         msg += "object code: [%s] %s (%s)\n\n" % (self.code, self.acronym, self.label)
  * 
  *         msg += "attributes:\n"             # <<<<<<<<<<<<<<
  *         for attr in self.attributes:
  *             msg += "> [%s] %s (%s): %s\n" % (attr.code, attr.acronym, attr.name, attr.value)
  */
-  __pyx_t_4 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_kp_s_attributes); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 557, __pyx_L1_error)
+  __pyx_t_4 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_kp_s_attributes); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 599, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_DECREF_SET(__pyx_v_msg, __pyx_t_4);
   __pyx_t_4 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":558
+  /* "hyo2/enc/lib/s57/s57.pyx":600
  * 
  *         msg += "attributes:\n"
  *         for attr in self.attributes:             # <<<<<<<<<<<<<<
  *             msg += "> [%s] %s (%s): %s\n" % (attr.code, attr.acronym, attr.name, attr.value)
  * 
  */
-  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_attributes_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 558, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_attributes_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 600, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   if (likely(PyList_CheckExact(__pyx_t_4)) || PyTuple_CheckExact(__pyx_t_4)) {
     __pyx_t_3 = __pyx_t_4; __Pyx_INCREF(__pyx_t_3);
     __pyx_t_5 = 0;
     __pyx_t_6 = NULL;
   } else {
-    __pyx_t_5 = -1; __pyx_t_3 = PyObject_GetIter(__pyx_t_4); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 558, __pyx_L1_error)
+    __pyx_t_5 = -1; __pyx_t_3 = PyObject_GetIter(__pyx_t_4); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 600, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    __pyx_t_6 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(1, 558, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(1, 600, __pyx_L1_error)
   }
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
   for (;;) {
@@ -18110,28 +18204,28 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
         {
           Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_3);
           #if !CYTHON_ASSUME_SAFE_MACROS
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 558, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 600, __pyx_L1_error)
           #endif
           if (__pyx_t_5 >= __pyx_temp) break;
         }
         #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-        __pyx_t_4 = PyList_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_4); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 558, __pyx_L1_error)
+        __pyx_t_4 = PyList_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_4); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 600, __pyx_L1_error)
         #else
-        __pyx_t_4 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 558, __pyx_L1_error)
+        __pyx_t_4 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 600, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
         #endif
       } else {
         {
           Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_3);
           #if !CYTHON_ASSUME_SAFE_MACROS
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 558, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 600, __pyx_L1_error)
           #endif
           if (__pyx_t_5 >= __pyx_temp) break;
         }
         #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-        __pyx_t_4 = PyTuple_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_4); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 558, __pyx_L1_error)
+        __pyx_t_4 = PyTuple_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_4); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 600, __pyx_L1_error)
         #else
-        __pyx_t_4 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 558, __pyx_L1_error)
+        __pyx_t_4 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 600, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
         #endif
       }
@@ -18141,7 +18235,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
         PyObject* exc_type = PyErr_Occurred();
         if (exc_type) {
           if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-          else __PYX_ERR(1, 558, __pyx_L1_error)
+          else __PYX_ERR(1, 600, __pyx_L1_error)
         }
         break;
       }
@@ -18150,45 +18244,45 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
     __Pyx_XDECREF_SET(__pyx_v_attr, __pyx_t_4);
     __pyx_t_4 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":559
+    /* "hyo2/enc/lib/s57/s57.pyx":601
  *         msg += "attributes:\n"
  *         for attr in self.attributes:
  *             msg += "> [%s] %s (%s): %s\n" % (attr.code, attr.acronym, attr.name, attr.value)             # <<<<<<<<<<<<<<
  * 
  *         geo2s = self.geo2s
  */
-    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_attr, __pyx_n_s_code); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 559, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_attr, __pyx_n_s_code); if (unlikely(!__pyx_t_4)) __PYX_ERR(1, 601, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_attr, __pyx_n_s_acronym); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 559, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_v_attr, __pyx_n_s_acronym); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 601, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_attr, __pyx_n_s_name); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 559, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_attr, __pyx_n_s_name); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 601, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_attr, __pyx_n_s_value); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 559, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_attr, __pyx_n_s_value); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 601, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
-    __pyx_t_8 = PyTuple_New(4); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 559, __pyx_L1_error)
+    __pyx_t_8 = PyTuple_New(4); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 601, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_GIVEREF(__pyx_t_4);
-    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_8, 0, __pyx_t_4)) __PYX_ERR(1, 559, __pyx_L1_error);
+    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_8, 0, __pyx_t_4)) __PYX_ERR(1, 601, __pyx_L1_error);
     __Pyx_GIVEREF(__pyx_t_2);
-    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_8, 1, __pyx_t_2)) __PYX_ERR(1, 559, __pyx_L1_error);
+    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_8, 1, __pyx_t_2)) __PYX_ERR(1, 601, __pyx_L1_error);
     __Pyx_GIVEREF(__pyx_t_1);
-    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_8, 2, __pyx_t_1)) __PYX_ERR(1, 559, __pyx_L1_error);
+    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_8, 2, __pyx_t_1)) __PYX_ERR(1, 601, __pyx_L1_error);
     __Pyx_GIVEREF(__pyx_t_7);
-    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_8, 3, __pyx_t_7)) __PYX_ERR(1, 559, __pyx_L1_error);
+    if (__Pyx_PyTuple_SET_ITEM(__pyx_t_8, 3, __pyx_t_7)) __PYX_ERR(1, 601, __pyx_L1_error);
     __pyx_t_4 = 0;
     __pyx_t_2 = 0;
     __pyx_t_1 = 0;
     __pyx_t_7 = 0;
-    __pyx_t_7 = __Pyx_PyString_Format(__pyx_kp_s_s_s_s_s, __pyx_t_8); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 559, __pyx_L1_error)
+    __pyx_t_7 = __Pyx_PyString_Format(__pyx_kp_s_s_s_s_s, __pyx_t_8); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 601, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_7);
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    __pyx_t_8 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_t_7); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 559, __pyx_L1_error)
+    __pyx_t_8 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_t_7); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 601, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF_SET(__pyx_v_msg, __pyx_t_8);
     __pyx_t_8 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":558
+    /* "hyo2/enc/lib/s57/s57.pyx":600
  * 
  *         msg += "attributes:\n"
  *         for attr in self.attributes:             # <<<<<<<<<<<<<<
@@ -18198,63 +18292,63 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
   }
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":561
+  /* "hyo2/enc/lib/s57/s57.pyx":603
  *             msg += "> [%s] %s (%s): %s\n" % (attr.code, attr.acronym, attr.name, attr.value)
  * 
  *         geo2s = self.geo2s             # <<<<<<<<<<<<<<
  *         geo3s = self.geo3s
  *         if (len(geo2s) > 0) or (len(geo3s) > 0):
  */
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_geo2s); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 561, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_geo2s); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 603, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_v_geo2s = __pyx_t_3;
   __pyx_t_3 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":562
+  /* "hyo2/enc/lib/s57/s57.pyx":604
  * 
  *         geo2s = self.geo2s
  *         geo3s = self.geo3s             # <<<<<<<<<<<<<<
  *         if (len(geo2s) > 0) or (len(geo3s) > 0):
  *             msg += "\npoints:\n"
  */
-  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_geo3s); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 562, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_geo3s); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 604, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __pyx_v_geo3s = __pyx_t_3;
   __pyx_t_3 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":563
+  /* "hyo2/enc/lib/s57/s57.pyx":605
  *         geo2s = self.geo2s
  *         geo3s = self.geo3s
  *         if (len(geo2s) > 0) or (len(geo3s) > 0):             # <<<<<<<<<<<<<<
  *             msg += "\npoints:\n"
  *             for geo2 in geo2s:
  */
-  __pyx_t_5 = PyObject_Length(__pyx_v_geo2s); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 563, __pyx_L1_error)
+  __pyx_t_5 = PyObject_Length(__pyx_v_geo2s); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 605, __pyx_L1_error)
   __pyx_t_10 = (__pyx_t_5 > 0);
   if (!__pyx_t_10) {
   } else {
     __pyx_t_9 = __pyx_t_10;
     goto __pyx_L7_bool_binop_done;
   }
-  __pyx_t_5 = PyObject_Length(__pyx_v_geo3s); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 563, __pyx_L1_error)
+  __pyx_t_5 = PyObject_Length(__pyx_v_geo3s); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 605, __pyx_L1_error)
   __pyx_t_10 = (__pyx_t_5 > 0);
   __pyx_t_9 = __pyx_t_10;
   __pyx_L7_bool_binop_done:;
   if (__pyx_t_9) {
 
-    /* "hyo2/enc/lib/s57/s57.pyx":564
+    /* "hyo2/enc/lib/s57/s57.pyx":606
  *         geo3s = self.geo3s
  *         if (len(geo2s) > 0) or (len(geo3s) > 0):
  *             msg += "\npoints:\n"             # <<<<<<<<<<<<<<
  *             for geo2 in geo2s:
  *                 msg += "> (%s, %s)\n" % (geo2.x, geo2.y)
  */
-    __pyx_t_3 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_kp_s_points); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 564, __pyx_L1_error)
+    __pyx_t_3 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_kp_s_points); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 606, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF_SET(__pyx_v_msg, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":565
+    /* "hyo2/enc/lib/s57/s57.pyx":607
  *         if (len(geo2s) > 0) or (len(geo3s) > 0):
  *             msg += "\npoints:\n"
  *             for geo2 in geo2s:             # <<<<<<<<<<<<<<
@@ -18266,9 +18360,9 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
       __pyx_t_5 = 0;
       __pyx_t_6 = NULL;
     } else {
-      __pyx_t_5 = -1; __pyx_t_3 = PyObject_GetIter(__pyx_v_geo2s); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 565, __pyx_L1_error)
+      __pyx_t_5 = -1; __pyx_t_3 = PyObject_GetIter(__pyx_v_geo2s); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 607, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_6 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(1, 565, __pyx_L1_error)
+      __pyx_t_6 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(1, 607, __pyx_L1_error)
     }
     for (;;) {
       if (likely(!__pyx_t_6)) {
@@ -18276,28 +18370,28 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
           {
             Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_3);
             #if !CYTHON_ASSUME_SAFE_MACROS
-            if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 565, __pyx_L1_error)
+            if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 607, __pyx_L1_error)
             #endif
             if (__pyx_t_5 >= __pyx_temp) break;
           }
           #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-          __pyx_t_8 = PyList_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_8); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 565, __pyx_L1_error)
+          __pyx_t_8 = PyList_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_8); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 607, __pyx_L1_error)
           #else
-          __pyx_t_8 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 565, __pyx_L1_error)
+          __pyx_t_8 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 607, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_8);
           #endif
         } else {
           {
             Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_3);
             #if !CYTHON_ASSUME_SAFE_MACROS
-            if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 565, __pyx_L1_error)
+            if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 607, __pyx_L1_error)
             #endif
             if (__pyx_t_5 >= __pyx_temp) break;
           }
           #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-          __pyx_t_8 = PyTuple_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_8); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 565, __pyx_L1_error)
+          __pyx_t_8 = PyTuple_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_8); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 607, __pyx_L1_error)
           #else
-          __pyx_t_8 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 565, __pyx_L1_error)
+          __pyx_t_8 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 607, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_8);
           #endif
         }
@@ -18307,7 +18401,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
           PyObject* exc_type = PyErr_Occurred();
           if (exc_type) {
             if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-            else __PYX_ERR(1, 565, __pyx_L1_error)
+            else __PYX_ERR(1, 607, __pyx_L1_error)
           }
           break;
         }
@@ -18316,35 +18410,35 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
       __Pyx_XDECREF_SET(__pyx_v_geo2, __pyx_t_8);
       __pyx_t_8 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":566
+      /* "hyo2/enc/lib/s57/s57.pyx":608
  *             msg += "\npoints:\n"
  *             for geo2 in geo2s:
  *                 msg += "> (%s, %s)\n" % (geo2.x, geo2.y)             # <<<<<<<<<<<<<<
  *             for geo3 in geo3s:
  *                 msg += "> (%s, %s, %s)\n" % (geo3.x, geo3.y, geo3.z)
  */
-      __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_geo2, __pyx_n_s_x); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 566, __pyx_L1_error)
+      __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_geo2, __pyx_n_s_x); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 608, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_8);
-      __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_geo2, __pyx_n_s_y); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 566, __pyx_L1_error)
+      __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_geo2, __pyx_n_s_y); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 608, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
-      __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 566, __pyx_L1_error)
+      __pyx_t_1 = PyTuple_New(2); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 608, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_GIVEREF(__pyx_t_8);
-      if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_t_8)) __PYX_ERR(1, 566, __pyx_L1_error);
+      if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 0, __pyx_t_8)) __PYX_ERR(1, 608, __pyx_L1_error);
       __Pyx_GIVEREF(__pyx_t_7);
-      if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_t_7)) __PYX_ERR(1, 566, __pyx_L1_error);
+      if (__Pyx_PyTuple_SET_ITEM(__pyx_t_1, 1, __pyx_t_7)) __PYX_ERR(1, 608, __pyx_L1_error);
       __pyx_t_8 = 0;
       __pyx_t_7 = 0;
-      __pyx_t_7 = __Pyx_PyString_Format(__pyx_kp_s_s_s, __pyx_t_1); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 566, __pyx_L1_error)
+      __pyx_t_7 = __Pyx_PyString_Format(__pyx_kp_s_s_s, __pyx_t_1); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 608, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      __pyx_t_1 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_t_7); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 566, __pyx_L1_error)
+      __pyx_t_1 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_t_7); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 608, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
       __Pyx_DECREF_SET(__pyx_v_msg, __pyx_t_1);
       __pyx_t_1 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":565
+      /* "hyo2/enc/lib/s57/s57.pyx":607
  *         if (len(geo2s) > 0) or (len(geo3s) > 0):
  *             msg += "\npoints:\n"
  *             for geo2 in geo2s:             # <<<<<<<<<<<<<<
@@ -18354,7 +18448,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
     }
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":567
+    /* "hyo2/enc/lib/s57/s57.pyx":609
  *             for geo2 in geo2s:
  *                 msg += "> (%s, %s)\n" % (geo2.x, geo2.y)
  *             for geo3 in geo3s:             # <<<<<<<<<<<<<<
@@ -18366,9 +18460,9 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
       __pyx_t_5 = 0;
       __pyx_t_6 = NULL;
     } else {
-      __pyx_t_5 = -1; __pyx_t_3 = PyObject_GetIter(__pyx_v_geo3s); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 567, __pyx_L1_error)
+      __pyx_t_5 = -1; __pyx_t_3 = PyObject_GetIter(__pyx_v_geo3s); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 609, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
-      __pyx_t_6 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(1, 567, __pyx_L1_error)
+      __pyx_t_6 = __Pyx_PyObject_GetIterNextFunc(__pyx_t_3); if (unlikely(!__pyx_t_6)) __PYX_ERR(1, 609, __pyx_L1_error)
     }
     for (;;) {
       if (likely(!__pyx_t_6)) {
@@ -18376,28 +18470,28 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
           {
             Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_3);
             #if !CYTHON_ASSUME_SAFE_MACROS
-            if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 567, __pyx_L1_error)
+            if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 609, __pyx_L1_error)
             #endif
             if (__pyx_t_5 >= __pyx_temp) break;
           }
           #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-          __pyx_t_1 = PyList_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_1); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 567, __pyx_L1_error)
+          __pyx_t_1 = PyList_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_1); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 609, __pyx_L1_error)
           #else
-          __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 567, __pyx_L1_error)
+          __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 609, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_1);
           #endif
         } else {
           {
             Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_3);
             #if !CYTHON_ASSUME_SAFE_MACROS
-            if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 567, __pyx_L1_error)
+            if (unlikely((__pyx_temp < 0))) __PYX_ERR(1, 609, __pyx_L1_error)
             #endif
             if (__pyx_t_5 >= __pyx_temp) break;
           }
           #if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
-          __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_1); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 567, __pyx_L1_error)
+          __pyx_t_1 = PyTuple_GET_ITEM(__pyx_t_3, __pyx_t_5); __Pyx_INCREF(__pyx_t_1); __pyx_t_5++; if (unlikely((0 < 0))) __PYX_ERR(1, 609, __pyx_L1_error)
           #else
-          __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 567, __pyx_L1_error)
+          __pyx_t_1 = __Pyx_PySequence_ITEM(__pyx_t_3, __pyx_t_5); __pyx_t_5++; if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 609, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_1);
           #endif
         }
@@ -18407,7 +18501,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
           PyObject* exc_type = PyErr_Occurred();
           if (exc_type) {
             if (likely(__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) PyErr_Clear();
-            else __PYX_ERR(1, 567, __pyx_L1_error)
+            else __PYX_ERR(1, 609, __pyx_L1_error)
           }
           break;
         }
@@ -18416,40 +18510,40 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
       __Pyx_XDECREF_SET(__pyx_v_geo3, __pyx_t_1);
       __pyx_t_1 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":568
+      /* "hyo2/enc/lib/s57/s57.pyx":610
  *                 msg += "> (%s, %s)\n" % (geo2.x, geo2.y)
  *             for geo3 in geo3s:
  *                 msg += "> (%s, %s, %s)\n" % (geo3.x, geo3.y, geo3.z)             # <<<<<<<<<<<<<<
  *             msg += "\ncentroid: %s\n" % self.centroid
  * 
  */
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_geo3, __pyx_n_s_x); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 568, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_v_geo3, __pyx_n_s_x); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 610, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_geo3, __pyx_n_s_y); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 568, __pyx_L1_error)
+      __pyx_t_7 = __Pyx_PyObject_GetAttrStr(__pyx_v_geo3, __pyx_n_s_y); if (unlikely(!__pyx_t_7)) __PYX_ERR(1, 610, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_7);
-      __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_geo3, __pyx_n_s_z); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 568, __pyx_L1_error)
+      __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_geo3, __pyx_n_s_z); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 610, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_8);
-      __pyx_t_2 = PyTuple_New(3); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 568, __pyx_L1_error)
+      __pyx_t_2 = PyTuple_New(3); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 610, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_GIVEREF(__pyx_t_1);
-      if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_t_1)) __PYX_ERR(1, 568, __pyx_L1_error);
+      if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 0, __pyx_t_1)) __PYX_ERR(1, 610, __pyx_L1_error);
       __Pyx_GIVEREF(__pyx_t_7);
-      if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_t_7)) __PYX_ERR(1, 568, __pyx_L1_error);
+      if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 1, __pyx_t_7)) __PYX_ERR(1, 610, __pyx_L1_error);
       __Pyx_GIVEREF(__pyx_t_8);
-      if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 2, __pyx_t_8)) __PYX_ERR(1, 568, __pyx_L1_error);
+      if (__Pyx_PyTuple_SET_ITEM(__pyx_t_2, 2, __pyx_t_8)) __PYX_ERR(1, 610, __pyx_L1_error);
       __pyx_t_1 = 0;
       __pyx_t_7 = 0;
       __pyx_t_8 = 0;
-      __pyx_t_8 = __Pyx_PyString_Format(__pyx_kp_s_s_s_s, __pyx_t_2); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 568, __pyx_L1_error)
+      __pyx_t_8 = __Pyx_PyString_Format(__pyx_kp_s_s_s_s, __pyx_t_2); if (unlikely(!__pyx_t_8)) __PYX_ERR(1, 610, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_8);
       __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-      __pyx_t_2 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_t_8); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 568, __pyx_L1_error)
+      __pyx_t_2 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_t_8); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 610, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
       __Pyx_DECREF_SET(__pyx_v_msg, __pyx_t_2);
       __pyx_t_2 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":567
+      /* "hyo2/enc/lib/s57/s57.pyx":609
  *             for geo2 in geo2s:
  *                 msg += "> (%s, %s)\n" % (geo2.x, geo2.y)
  *             for geo3 in geo3s:             # <<<<<<<<<<<<<<
@@ -18459,25 +18553,25 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
     }
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":569
+    /* "hyo2/enc/lib/s57/s57.pyx":611
  *             for geo3 in geo3s:
  *                 msg += "> (%s, %s, %s)\n" % (geo3.x, geo3.y, geo3.z)
  *             msg += "\ncentroid: %s\n" % self.centroid             # <<<<<<<<<<<<<<
  * 
  *         return msg
  */
-    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_centroid); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 569, __pyx_L1_error)
+    __pyx_t_3 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_n_s_centroid); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 611, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
-    __pyx_t_2 = __Pyx_PyString_FormatSafe(__pyx_kp_s_centroid_s, __pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 569, __pyx_L1_error)
+    __pyx_t_2 = __Pyx_PyString_FormatSafe(__pyx_kp_s_centroid_s, __pyx_t_3); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 611, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_2);
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    __pyx_t_3 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 569, __pyx_L1_error)
+    __pyx_t_3 = PyNumber_InPlaceAdd(__pyx_v_msg, __pyx_t_2); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 611, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF_SET(__pyx_v_msg, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":563
+    /* "hyo2/enc/lib/s57/s57.pyx":605
  *         geo2s = self.geo2s
  *         geo3s = self.geo3s
  *         if (len(geo2s) > 0) or (len(geo3s) > 0):             # <<<<<<<<<<<<<<
@@ -18486,7 +18580,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":571
+  /* "hyo2/enc/lib/s57/s57.pyx":613
  *             msg += "\ncentroid: %s\n" % self.centroid
  * 
  *         return msg             # <<<<<<<<<<<<<<
@@ -18498,7 +18592,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_6feature_info(
   __pyx_r = __pyx_v_msg;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":552
+  /* "hyo2/enc/lib/s57/s57.pyx":594
  *         return deref(self._p).info().decode()
  * 
  *     def feature_info(self):             # <<<<<<<<<<<<<<
@@ -18742,8 +18836,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_10__setstate_c
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":575
- * cdef class S57Record11:
+/* "hyo2/enc/lib/s57/s57.pyx":619
+ *     cdef clone(self, _S57Record11* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record11())
@@ -18777,7 +18871,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record11 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":576
+  /* "hyo2/enc/lib/s57/s57.pyx":620
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record11())             # <<<<<<<<<<<<<<
@@ -18786,8 +18880,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record11());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":575
- * cdef class S57Record11:
+  /* "hyo2/enc/lib/s57/s57.pyx":619
+ *     cdef clone(self, _S57Record11* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record11())
@@ -18799,7 +18893,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":578
+/* "hyo2/enc/lib/s57/s57.pyx":622
  *         self._p.reset(new _S57Record11())
  * 
  *     cdef clone(self, _S57Record11* ptr):             # <<<<<<<<<<<<<<
@@ -18812,7 +18906,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":579
+  /* "hyo2/enc/lib/s57/s57.pyx":623
  * 
  *     cdef clone(self, _S57Record11* ptr):
  *         self._p.reset(new _S57Record11(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -18821,7 +18915,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record11((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":578
+  /* "hyo2/enc/lib/s57/s57.pyx":622
  *         self._p.reset(new _S57Record11())
  * 
  *     cdef clone(self, _S57Record11* ptr):             # <<<<<<<<<<<<<<
@@ -18836,7 +18930,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":581
+/* "hyo2/enc/lib/s57/s57.pyx":625
  *         self._p.reset(new _S57Record11(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -18893,7 +18987,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":582
+  /* "hyo2/enc/lib/s57/s57.pyx":626
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -18904,10 +18998,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 582, __pyx_L1_error)
+    __PYX_ERR(1, 626, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":581
+  /* "hyo2/enc/lib/s57/s57.pyx":625
  *         self._p.reset(new _S57Record11(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -18927,7 +19021,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":585
+/* "hyo2/enc/lib/s57/s57.pyx":629
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -18959,7 +19053,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":586
+  /* "hyo2/enc/lib/s57/s57.pyx":630
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -18967,13 +19061,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 586, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 630, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":585
+  /* "hyo2/enc/lib/s57/s57.pyx":629
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -18992,7 +19086,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":587
+/* "hyo2/enc/lib/s57/s57.pyx":631
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -19013,7 +19107,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 587, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 631, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -19031,7 +19125,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record11 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":588
+  /* "hyo2/enc/lib/s57/s57.pyx":632
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -19040,7 +19134,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":587
+  /* "hyo2/enc/lib/s57/s57.pyx":631
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -19053,7 +19147,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":590
+/* "hyo2/enc/lib/s57/s57.pyx":634
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -19086,7 +19180,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":591
+  /* "hyo2/enc/lib/s57/s57.pyx":635
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -19098,15 +19192,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 591, __pyx_L1_error)
+    __PYX_ERR(1, 635, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 591, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 635, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":590
+  /* "hyo2/enc/lib/s57/s57.pyx":634
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -19339,8 +19433,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":595
- * cdef class S57Record12:
+/* "hyo2/enc/lib/s57/s57.pyx":641
+ *     cdef clone(self, _S57Record12* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record12())
@@ -19374,7 +19468,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record12 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":596
+  /* "hyo2/enc/lib/s57/s57.pyx":642
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record12())             # <<<<<<<<<<<<<<
@@ -19383,8 +19477,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record12());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":595
- * cdef class S57Record12:
+  /* "hyo2/enc/lib/s57/s57.pyx":641
+ *     cdef clone(self, _S57Record12* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record12())
@@ -19396,7 +19490,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":598
+/* "hyo2/enc/lib/s57/s57.pyx":644
  *         self._p.reset(new _S57Record12())
  * 
  *     cdef clone(self, _S57Record12* ptr):             # <<<<<<<<<<<<<<
@@ -19409,7 +19503,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":599
+  /* "hyo2/enc/lib/s57/s57.pyx":645
  * 
  *     cdef clone(self, _S57Record12* ptr):
  *         self._p.reset(new _S57Record12(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -19418,7 +19512,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record12((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":598
+  /* "hyo2/enc/lib/s57/s57.pyx":644
  *         self._p.reset(new _S57Record12())
  * 
  *     cdef clone(self, _S57Record12* ptr):             # <<<<<<<<<<<<<<
@@ -19433,7 +19527,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":601
+/* "hyo2/enc/lib/s57/s57.pyx":647
  *         self._p.reset(new _S57Record12(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -19490,7 +19584,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":602
+  /* "hyo2/enc/lib/s57/s57.pyx":648
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -19501,10 +19595,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 602, __pyx_L1_error)
+    __PYX_ERR(1, 648, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":601
+  /* "hyo2/enc/lib/s57/s57.pyx":647
  *         self._p.reset(new _S57Record12(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -19524,7 +19618,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":605
+/* "hyo2/enc/lib/s57/s57.pyx":651
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -19556,7 +19650,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":606
+  /* "hyo2/enc/lib/s57/s57.pyx":652
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -19564,13 +19658,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 606, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 652, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":605
+  /* "hyo2/enc/lib/s57/s57.pyx":651
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -19589,7 +19683,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":607
+/* "hyo2/enc/lib/s57/s57.pyx":653
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -19610,7 +19704,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 607, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 653, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -19628,7 +19722,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record12 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":608
+  /* "hyo2/enc/lib/s57/s57.pyx":654
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -19637,7 +19731,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":607
+  /* "hyo2/enc/lib/s57/s57.pyx":653
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -19650,7 +19744,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":610
+/* "hyo2/enc/lib/s57/s57.pyx":656
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -19683,7 +19777,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":611
+  /* "hyo2/enc/lib/s57/s57.pyx":657
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -19695,15 +19789,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 611, __pyx_L1_error)
+    __PYX_ERR(1, 657, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 611, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 657, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":610
+  /* "hyo2/enc/lib/s57/s57.pyx":656
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -19936,8 +20030,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":615
- * cdef class S57Record13:
+/* "hyo2/enc/lib/s57/s57.pyx":663
+ *     cdef clone(self, _S57Record13* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record13())
@@ -19971,7 +20065,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record13 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":616
+  /* "hyo2/enc/lib/s57/s57.pyx":664
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record13())             # <<<<<<<<<<<<<<
@@ -19980,8 +20074,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record13());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":615
- * cdef class S57Record13:
+  /* "hyo2/enc/lib/s57/s57.pyx":663
+ *     cdef clone(self, _S57Record13* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record13())
@@ -19993,7 +20087,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":618
+/* "hyo2/enc/lib/s57/s57.pyx":666
  *         self._p.reset(new _S57Record13())
  * 
  *     cdef clone(self, _S57Record13* ptr):             # <<<<<<<<<<<<<<
@@ -20006,7 +20100,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":619
+  /* "hyo2/enc/lib/s57/s57.pyx":667
  * 
  *     cdef clone(self, _S57Record13* ptr):
  *         self._p.reset(new _S57Record13(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -20015,7 +20109,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record13((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":618
+  /* "hyo2/enc/lib/s57/s57.pyx":666
  *         self._p.reset(new _S57Record13())
  * 
  *     cdef clone(self, _S57Record13* ptr):             # <<<<<<<<<<<<<<
@@ -20030,7 +20124,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":621
+/* "hyo2/enc/lib/s57/s57.pyx":669
  *         self._p.reset(new _S57Record13(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -20087,7 +20181,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":622
+  /* "hyo2/enc/lib/s57/s57.pyx":670
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -20098,10 +20192,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 622, __pyx_L1_error)
+    __PYX_ERR(1, 670, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":621
+  /* "hyo2/enc/lib/s57/s57.pyx":669
  *         self._p.reset(new _S57Record13(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -20121,7 +20215,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":625
+/* "hyo2/enc/lib/s57/s57.pyx":673
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -20153,7 +20247,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":626
+  /* "hyo2/enc/lib/s57/s57.pyx":674
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -20161,13 +20255,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 626, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 674, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":625
+  /* "hyo2/enc/lib/s57/s57.pyx":673
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -20186,7 +20280,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":627
+/* "hyo2/enc/lib/s57/s57.pyx":675
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -20207,7 +20301,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 627, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 675, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -20225,7 +20319,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record13 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":628
+  /* "hyo2/enc/lib/s57/s57.pyx":676
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -20234,7 +20328,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":627
+  /* "hyo2/enc/lib/s57/s57.pyx":675
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -20247,7 +20341,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":630
+/* "hyo2/enc/lib/s57/s57.pyx":678
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -20280,7 +20374,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":631
+  /* "hyo2/enc/lib/s57/s57.pyx":679
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -20292,15 +20386,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 631, __pyx_L1_error)
+    __PYX_ERR(1, 679, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 631, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 679, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":630
+  /* "hyo2/enc/lib/s57/s57.pyx":678
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -20533,8 +20627,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":635
- * cdef class S57Record14:
+/* "hyo2/enc/lib/s57/s57.pyx":685
+ *     cdef clone(self, _S57Record14* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record14())
@@ -20568,7 +20662,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_1__cinit__(PyObject 
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record14 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":636
+  /* "hyo2/enc/lib/s57/s57.pyx":686
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57Record14())             # <<<<<<<<<<<<<<
@@ -20577,8 +20671,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14___cinit__(struct __p
  */
   __pyx_v_self->_p.reset(new hyo::S57Record14());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":635
- * cdef class S57Record14:
+  /* "hyo2/enc/lib/s57/s57.pyx":685
+ *     cdef clone(self, _S57Record14* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57Record14())
@@ -20590,7 +20684,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14___cinit__(struct __p
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":638
+/* "hyo2/enc/lib/s57/s57.pyx":688
  *         self._p.reset(new _S57Record14())
  * 
  *     cdef clone(self, _S57Record14* ptr):             # <<<<<<<<<<<<<<
@@ -20603,7 +20697,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_clone(struct __
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":639
+  /* "hyo2/enc/lib/s57/s57.pyx":689
  * 
  *     cdef clone(self, _S57Record14* ptr):
  *         self._p.reset(new _S57Record14(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -20612,7 +20706,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_clone(struct __
  */
   __pyx_v_self->_p.reset(new hyo::S57Record14((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":638
+  /* "hyo2/enc/lib/s57/s57.pyx":688
  *         self._p.reset(new _S57Record14())
  * 
  *     cdef clone(self, _S57Record14* ptr):             # <<<<<<<<<<<<<<
@@ -20627,7 +20721,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_clone(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":641
+/* "hyo2/enc/lib/s57/s57.pyx":691
  *         self._p.reset(new _S57Record14(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -20684,7 +20778,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_2validate(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":642
+  /* "hyo2/enc/lib/s57/s57.pyx":692
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -20695,10 +20789,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_2validate(stru
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 642, __pyx_L1_error)
+    __PYX_ERR(1, 692, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":641
+  /* "hyo2/enc/lib/s57/s57.pyx":691
  *         self._p.reset(new _S57Record14(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -20718,7 +20812,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_2validate(stru
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":645
+/* "hyo2/enc/lib/s57/s57.pyx":695
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -20750,7 +20844,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_8is_valid___ge
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":646
+  /* "hyo2/enc/lib/s57/s57.pyx":696
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -20758,13 +20852,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_8is_valid___ge
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 646, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 696, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":645
+  /* "hyo2/enc/lib/s57/s57.pyx":695
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -20783,7 +20877,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_8is_valid___ge
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":647
+/* "hyo2/enc/lib/s57/s57.pyx":697
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -20804,7 +20898,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_8is_valid_3__set__(P
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 647, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 697, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -20822,7 +20916,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_8is_valid_3__set__(P
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record14 *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":648
+  /* "hyo2/enc/lib/s57/s57.pyx":698
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -20831,7 +20925,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_8is_valid_2__set__(s
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":647
+  /* "hyo2/enc/lib/s57/s57.pyx":697
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -20844,7 +20938,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_8is_valid_2__set__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":650
+/* "hyo2/enc/lib/s57/s57.pyx":700
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -20877,7 +20971,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_4__str__(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":651
+  /* "hyo2/enc/lib/s57/s57.pyx":701
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
@@ -20889,15 +20983,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_4__str__(struc
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 651, __pyx_L1_error)
+    __PYX_ERR(1, 701, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 651, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 701, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":650
+  /* "hyo2/enc/lib/s57/s57.pyx":700
  *             deref(self._p).is_valid = value
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -21130,8 +21224,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_8__setstate_cy
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":655
- * cdef class S57File:
+/* "hyo2/enc/lib/s57/s57.pyx":707
+ *     cdef clone(self, _S57File* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57File())
@@ -21165,7 +21259,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_7S57File_1__cinit__(PyObject *__py
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57File *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":656
+  /* "hyo2/enc/lib/s57/s57.pyx":708
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57File())             # <<<<<<<<<<<<<<
@@ -21174,8 +21268,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File___cinit__(struct __pyx_ob
  */
   __pyx_v_self->_p.reset(new hyo::S57File());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":655
- * cdef class S57File:
+  /* "hyo2/enc/lib/s57/s57.pyx":707
+ *     cdef clone(self, _S57File* ptr)
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57File())
@@ -21187,7 +21281,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File___cinit__(struct __pyx_ob
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":658
+/* "hyo2/enc/lib/s57/s57.pyx":710
  *         self._p.reset(new _S57File())
  * 
  *     cdef clone(self, _S57File* ptr):             # <<<<<<<<<<<<<<
@@ -21200,7 +21294,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_7S57File_clone(struct __pyx_o
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("clone", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":659
+  /* "hyo2/enc/lib/s57/s57.pyx":711
  * 
  *     cdef clone(self, _S57File* ptr):
  *         self._p.reset(new _S57File(deref(ptr)))             # <<<<<<<<<<<<<<
@@ -21209,7 +21303,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_7S57File_clone(struct __pyx_o
  */
   __pyx_v_self->_p.reset(new hyo::S57File((*__pyx_v_ptr)));
 
-  /* "hyo2/enc/lib/s57/s57.pyx":658
+  /* "hyo2/enc/lib/s57/s57.pyx":710
  *         self._p.reset(new _S57File())
  * 
  *     cdef clone(self, _S57File* ptr):             # <<<<<<<<<<<<<<
@@ -21224,7 +21318,7 @@ static PyObject *__pyx_f_4hyo2_3enc_3lib_3s57_3s57_7S57File_clone(struct __pyx_o
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":661
+/* "hyo2/enc/lib/s57/s57.pyx":713
  *         self._p.reset(new _S57File(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -21281,7 +21375,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_2validate(struct __
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("validate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":662
+  /* "hyo2/enc/lib/s57/s57.pyx":714
  * 
  *     def validate(self):
  *         deref(self._p).validate()             # <<<<<<<<<<<<<<
@@ -21292,10 +21386,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_2validate(struct __
     (*__pyx_v_self->_p).validate();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 662, __pyx_L1_error)
+    __PYX_ERR(1, 714, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":661
+  /* "hyo2/enc/lib/s57/s57.pyx":713
  *         self._p.reset(new _S57File(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
@@ -21315,7 +21409,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_2validate(struct __
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":665
+/* "hyo2/enc/lib/s57/s57.pyx":717
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -21347,7 +21441,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_8is_valid___get__(s
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":666
+  /* "hyo2/enc/lib/s57/s57.pyx":718
  *     property is_valid:
  *         def __get__(self):
  *             return deref(self._p).is_valid             # <<<<<<<<<<<<<<
@@ -21355,13 +21449,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_8is_valid___get__(s
  *             deref(self._p).is_valid = value
  */
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 666, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBool_FromLong((*__pyx_v_self->_p).is_valid); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 718, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":665
+  /* "hyo2/enc/lib/s57/s57.pyx":717
  * 
  *     property is_valid:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -21380,7 +21474,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_8is_valid___get__(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":667
+/* "hyo2/enc/lib/s57/s57.pyx":719
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -21401,7 +21495,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_7S57File_8is_valid_3__set__(PyObje
   __Pyx_RefNannySetupContext("__set__ (wrapper)", 0);
   __pyx_kwvalues = __Pyx_KwValues_VARARGS(__pyx_args, __pyx_nargs);
   assert(__pyx_arg_value); {
-    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 667, __pyx_L3_error)
+    __pyx_v_value = __Pyx_PyObject_IsTrue(__pyx_arg_value); if (unlikely((__pyx_v_value == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 719, __pyx_L3_error)
   }
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -21419,7 +21513,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_7S57File_8is_valid_3__set__(PyObje
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_8is_valid_2__set__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57File *__pyx_v_self, int __pyx_v_value) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":668
+  /* "hyo2/enc/lib/s57/s57.pyx":720
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):
  *             deref(self._p).is_valid = value             # <<<<<<<<<<<<<<
@@ -21428,7 +21522,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_8is_valid_2__set__(struct
  */
   (*__pyx_v_self->_p).is_valid = __pyx_v_value;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":667
+  /* "hyo2/enc/lib/s57/s57.pyx":719
  *         def __get__(self):
  *             return deref(self._p).is_valid
  *         def __set__(self, bint value):             # <<<<<<<<<<<<<<
@@ -21441,7 +21535,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_8is_valid_2__set__(struct
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":671
+/* "hyo2/enc/lib/s57/s57.pyx":723
  * 
  *     property rec01s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -21480,19 +21574,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec01s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":672
+  /* "hyo2/enc/lib/s57/s57.pyx":724
  *     property rec01s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec01s:
  *                 tmp = S57Record01()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 672, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 724, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":673
+  /* "hyo2/enc/lib/s57/s57.pyx":725
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec01s:             # <<<<<<<<<<<<<<
@@ -21507,39 +21601,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec01s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":674
+    /* "hyo2/enc/lib/s57/s57.pyx":726
  *             recs = list()
  *             for rec in deref(self._p).rec01s:
  *                 tmp = S57Record01()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 674, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 726, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record01 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":675
+    /* "hyo2/enc/lib/s57/s57.pyx":727
  *             for rec in deref(self._p).rec01s:
  *                 tmp = S57Record01()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record01 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 675, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record01 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 727, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":676
+    /* "hyo2/enc/lib/s57/s57.pyx":728
  *                 tmp = S57Record01()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 676, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 728, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":673
+    /* "hyo2/enc/lib/s57/s57.pyx":725
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec01s:             # <<<<<<<<<<<<<<
@@ -21548,7 +21642,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec01s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":677
+  /* "hyo2/enc/lib/s57/s57.pyx":729
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -21560,7 +21654,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec01s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":671
+  /* "hyo2/enc/lib/s57/s57.pyx":723
  * 
  *     property rec01s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -21581,7 +21675,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec01s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":680
+/* "hyo2/enc/lib/s57/s57.pyx":732
  * 
  *     property rec02s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -21620,19 +21714,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec02s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":681
+  /* "hyo2/enc/lib/s57/s57.pyx":733
  *     property rec02s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec02s:
  *                 tmp = S57Record02()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 681, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 733, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":682
+  /* "hyo2/enc/lib/s57/s57.pyx":734
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec02s:             # <<<<<<<<<<<<<<
@@ -21647,39 +21741,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec02s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":683
+    /* "hyo2/enc/lib/s57/s57.pyx":735
  *             recs = list()
  *             for rec in deref(self._p).rec02s:
  *                 tmp = S57Record02()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 683, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 735, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record02 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":684
+    /* "hyo2/enc/lib/s57/s57.pyx":736
  *             for rec in deref(self._p).rec02s:
  *                 tmp = S57Record02()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record02 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 684, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record02 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 736, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":685
+    /* "hyo2/enc/lib/s57/s57.pyx":737
  *                 tmp = S57Record02()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 685, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 737, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":682
+    /* "hyo2/enc/lib/s57/s57.pyx":734
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec02s:             # <<<<<<<<<<<<<<
@@ -21688,7 +21782,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec02s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":686
+  /* "hyo2/enc/lib/s57/s57.pyx":738
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -21700,7 +21794,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec02s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":680
+  /* "hyo2/enc/lib/s57/s57.pyx":732
  * 
  *     property rec02s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -21721,7 +21815,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec02s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":689
+/* "hyo2/enc/lib/s57/s57.pyx":741
  * 
  *     property rec03s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -21760,19 +21854,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec03s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":690
+  /* "hyo2/enc/lib/s57/s57.pyx":742
  *     property rec03s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec03s:
  *                 tmp = S57Record03()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 690, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 742, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":691
+  /* "hyo2/enc/lib/s57/s57.pyx":743
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec03s:             # <<<<<<<<<<<<<<
@@ -21787,39 +21881,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec03s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":692
+    /* "hyo2/enc/lib/s57/s57.pyx":744
  *             recs = list()
  *             for rec in deref(self._p).rec03s:
  *                 tmp = S57Record03()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 692, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 744, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record03 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":693
+    /* "hyo2/enc/lib/s57/s57.pyx":745
  *             for rec in deref(self._p).rec03s:
  *                 tmp = S57Record03()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record03 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 693, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record03 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 745, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":694
+    /* "hyo2/enc/lib/s57/s57.pyx":746
  *                 tmp = S57Record03()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 694, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 746, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":691
+    /* "hyo2/enc/lib/s57/s57.pyx":743
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec03s:             # <<<<<<<<<<<<<<
@@ -21828,7 +21922,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec03s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":695
+  /* "hyo2/enc/lib/s57/s57.pyx":747
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -21840,7 +21934,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec03s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":689
+  /* "hyo2/enc/lib/s57/s57.pyx":741
  * 
  *     property rec03s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -21861,7 +21955,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec03s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":698
+/* "hyo2/enc/lib/s57/s57.pyx":750
  * 
  *     property rec04s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -21900,19 +21994,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec04s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":699
+  /* "hyo2/enc/lib/s57/s57.pyx":751
  *     property rec04s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec04s:
  *                 tmp = S57Record04()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 699, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 751, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":700
+  /* "hyo2/enc/lib/s57/s57.pyx":752
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec04s:             # <<<<<<<<<<<<<<
@@ -21927,39 +22021,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec04s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":701
+    /* "hyo2/enc/lib/s57/s57.pyx":753
  *             recs = list()
  *             for rec in deref(self._p).rec04s:
  *                 tmp = S57Record04()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 701, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 753, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record04 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":702
+    /* "hyo2/enc/lib/s57/s57.pyx":754
  *             for rec in deref(self._p).rec04s:
  *                 tmp = S57Record04()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record04 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 702, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record04 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 754, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":703
+    /* "hyo2/enc/lib/s57/s57.pyx":755
  *                 tmp = S57Record04()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 703, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 755, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":700
+    /* "hyo2/enc/lib/s57/s57.pyx":752
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec04s:             # <<<<<<<<<<<<<<
@@ -21968,7 +22062,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec04s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":704
+  /* "hyo2/enc/lib/s57/s57.pyx":756
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -21980,7 +22074,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec04s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":698
+  /* "hyo2/enc/lib/s57/s57.pyx":750
  * 
  *     property rec04s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22001,7 +22095,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec04s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":707
+/* "hyo2/enc/lib/s57/s57.pyx":759
  * 
  *     property rec05s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22040,19 +22134,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec05s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":708
+  /* "hyo2/enc/lib/s57/s57.pyx":760
  *     property rec05s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec05s:
  *                 tmp = S57Record05()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 708, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 760, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":709
+  /* "hyo2/enc/lib/s57/s57.pyx":761
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec05s:             # <<<<<<<<<<<<<<
@@ -22067,39 +22161,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec05s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":710
+    /* "hyo2/enc/lib/s57/s57.pyx":762
  *             recs = list()
  *             for rec in deref(self._p).rec05s:
  *                 tmp = S57Record05()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 710, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 762, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record05 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":711
+    /* "hyo2/enc/lib/s57/s57.pyx":763
  *             for rec in deref(self._p).rec05s:
  *                 tmp = S57Record05()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record05 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 711, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record05 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 763, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":712
+    /* "hyo2/enc/lib/s57/s57.pyx":764
  *                 tmp = S57Record05()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 712, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 764, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":709
+    /* "hyo2/enc/lib/s57/s57.pyx":761
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec05s:             # <<<<<<<<<<<<<<
@@ -22108,7 +22202,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec05s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":713
+  /* "hyo2/enc/lib/s57/s57.pyx":765
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -22120,7 +22214,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec05s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":707
+  /* "hyo2/enc/lib/s57/s57.pyx":759
  * 
  *     property rec05s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22141,7 +22235,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec05s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":716
+/* "hyo2/enc/lib/s57/s57.pyx":768
  * 
  *     property rec06s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22180,19 +22274,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec06s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":717
+  /* "hyo2/enc/lib/s57/s57.pyx":769
  *     property rec06s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec06s:
  *                 tmp = S57Record06()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 717, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 769, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":718
+  /* "hyo2/enc/lib/s57/s57.pyx":770
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec06s:             # <<<<<<<<<<<<<<
@@ -22207,39 +22301,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec06s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":719
+    /* "hyo2/enc/lib/s57/s57.pyx":771
  *             recs = list()
  *             for rec in deref(self._p).rec06s:
  *                 tmp = S57Record06()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 719, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 771, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record06 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":720
+    /* "hyo2/enc/lib/s57/s57.pyx":772
  *             for rec in deref(self._p).rec06s:
  *                 tmp = S57Record06()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record06 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 720, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record06 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 772, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":721
+    /* "hyo2/enc/lib/s57/s57.pyx":773
  *                 tmp = S57Record06()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 721, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 773, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":718
+    /* "hyo2/enc/lib/s57/s57.pyx":770
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec06s:             # <<<<<<<<<<<<<<
@@ -22248,7 +22342,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec06s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":722
+  /* "hyo2/enc/lib/s57/s57.pyx":774
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -22260,7 +22354,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec06s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":716
+  /* "hyo2/enc/lib/s57/s57.pyx":768
  * 
  *     property rec06s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22281,7 +22375,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec06s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":725
+/* "hyo2/enc/lib/s57/s57.pyx":777
  * 
  *     property rec07s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22320,19 +22414,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec07s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":726
+  /* "hyo2/enc/lib/s57/s57.pyx":778
  *     property rec07s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec07s:
  *                 tmp = S57Record07()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 726, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 778, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":727
+  /* "hyo2/enc/lib/s57/s57.pyx":779
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec07s:             # <<<<<<<<<<<<<<
@@ -22347,39 +22441,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec07s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":728
+    /* "hyo2/enc/lib/s57/s57.pyx":780
  *             recs = list()
  *             for rec in deref(self._p).rec07s:
  *                 tmp = S57Record07()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 728, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 780, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record07 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":729
+    /* "hyo2/enc/lib/s57/s57.pyx":781
  *             for rec in deref(self._p).rec07s:
  *                 tmp = S57Record07()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record07 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 729, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record07 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 781, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":730
+    /* "hyo2/enc/lib/s57/s57.pyx":782
  *                 tmp = S57Record07()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 730, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 782, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":727
+    /* "hyo2/enc/lib/s57/s57.pyx":779
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec07s:             # <<<<<<<<<<<<<<
@@ -22388,7 +22482,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec07s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":731
+  /* "hyo2/enc/lib/s57/s57.pyx":783
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -22400,7 +22494,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec07s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":725
+  /* "hyo2/enc/lib/s57/s57.pyx":777
  * 
  *     property rec07s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22421,7 +22515,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec07s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":734
+/* "hyo2/enc/lib/s57/s57.pyx":786
  * 
  *     property rec08s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22460,19 +22554,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec08s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":735
+  /* "hyo2/enc/lib/s57/s57.pyx":787
  *     property rec08s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec08s:
  *                 tmp = S57Record08()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 735, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 787, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":736
+  /* "hyo2/enc/lib/s57/s57.pyx":788
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec08s:             # <<<<<<<<<<<<<<
@@ -22487,39 +22581,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec08s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":737
+    /* "hyo2/enc/lib/s57/s57.pyx":789
  *             recs = list()
  *             for rec in deref(self._p).rec08s:
  *                 tmp = S57Record08()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 737, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 789, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record08 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":738
+    /* "hyo2/enc/lib/s57/s57.pyx":790
  *             for rec in deref(self._p).rec08s:
  *                 tmp = S57Record08()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record08 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 738, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record08 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 790, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":739
+    /* "hyo2/enc/lib/s57/s57.pyx":791
  *                 tmp = S57Record08()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 739, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 791, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":736
+    /* "hyo2/enc/lib/s57/s57.pyx":788
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec08s:             # <<<<<<<<<<<<<<
@@ -22528,7 +22622,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec08s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":740
+  /* "hyo2/enc/lib/s57/s57.pyx":792
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -22540,7 +22634,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec08s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":734
+  /* "hyo2/enc/lib/s57/s57.pyx":786
  * 
  *     property rec08s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22561,7 +22655,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec08s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":743
+/* "hyo2/enc/lib/s57/s57.pyx":795
  * 
  *     property rec09s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22600,19 +22694,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec09s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":744
+  /* "hyo2/enc/lib/s57/s57.pyx":796
  *     property rec09s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec09s:
  *                 tmp = S57Record09()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 744, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 796, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":745
+  /* "hyo2/enc/lib/s57/s57.pyx":797
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec09s:             # <<<<<<<<<<<<<<
@@ -22627,39 +22721,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec09s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":746
+    /* "hyo2/enc/lib/s57/s57.pyx":798
  *             recs = list()
  *             for rec in deref(self._p).rec09s:
  *                 tmp = S57Record09()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 746, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 798, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record09 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":747
+    /* "hyo2/enc/lib/s57/s57.pyx":799
  *             for rec in deref(self._p).rec09s:
  *                 tmp = S57Record09()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record09 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 747, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record09 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 799, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":748
+    /* "hyo2/enc/lib/s57/s57.pyx":800
  *                 tmp = S57Record09()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 748, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 800, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":745
+    /* "hyo2/enc/lib/s57/s57.pyx":797
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec09s:             # <<<<<<<<<<<<<<
@@ -22668,7 +22762,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec09s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":749
+  /* "hyo2/enc/lib/s57/s57.pyx":801
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -22680,7 +22774,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec09s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":743
+  /* "hyo2/enc/lib/s57/s57.pyx":795
  * 
  *     property rec09s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22701,7 +22795,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec09s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":752
+/* "hyo2/enc/lib/s57/s57.pyx":804
  * 
  *     property rec10s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22740,19 +22834,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec10s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":753
+  /* "hyo2/enc/lib/s57/s57.pyx":805
  *     property rec10s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec10s:
  *                 tmp = S57Record10()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 753, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 805, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":754
+  /* "hyo2/enc/lib/s57/s57.pyx":806
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec10s:             # <<<<<<<<<<<<<<
@@ -22767,39 +22861,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec10s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":755
+    /* "hyo2/enc/lib/s57/s57.pyx":807
  *             recs = list()
  *             for rec in deref(self._p).rec10s:
  *                 tmp = S57Record10()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 755, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 807, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record10 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":756
+    /* "hyo2/enc/lib/s57/s57.pyx":808
  *             for rec in deref(self._p).rec10s:
  *                 tmp = S57Record10()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record10 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 756, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record10 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 808, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":757
+    /* "hyo2/enc/lib/s57/s57.pyx":809
  *                 tmp = S57Record10()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 757, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 809, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":754
+    /* "hyo2/enc/lib/s57/s57.pyx":806
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec10s:             # <<<<<<<<<<<<<<
@@ -22808,7 +22902,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec10s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":758
+  /* "hyo2/enc/lib/s57/s57.pyx":810
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -22820,7 +22914,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec10s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":752
+  /* "hyo2/enc/lib/s57/s57.pyx":804
  * 
  *     property rec10s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22841,7 +22935,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec10s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":761
+/* "hyo2/enc/lib/s57/s57.pyx":813
  * 
  *     property rec11s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22880,19 +22974,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec11s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":762
+  /* "hyo2/enc/lib/s57/s57.pyx":814
  *     property rec11s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec11s:
  *                 tmp = S57Record11()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 762, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 814, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":763
+  /* "hyo2/enc/lib/s57/s57.pyx":815
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec11s:             # <<<<<<<<<<<<<<
@@ -22907,39 +23001,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec11s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":764
+    /* "hyo2/enc/lib/s57/s57.pyx":816
  *             recs = list()
  *             for rec in deref(self._p).rec11s:
  *                 tmp = S57Record11()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 764, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 816, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record11 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":765
+    /* "hyo2/enc/lib/s57/s57.pyx":817
  *             for rec in deref(self._p).rec11s:
  *                 tmp = S57Record11()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record11 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 765, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record11 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 817, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":766
+    /* "hyo2/enc/lib/s57/s57.pyx":818
  *                 tmp = S57Record11()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 766, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 818, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":763
+    /* "hyo2/enc/lib/s57/s57.pyx":815
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec11s:             # <<<<<<<<<<<<<<
@@ -22948,7 +23042,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec11s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":767
+  /* "hyo2/enc/lib/s57/s57.pyx":819
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -22960,7 +23054,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec11s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":761
+  /* "hyo2/enc/lib/s57/s57.pyx":813
  * 
  *     property rec11s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -22981,7 +23075,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec11s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":770
+/* "hyo2/enc/lib/s57/s57.pyx":822
  * 
  *     property rec12s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -23020,19 +23114,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec12s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":771
+  /* "hyo2/enc/lib/s57/s57.pyx":823
  *     property rec12s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec12s:
  *                 tmp = S57Record12()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 771, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 823, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":772
+  /* "hyo2/enc/lib/s57/s57.pyx":824
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec12s:             # <<<<<<<<<<<<<<
@@ -23047,39 +23141,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec12s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":773
+    /* "hyo2/enc/lib/s57/s57.pyx":825
  *             recs = list()
  *             for rec in deref(self._p).rec12s:
  *                 tmp = S57Record12()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 773, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 825, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record12 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":774
+    /* "hyo2/enc/lib/s57/s57.pyx":826
  *             for rec in deref(self._p).rec12s:
  *                 tmp = S57Record12()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record12 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 774, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record12 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 826, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":775
+    /* "hyo2/enc/lib/s57/s57.pyx":827
  *                 tmp = S57Record12()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 775, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 827, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":772
+    /* "hyo2/enc/lib/s57/s57.pyx":824
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec12s:             # <<<<<<<<<<<<<<
@@ -23088,7 +23182,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec12s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":776
+  /* "hyo2/enc/lib/s57/s57.pyx":828
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -23100,7 +23194,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec12s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":770
+  /* "hyo2/enc/lib/s57/s57.pyx":822
  * 
  *     property rec12s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -23121,7 +23215,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec12s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":779
+/* "hyo2/enc/lib/s57/s57.pyx":831
  * 
  *     property rec13s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -23160,19 +23254,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec13s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":780
+  /* "hyo2/enc/lib/s57/s57.pyx":832
  *     property rec13s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec13s:
  *                 tmp = S57Record13()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 780, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 832, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":781
+  /* "hyo2/enc/lib/s57/s57.pyx":833
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec13s:             # <<<<<<<<<<<<<<
@@ -23187,39 +23281,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec13s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":782
+    /* "hyo2/enc/lib/s57/s57.pyx":834
  *             recs = list()
  *             for rec in deref(self._p).rec13s:
  *                 tmp = S57Record13()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 782, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 834, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record13 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":783
+    /* "hyo2/enc/lib/s57/s57.pyx":835
  *             for rec in deref(self._p).rec13s:
  *                 tmp = S57Record13()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record13 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 783, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record13 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 835, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":784
+    /* "hyo2/enc/lib/s57/s57.pyx":836
  *                 tmp = S57Record13()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 784, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 836, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":781
+    /* "hyo2/enc/lib/s57/s57.pyx":833
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec13s:             # <<<<<<<<<<<<<<
@@ -23228,7 +23322,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec13s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":785
+  /* "hyo2/enc/lib/s57/s57.pyx":837
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -23240,7 +23334,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec13s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":779
+  /* "hyo2/enc/lib/s57/s57.pyx":831
  * 
  *     property rec13s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -23261,7 +23355,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec13s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":788
+/* "hyo2/enc/lib/s57/s57.pyx":840
  * 
  *     property rec14s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -23300,19 +23394,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec14s___get__(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":789
+  /* "hyo2/enc/lib/s57/s57.pyx":841
  *     property rec14s:
  *         def __get__(self):
  *             recs = list()             # <<<<<<<<<<<<<<
  *             for rec in deref(self._p).rec14s:
  *                 tmp = S57Record14()
  */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 789, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 841, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_recs = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":790
+  /* "hyo2/enc/lib/s57/s57.pyx":842
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec14s:             # <<<<<<<<<<<<<<
@@ -23327,39 +23421,39 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec14s___get__(str
     ++__pyx_t_2;
     __pyx_v_rec = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":791
+    /* "hyo2/enc/lib/s57/s57.pyx":843
  *             recs = list()
  *             for rec in deref(self._p).rec14s:
  *                 tmp = S57Record14()             # <<<<<<<<<<<<<<
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  */
-    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 791, __pyx_L1_error)
+    __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 843, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_XDECREF_SET(__pyx_v_tmp, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record14 *)__pyx_t_1));
     __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":792
+    /* "hyo2/enc/lib/s57/s57.pyx":844
  *             for rec in deref(self._p).rec14s:
  *                 tmp = S57Record14()
  *                 tmp.clone(&rec)             # <<<<<<<<<<<<<<
  *                 recs.append(tmp)
  *             return recs
  */
-    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record14 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 792, __pyx_L1_error)
+    __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57Record14 *)__pyx_v_tmp->__pyx_vtab)->clone(__pyx_v_tmp, (&__pyx_v_rec)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 844, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":793
+    /* "hyo2/enc/lib/s57/s57.pyx":845
  *                 tmp = S57Record14()
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)             # <<<<<<<<<<<<<<
  *             return recs
  * 
  */
-    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 793, __pyx_L1_error)
+    __pyx_t_5 = __Pyx_PyList_Append(__pyx_v_recs, ((PyObject *)__pyx_v_tmp)); if (unlikely(__pyx_t_5 == ((int)-1))) __PYX_ERR(1, 845, __pyx_L1_error)
 
-    /* "hyo2/enc/lib/s57/s57.pyx":790
+    /* "hyo2/enc/lib/s57/s57.pyx":842
  *         def __get__(self):
  *             recs = list()
  *             for rec in deref(self._p).rec14s:             # <<<<<<<<<<<<<<
@@ -23368,7 +23462,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec14s___get__(str
  */
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":794
+  /* "hyo2/enc/lib/s57/s57.pyx":846
  *                 tmp.clone(&rec)
  *                 recs.append(tmp)
  *             return recs             # <<<<<<<<<<<<<<
@@ -23380,7 +23474,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec14s___get__(str
   __pyx_r = __pyx_v_recs;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":788
+  /* "hyo2/enc/lib/s57/s57.pyx":840
  * 
  *     property rec14s:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -23401,7 +23495,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_6rec14s___get__(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":796
+/* "hyo2/enc/lib/s57/s57.pyx":848
  *             return recs
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -23434,27 +23528,27 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_4__str__(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":797
+  /* "hyo2/enc/lib/s57/s57.pyx":849
  * 
  *     def __str__(self):
  *         return deref(self._p).info().decode()             # <<<<<<<<<<<<<<
  * 
- * 
+ * # noinspection protected-member
  */
   __Pyx_XDECREF(__pyx_r);
   try {
     __pyx_t_1 = (*__pyx_v_self->_p).info();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 797, __pyx_L1_error)
+    __PYX_ERR(1, 849, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 797, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 849, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":796
+  /* "hyo2/enc/lib/s57/s57.pyx":848
  *             return recs
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -23687,8 +23781,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_7S57File_8__setstate_cython_
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":802
- * cdef class S57:
+/* "hyo2/enc/lib/s57/s57.pyx":855
+ *     cdef shared_ptr[_S57] _p
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57())
@@ -23722,7 +23816,7 @@ static int __pyx_pw_4hyo2_3enc_3lib_3s57_3s57_3S57_1__cinit__(PyObject *__pyx_v_
 static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57___cinit__(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self) {
   int __pyx_r;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":803
+  /* "hyo2/enc/lib/s57/s57.pyx":856
  * 
  *     def __cinit__(self):
  *         self._p.reset(new _S57())             # <<<<<<<<<<<<<<
@@ -23731,8 +23825,8 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57___cinit__(struct __pyx_obj_4h
  */
   __pyx_v_self->_p.reset(new hyo::S57());
 
-  /* "hyo2/enc/lib/s57/s57.pyx":802
- * cdef class S57:
+  /* "hyo2/enc/lib/s57/s57.pyx":855
+ *     cdef shared_ptr[_S57] _p
  * 
  *     def __cinit__(self):             # <<<<<<<<<<<<<<
  *         self._p.reset(new _S57())
@@ -23744,7 +23838,7 @@ static int __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57___cinit__(struct __pyx_obj_4h
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":806
+/* "hyo2/enc/lib/s57/s57.pyx":859
  * 
  *     property input_s57file:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -23779,19 +23873,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_13input_s57file___get__
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__get__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":807
+  /* "hyo2/enc/lib/s57/s57.pyx":860
  *     property input_s57file:
  *         def __get__(self):
  *             s = S57File()             # <<<<<<<<<<<<<<
  *             s57file = deref(self._p).input_s57file()
  *             s.clone(&s57file)
  */
-  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 807, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 860, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_s = ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57File *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":808
+  /* "hyo2/enc/lib/s57/s57.pyx":861
  *         def __get__(self):
  *             s = S57File()
  *             s57file = deref(self._p).input_s57file()             # <<<<<<<<<<<<<<
@@ -23802,34 +23896,34 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_13input_s57file___get__
     __pyx_t_2 = (*__pyx_v_self->_p).input_s57file();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 808, __pyx_L1_error)
+    __PYX_ERR(1, 861, __pyx_L1_error)
   }
   __pyx_v_s57file = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":809
+  /* "hyo2/enc/lib/s57/s57.pyx":862
  *             s = S57File()
  *             s57file = deref(self._p).input_s57file()
  *             s.clone(&s57file)             # <<<<<<<<<<<<<<
  *             return s
  * 
  */
-  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57File *)__pyx_v_s->__pyx_vtab)->clone(__pyx_v_s, (&__pyx_v_s57file)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 809, __pyx_L1_error)
+  __pyx_t_1 = ((struct __pyx_vtabstruct_4hyo2_3enc_3lib_3s57_3s57_S57File *)__pyx_v_s->__pyx_vtab)->clone(__pyx_v_s, (&__pyx_v_s57file)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 862, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":810
+  /* "hyo2/enc/lib/s57/s57.pyx":863
  *             s57file = deref(self._p).input_s57file()
  *             s.clone(&s57file)
  *             return s             # <<<<<<<<<<<<<<
  * 
- *     def set_input_filename(self, str filename):
+ *     def set_input_filename(self, filename: str ):
  */
   __Pyx_XDECREF(__pyx_r);
   __Pyx_INCREF((PyObject *)__pyx_v_s);
   __pyx_r = ((PyObject *)__pyx_v_s);
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":806
+  /* "hyo2/enc/lib/s57/s57.pyx":859
  * 
  *     property input_s57file:
  *         def __get__(self):             # <<<<<<<<<<<<<<
@@ -23849,10 +23943,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_13input_s57file___get__
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":812
+/* "hyo2/enc/lib/s57/s57.pyx":865
  *             return s
  * 
- *     def set_input_filename(self, str filename):             # <<<<<<<<<<<<<<
+ *     def set_input_filename(self, filename: str ):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  */
@@ -23910,12 +24004,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 812, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 865, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "set_input_filename") < 0)) __PYX_ERR(1, 812, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "set_input_filename") < 0)) __PYX_ERR(1, 865, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
@@ -23926,7 +24020,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("set_input_filename", 1, 1, 1, __pyx_nargs); __PYX_ERR(1, 812, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("set_input_filename", 1, 1, 1, __pyx_nargs); __PYX_ERR(1, 865, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -23940,7 +24034,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 1, "filename", 1))) __PYX_ERR(1, 812, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 0, "filename", 1))) __PYX_ERR(1, 865, __pyx_L1_error)
   __pyx_r = __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_2set_input_filename(((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *)__pyx_v_self), __pyx_v_filename);
 
   /* function exit code */
@@ -23968,28 +24062,28 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_2set_input_filename(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("set_input_filename", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":813
+  /* "hyo2/enc/lib/s57/s57.pyx":866
  * 
- *     def set_input_filename(self, str filename):
+ *     def set_input_filename(self, filename: str ):
  *         deref(self._p).set_input_filename(filename=filename.encode())             # <<<<<<<<<<<<<<
  * 
  *     def input_filename(self):
  */
-  __pyx_t_1 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 813, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 866, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 813, __pyx_L1_error)
+  __pyx_t_2 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 866, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   try {
     (*__pyx_v_self->_p).set_input_filename(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 813, __pyx_L1_error)
+    __PYX_ERR(1, 866, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":812
+  /* "hyo2/enc/lib/s57/s57.pyx":865
  *             return s
  * 
- *     def set_input_filename(self, str filename):             # <<<<<<<<<<<<<<
+ *     def set_input_filename(self, filename: str ):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  */
@@ -24007,7 +24101,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_2set_input_filename(str
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":815
+/* "hyo2/enc/lib/s57/s57.pyx":868
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  *     def input_filename(self):             # <<<<<<<<<<<<<<
@@ -24066,7 +24160,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_4input_filename(struct 
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("input_filename", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":816
+  /* "hyo2/enc/lib/s57/s57.pyx":869
  * 
  *     def input_filename(self):
  *         return deref(self._p).input_filename().decode()             # <<<<<<<<<<<<<<
@@ -24078,15 +24172,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_4input_filename(struct 
     __pyx_t_1 = (*__pyx_v_self->_p).input_filename();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 816, __pyx_L1_error)
+    __PYX_ERR(1, 869, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 816, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 869, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":815
+  /* "hyo2/enc/lib/s57/s57.pyx":868
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  *     def input_filename(self):             # <<<<<<<<<<<<<<
@@ -24105,7 +24199,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_4input_filename(struct 
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":818
+/* "hyo2/enc/lib/s57/s57.pyx":871
  *         return deref(self._p).input_filename().decode()
  * 
  *     def set_input_blob(self, bytes blob):             # <<<<<<<<<<<<<<
@@ -24166,12 +24260,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 818, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 871, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "set_input_blob") < 0)) __PYX_ERR(1, 818, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "set_input_blob") < 0)) __PYX_ERR(1, 871, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
@@ -24182,7 +24276,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("set_input_blob", 1, 1, 1, __pyx_nargs); __PYX_ERR(1, 818, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("set_input_blob", 1, 1, 1, __pyx_nargs); __PYX_ERR(1, 871, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -24196,7 +24290,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_blob), (&PyBytes_Type), 1, "blob", 1))) __PYX_ERR(1, 818, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_blob), (&PyBytes_Type), 1, "blob", 1))) __PYX_ERR(1, 871, __pyx_L1_error)
   __pyx_r = __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_6set_input_blob(((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *)__pyx_v_self), __pyx_v_blob);
 
   /* function exit code */
@@ -24223,22 +24317,22 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_6set_input_blob(struct 
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("set_input_blob", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":819
+  /* "hyo2/enc/lib/s57/s57.pyx":872
  * 
  *     def set_input_blob(self, bytes blob):
  *         deref(self._p).set_input_blob(blob)             # <<<<<<<<<<<<<<
  * 
  *     def input_blob_size(self):
  */
-  __pyx_t_1 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_v_blob); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 819, __pyx_L1_error)
+  __pyx_t_1 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_v_blob); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 872, __pyx_L1_error)
   try {
     (*__pyx_v_self->_p).set_input_blob(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 819, __pyx_L1_error)
+    __PYX_ERR(1, 872, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":818
+  /* "hyo2/enc/lib/s57/s57.pyx":871
  *         return deref(self._p).input_filename().decode()
  * 
  *     def set_input_blob(self, bytes blob):             # <<<<<<<<<<<<<<
@@ -24258,7 +24352,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_6set_input_blob(struct 
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":821
+/* "hyo2/enc/lib/s57/s57.pyx":874
  *         deref(self._p).set_input_blob(blob)
  * 
  *     def input_blob_size(self):             # <<<<<<<<<<<<<<
@@ -24317,7 +24411,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_8input_blob_size(struct
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("input_blob_size", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":822
+  /* "hyo2/enc/lib/s57/s57.pyx":875
  * 
  *     def input_blob_size(self):
  *         return deref(self._p).input_blob_size()             # <<<<<<<<<<<<<<
@@ -24329,15 +24423,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_8input_blob_size(struct
     __pyx_t_1 = (*__pyx_v_self->_p).input_blob_size();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 822, __pyx_L1_error)
+    __PYX_ERR(1, 875, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_PyInt_FromSize_t(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 822, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyInt_FromSize_t(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 875, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":821
+  /* "hyo2/enc/lib/s57/s57.pyx":874
  *         deref(self._p).set_input_blob(blob)
  * 
  *     def input_blob_size(self):             # <<<<<<<<<<<<<<
@@ -24356,7 +24450,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_8input_blob_size(struct
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":824
+/* "hyo2/enc/lib/s57/s57.pyx":877
  *         return deref(self._p).input_blob_size()
  * 
  *     def read(self):             # <<<<<<<<<<<<<<
@@ -24413,21 +24507,21 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_10read(struct __pyx_obj
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("read", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":825
+  /* "hyo2/enc/lib/s57/s57.pyx":878
  * 
  *     def read(self):
  *         deref(self._p).read()             # <<<<<<<<<<<<<<
  * 
- *     def set_output_filename(self, str filename):
+ *     def set_output_filename(self, filename: str):
  */
   try {
     (*__pyx_v_self->_p).read();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 825, __pyx_L1_error)
+    __PYX_ERR(1, 878, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":824
+  /* "hyo2/enc/lib/s57/s57.pyx":877
  *         return deref(self._p).input_blob_size()
  * 
  *     def read(self):             # <<<<<<<<<<<<<<
@@ -24447,10 +24541,10 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_10read(struct __pyx_obj
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":827
+/* "hyo2/enc/lib/s57/s57.pyx":880
  *         deref(self._p).read()
  * 
- *     def set_output_filename(self, str filename):             # <<<<<<<<<<<<<<
+ *     def set_output_filename(self, filename: str):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  */
@@ -24508,12 +24602,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 827, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 880, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "set_output_filename") < 0)) __PYX_ERR(1, 827, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "set_output_filename") < 0)) __PYX_ERR(1, 880, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
@@ -24524,7 +24618,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("set_output_filename", 1, 1, 1, __pyx_nargs); __PYX_ERR(1, 827, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("set_output_filename", 1, 1, 1, __pyx_nargs); __PYX_ERR(1, 880, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -24538,7 +24632,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 1, "filename", 1))) __PYX_ERR(1, 827, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 0, "filename", 1))) __PYX_ERR(1, 880, __pyx_L1_error)
   __pyx_r = __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_12set_output_filename(((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *)__pyx_v_self), __pyx_v_filename);
 
   /* function exit code */
@@ -24566,28 +24660,28 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_12set_output_filename(s
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("set_output_filename", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":828
+  /* "hyo2/enc/lib/s57/s57.pyx":881
  * 
- *     def set_output_filename(self, str filename):
+ *     def set_output_filename(self, filename: str):
  *         deref(self._p).set_output_filename(filename=filename.encode())             # <<<<<<<<<<<<<<
  * 
  *     def output_filename(self):
  */
-  __pyx_t_1 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 828, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 881, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 828, __pyx_L1_error)
+  __pyx_t_2 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 881, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   try {
     (*__pyx_v_self->_p).set_output_filename(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2));
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 828, __pyx_L1_error)
+    __PYX_ERR(1, 881, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":827
+  /* "hyo2/enc/lib/s57/s57.pyx":880
  *         deref(self._p).read()
  * 
- *     def set_output_filename(self, str filename):             # <<<<<<<<<<<<<<
+ *     def set_output_filename(self, filename: str):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  */
@@ -24605,7 +24699,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_12set_output_filename(s
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":830
+/* "hyo2/enc/lib/s57/s57.pyx":883
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  *     def output_filename(self):             # <<<<<<<<<<<<<<
@@ -24664,7 +24758,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_14output_filename(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("output_filename", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":831
+  /* "hyo2/enc/lib/s57/s57.pyx":884
  * 
  *     def output_filename(self):
  *         return deref(self._p).output_filename().decode()             # <<<<<<<<<<<<<<
@@ -24676,15 +24770,15 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_14output_filename(struc
     __pyx_t_1 = (*__pyx_v_self->_p).output_filename();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 831, __pyx_L1_error)
+    __PYX_ERR(1, 884, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 831, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_decode_cpp_string(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_1), 0, PY_SSIZE_T_MAX, NULL, NULL, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 884, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":830
+  /* "hyo2/enc/lib/s57/s57.pyx":883
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  *     def output_filename(self):             # <<<<<<<<<<<<<<
@@ -24703,7 +24797,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_14output_filename(struc
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":833
+/* "hyo2/enc/lib/s57/s57.pyx":886
  *         return deref(self._p).output_filename().decode()
  * 
  *     def write(self):             # <<<<<<<<<<<<<<
@@ -24760,21 +24854,21 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_16write(struct __pyx_ob
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("write", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":834
+  /* "hyo2/enc/lib/s57/s57.pyx":887
  * 
  *     def write(self):
  *         deref(self._p).write()             # <<<<<<<<<<<<<<
  * 
- *     def create_soundings_file(self, str filename, geo3s, bint list_of_list=False ):
+ *     def create_soundings_file(self, filename: str, geo3s, list_of_list: bool=False ):
  */
   try {
     (*__pyx_v_self->_p).write();
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 834, __pyx_L1_error)
+    __PYX_ERR(1, 887, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":833
+  /* "hyo2/enc/lib/s57/s57.pyx":886
  *         return deref(self._p).output_filename().decode()
  * 
  *     def write(self):             # <<<<<<<<<<<<<<
@@ -24794,12 +24888,12 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_16write(struct __pyx_ob
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":836
+/* "hyo2/enc/lib/s57/s57.pyx":889
  *         deref(self._p).write()
  * 
- *     def create_soundings_file(self, str filename, geo3s, bint list_of_list=False ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo3] vec_geo3
- * 
+ *     def create_soundings_file(self, filename: str, geo3s, list_of_list: bool=False ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_soundings_file() is deprecated since hyo2.enc v.1.4.0.",
  */
 
 /* Python wrapper */
@@ -24820,7 +24914,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
 ) {
   PyObject *__pyx_v_filename = 0;
   PyObject *__pyx_v_geo3s = 0;
-  int __pyx_v_list_of_list;
+  PyObject *__pyx_v_list_of_list = 0;
   #if !CYTHON_METH_FASTCALL
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   #endif
@@ -24842,6 +24936,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __pyx_kwvalues = __Pyx_KwValues_FASTCALL(__pyx_args, __pyx_nargs);
   {
     PyObject **__pyx_pyargnames[] = {&__pyx_n_s_filename,&__pyx_n_s_geo3s,&__pyx_n_s_list_of_list,0};
+    values[2] = __Pyx_Arg_NewRef_FASTCALL(((PyObject *)Py_False));
     if (__pyx_kwds) {
       Py_ssize_t kw_args;
       switch (__pyx_nargs) {
@@ -24861,7 +24956,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 836, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 889, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -24869,21 +24964,21 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 836, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 889, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("create_soundings_file", 0, 2, 3, 1); __PYX_ERR(1, 836, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("create_soundings_file", 0, 2, 3, 1); __PYX_ERR(1, 889, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_list_of_list);
           if (value) { values[2] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 836, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 889, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "create_soundings_file") < 0)) __PYX_ERR(1, 836, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "create_soundings_file") < 0)) __PYX_ERR(1, 889, __pyx_L3_error)
       }
     } else {
       switch (__pyx_nargs) {
@@ -24897,15 +24992,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
     }
     __pyx_v_filename = ((PyObject*)values[0]);
     __pyx_v_geo3s = values[1];
-    if (values[2]) {
-      __pyx_v_list_of_list = __Pyx_PyObject_IsTrue(values[2]); if (unlikely((__pyx_v_list_of_list == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 836, __pyx_L3_error)
-    } else {
-      __pyx_v_list_of_list = ((int)0);
-    }
+    __pyx_v_list_of_list = values[2];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("create_soundings_file", 0, 2, 3, __pyx_nargs); __PYX_ERR(1, 836, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("create_soundings_file", 0, 2, 3, __pyx_nargs); __PYX_ERR(1, 889, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -24919,7 +25010,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 1, "filename", 1))) __PYX_ERR(1, 836, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 0, "filename", 1))) __PYX_ERR(1, 889, __pyx_L1_error)
   __pyx_r = __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_18create_soundings_file(((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *)__pyx_v_self), __pyx_v_filename, __pyx_v_geo3s, __pyx_v_list_of_list);
 
   /* function exit code */
@@ -24937,105 +25028,145 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_18create_soundings_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo3s, int __pyx_v_list_of_list) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_18create_soundings_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo3s, PyObject *__pyx_v_list_of_list) {
   std::vector<hyo::geo3>  __pyx_v_vec_geo3;
   Py_ssize_t __pyx_v_m;
   struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 *__pyx_v_pnt = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
-  Py_ssize_t __pyx_t_2;
-  Py_ssize_t __pyx_t_3;
-  Py_ssize_t __pyx_t_4;
-  PyObject *__pyx_t_5 = NULL;
-  std::string __pyx_t_6;
+  PyObject *__pyx_t_2 = NULL;
+  PyObject *__pyx_t_3 = NULL;
+  int __pyx_t_4;
+  Py_ssize_t __pyx_t_5;
+  Py_ssize_t __pyx_t_6;
+  Py_ssize_t __pyx_t_7;
+  std::string __pyx_t_8;
   int __pyx_lineno = 0;
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("create_soundings_file", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":839
+  /* "hyo2/enc/lib/s57/s57.pyx":890
+ * 
+ *     def create_soundings_file(self, filename: str, geo3s, list_of_list: bool=False ):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython create_soundings_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_warnings); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 890, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_warn); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 890, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_2);
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+  /* "hyo2/enc/lib/s57/s57.pyx":892
+ *         warnings.warn(
+ *             "The Cython create_soundings_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,             # <<<<<<<<<<<<<<
+ *         )
+ *         cdef vector[_Geo3] vec_geo3
+ */
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 892, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_category, __pyx_builtin_FutureWarning) < 0) __PYX_ERR(1, 892, __pyx_L1_error)
+
+  /* "hyo2/enc/lib/s57/s57.pyx":890
+ * 
+ *     def create_soundings_file(self, filename: str, geo3s, list_of_list: bool=False ):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython create_soundings_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_tuple__3, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 890, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+
+  /* "hyo2/enc/lib/s57/s57.pyx":896
  *         cdef vector[_Geo3] vec_geo3
  * 
  *         if list_of_list:             # <<<<<<<<<<<<<<
  *             for m in range(len(geo3s[0])):
  *                 pnt = Geo3()
  */
-  if (__pyx_v_list_of_list) {
+  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_list_of_list); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(1, 896, __pyx_L1_error)
+  if (__pyx_t_4) {
 
-    /* "hyo2/enc/lib/s57/s57.pyx":840
+    /* "hyo2/enc/lib/s57/s57.pyx":897
  * 
  *         if list_of_list:
  *             for m in range(len(geo3s[0])):             # <<<<<<<<<<<<<<
  *                 pnt = Geo3()
  *                 pnt.x = geo3s[0][m]
  */
-    __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo3s, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 840, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_2 = PyObject_Length(__pyx_t_1); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(1, 840, __pyx_L1_error)
-    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-    __pyx_t_3 = __pyx_t_2;
-    for (__pyx_t_4 = 0; __pyx_t_4 < __pyx_t_3; __pyx_t_4+=1) {
-      __pyx_v_m = __pyx_t_4;
+    __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo3s, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 897, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_3);
+    __pyx_t_5 = PyObject_Length(__pyx_t_3); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 897, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+    __pyx_t_6 = __pyx_t_5;
+    for (__pyx_t_7 = 0; __pyx_t_7 < __pyx_t_6; __pyx_t_7+=1) {
+      __pyx_v_m = __pyx_t_7;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":841
+      /* "hyo2/enc/lib/s57/s57.pyx":898
  *         if list_of_list:
  *             for m in range(len(geo3s[0])):
  *                 pnt = Geo3()             # <<<<<<<<<<<<<<
  *                 pnt.x = geo3s[0][m]
  *                 pnt.y = geo3s[1][m]
  */
-      __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 841, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_XDECREF_SET(__pyx_v_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_t_1));
-      __pyx_t_1 = 0;
+      __pyx_t_3 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 898, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __Pyx_XDECREF_SET(__pyx_v_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_t_3));
+      __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":842
+      /* "hyo2/enc/lib/s57/s57.pyx":899
  *             for m in range(len(geo3s[0])):
  *                 pnt = Geo3()
  *                 pnt.x = geo3s[0][m]             # <<<<<<<<<<<<<<
  *                 pnt.y = geo3s[1][m]
  *                 pnt.z = geo3s[2][m]
  */
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo3s, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 842, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo3s, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 899, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 899, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_t_1, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 842, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_x, __pyx_t_1) < 0) __PYX_ERR(1, 899, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_x, __pyx_t_5) < 0) __PYX_ERR(1, 842, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":843
+      /* "hyo2/enc/lib/s57/s57.pyx":900
  *                 pnt = Geo3()
  *                 pnt.x = geo3s[0][m]
  *                 pnt.y = geo3s[1][m]             # <<<<<<<<<<<<<<
  *                 pnt.z = geo3s[2][m]
  *                 # print("- %s" % pnt)
  */
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo3s, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 843, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_5, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 843, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo3s, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 900, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_y, __pyx_t_1) < 0) __PYX_ERR(1, 843, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_t_1, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 900, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_y, __pyx_t_3) < 0) __PYX_ERR(1, 900, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":844
+      /* "hyo2/enc/lib/s57/s57.pyx":901
  *                 pnt.x = geo3s[0][m]
  *                 pnt.y = geo3s[1][m]
  *                 pnt.z = geo3s[2][m]             # <<<<<<<<<<<<<<
  *                 # print("- %s" % pnt)
  *                 vec_geo3.push_back(deref(pnt._p))
  */
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo3s, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 844, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo3s, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 901, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 901, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_t_1, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 844, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_z, __pyx_t_1) < 0) __PYX_ERR(1, 901, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_z, __pyx_t_5) < 0) __PYX_ERR(1, 844, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":846
+      /* "hyo2/enc/lib/s57/s57.pyx":903
  *                 pnt.z = geo3s[2][m]
  *                 # print("- %s" % pnt)
  *                 vec_geo3.push_back(deref(pnt._p))             # <<<<<<<<<<<<<<
@@ -25046,11 +25177,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_18create_soundings_file
         __pyx_v_vec_geo3.push_back((*__pyx_v_pnt->_p));
       } catch(...) {
         __Pyx_CppExn2PyErr();
-        __PYX_ERR(1, 846, __pyx_L1_error)
+        __PYX_ERR(1, 903, __pyx_L1_error)
       }
     }
 
-    /* "hyo2/enc/lib/s57/s57.pyx":839
+    /* "hyo2/enc/lib/s57/s57.pyx":896
  *         cdef vector[_Geo3] vec_geo3
  * 
  *         if list_of_list:             # <<<<<<<<<<<<<<
@@ -25060,7 +25191,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_18create_soundings_file
     goto __pyx_L3;
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":848
+  /* "hyo2/enc/lib/s57/s57.pyx":905
  *                 vec_geo3.push_back(deref(pnt._p))
  *         else:
  *             for m in range(len(geo3s)):             # <<<<<<<<<<<<<<
@@ -25068,69 +25199,69 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_18create_soundings_file
  *                 pnt.x = geo3s[m][0]
  */
   /*else*/ {
-    __pyx_t_2 = PyObject_Length(__pyx_v_geo3s); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(1, 848, __pyx_L1_error)
-    __pyx_t_3 = __pyx_t_2;
-    for (__pyx_t_4 = 0; __pyx_t_4 < __pyx_t_3; __pyx_t_4+=1) {
-      __pyx_v_m = __pyx_t_4;
+    __pyx_t_5 = PyObject_Length(__pyx_v_geo3s); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 905, __pyx_L1_error)
+    __pyx_t_6 = __pyx_t_5;
+    for (__pyx_t_7 = 0; __pyx_t_7 < __pyx_t_6; __pyx_t_7+=1) {
+      __pyx_v_m = __pyx_t_7;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":849
+      /* "hyo2/enc/lib/s57/s57.pyx":906
  *         else:
  *             for m in range(len(geo3s)):
  *                 pnt = Geo3()             # <<<<<<<<<<<<<<
  *                 pnt.x = geo3s[m][0]
  *                 pnt.y = geo3s[m][1]
  */
-      __pyx_t_5 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 849, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __Pyx_XDECREF_SET(__pyx_v_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_t_5));
-      __pyx_t_5 = 0;
+      __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 906, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+      __Pyx_XDECREF_SET(__pyx_v_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 *)__pyx_t_1));
+      __pyx_t_1 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":850
+      /* "hyo2/enc/lib/s57/s57.pyx":907
  *             for m in range(len(geo3s)):
  *                 pnt = Geo3()
  *                 pnt.x = geo3s[m][0]             # <<<<<<<<<<<<<<
  *                 pnt.y = geo3s[m][1]
  *                 pnt.z = geo3s[m][2]
  */
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo3s, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 850, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_5, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 850, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo3s, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 907, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_x, __pyx_t_1) < 0) __PYX_ERR(1, 850, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_t_1, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 907, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_x, __pyx_t_3) < 0) __PYX_ERR(1, 907, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":851
+      /* "hyo2/enc/lib/s57/s57.pyx":908
  *                 pnt = Geo3()
  *                 pnt.x = geo3s[m][0]
  *                 pnt.y = geo3s[m][1]             # <<<<<<<<<<<<<<
  *                 pnt.z = geo3s[m][2]
  *                 vec_geo3.push_back(deref(pnt._p))
  */
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo3s, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 851, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo3s, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 908, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 908, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_t_1, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 851, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_y, __pyx_t_1) < 0) __PYX_ERR(1, 908, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_y, __pyx_t_5) < 0) __PYX_ERR(1, 851, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":852
+      /* "hyo2/enc/lib/s57/s57.pyx":909
  *                 pnt.x = geo3s[m][0]
  *                 pnt.y = geo3s[m][1]
  *                 pnt.z = geo3s[m][2]             # <<<<<<<<<<<<<<
  *                 vec_geo3.push_back(deref(pnt._p))
  * 
  */
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo3s, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 852, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_5, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 852, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo3s, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 909, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_z, __pyx_t_1) < 0) __PYX_ERR(1, 852, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_t_1, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 909, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_z, __pyx_t_3) < 0) __PYX_ERR(1, 909, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":853
+      /* "hyo2/enc/lib/s57/s57.pyx":910
  *                 pnt.y = geo3s[m][1]
  *                 pnt.z = geo3s[m][2]
  *                 vec_geo3.push_back(deref(pnt._p))             # <<<<<<<<<<<<<<
@@ -25141,36 +25272,36 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_18create_soundings_file
         __pyx_v_vec_geo3.push_back((*__pyx_v_pnt->_p));
       } catch(...) {
         __Pyx_CppExn2PyErr();
-        __PYX_ERR(1, 853, __pyx_L1_error)
+        __PYX_ERR(1, 910, __pyx_L1_error)
       }
     }
   }
   __pyx_L3:;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":855
+  /* "hyo2/enc/lib/s57/s57.pyx":912
  *                 vec_geo3.push_back(deref(pnt._p))
  * 
  *         deref(self._p).create_soundings_file(filename=filename.encode(), geo3s=vec_geo3, splitting=True)             # <<<<<<<<<<<<<<
  * 
- *     def create_blue_notes_file(self, str filename, geo2notes, bint list_of_list=True ):
+ *     def create_blue_notes_file(self, filename: str, geo2notes, list_of_list: bool=True ):
  */
-  __pyx_t_1 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 855, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_6 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 855, __pyx_L1_error)
-  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  __pyx_t_3 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 912, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  __pyx_t_8 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_3); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 912, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   try {
-    (*__pyx_v_self->_p).create_soundings_file(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_6), __pyx_v_vec_geo3, 1);
+    (*__pyx_v_self->_p).create_soundings_file(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_8), __pyx_v_vec_geo3, 1);
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 855, __pyx_L1_error)
+    __PYX_ERR(1, 912, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":836
+  /* "hyo2/enc/lib/s57/s57.pyx":889
  *         deref(self._p).write()
  * 
- *     def create_soundings_file(self, str filename, geo3s, bint list_of_list=False ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo3] vec_geo3
- * 
+ *     def create_soundings_file(self, filename: str, geo3s, list_of_list: bool=False ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_soundings_file() is deprecated since hyo2.enc v.1.4.0.",
  */
 
   /* function exit code */
@@ -25178,7 +25309,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_18create_soundings_file
   goto __pyx_L0;
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_XDECREF(__pyx_t_5);
+  __Pyx_XDECREF(__pyx_t_2);
+  __Pyx_XDECREF(__pyx_t_3);
   __Pyx_AddTraceback("hyo2.enc.lib.s57.s57.S57.create_soundings_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
@@ -25188,12 +25320,12 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_18create_soundings_file
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":857
+/* "hyo2/enc/lib/s57/s57.pyx":914
  *         deref(self._p).create_soundings_file(filename=filename.encode(), geo3s=vec_geo3, splitting=True)
  * 
- *     def create_blue_notes_file(self, str filename, geo2notes, bint list_of_list=True ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo2] vec_geo2
- *         cdef vector[string] vec_note
+ *     def create_blue_notes_file(self, filename: str, geo2notes, list_of_list: bool=True ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_blue_notes_file() is deprecated since hyo2.enc v.1.4.0.",
  */
 
 /* Python wrapper */
@@ -25214,7 +25346,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
 ) {
   PyObject *__pyx_v_filename = 0;
   PyObject *__pyx_v_geo2notes = 0;
-  int __pyx_v_list_of_list;
+  PyObject *__pyx_v_list_of_list = 0;
   #if !CYTHON_METH_FASTCALL
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   #endif
@@ -25236,6 +25368,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __pyx_kwvalues = __Pyx_KwValues_FASTCALL(__pyx_args, __pyx_nargs);
   {
     PyObject **__pyx_pyargnames[] = {&__pyx_n_s_filename,&__pyx_n_s_geo2notes,&__pyx_n_s_list_of_list,0};
+    values[2] = __Pyx_Arg_NewRef_FASTCALL(((PyObject *)Py_True));
     if (__pyx_kwds) {
       Py_ssize_t kw_args;
       switch (__pyx_nargs) {
@@ -25255,7 +25388,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 857, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 914, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -25263,21 +25396,21 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 857, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 914, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("create_blue_notes_file", 0, 2, 3, 1); __PYX_ERR(1, 857, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("create_blue_notes_file", 0, 2, 3, 1); __PYX_ERR(1, 914, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_list_of_list);
           if (value) { values[2] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 857, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 914, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "create_blue_notes_file") < 0)) __PYX_ERR(1, 857, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "create_blue_notes_file") < 0)) __PYX_ERR(1, 914, __pyx_L3_error)
       }
     } else {
       switch (__pyx_nargs) {
@@ -25291,15 +25424,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
     }
     __pyx_v_filename = ((PyObject*)values[0]);
     __pyx_v_geo2notes = values[1];
-    if (values[2]) {
-      __pyx_v_list_of_list = __Pyx_PyObject_IsTrue(values[2]); if (unlikely((__pyx_v_list_of_list == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 857, __pyx_L3_error)
-    } else {
-      __pyx_v_list_of_list = ((int)1);
-    }
+    __pyx_v_list_of_list = values[2];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("create_blue_notes_file", 0, 2, 3, __pyx_nargs); __PYX_ERR(1, 857, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("create_blue_notes_file", 0, 2, 3, __pyx_nargs); __PYX_ERR(1, 914, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -25313,7 +25442,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 1, "filename", 1))) __PYX_ERR(1, 857, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 0, "filename", 1))) __PYX_ERR(1, 914, __pyx_L1_error)
   __pyx_r = __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_file(((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *)__pyx_v_self), __pyx_v_filename, __pyx_v_geo2notes, __pyx_v_list_of_list);
 
   /* function exit code */
@@ -25331,7 +25460,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo2notes, int __pyx_v_list_of_list) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo2notes, PyObject *__pyx_v_list_of_list) {
   std::vector<hyo::geo2>  __pyx_v_vec_geo2;
   std::vector<std::string>  __pyx_v_vec_note;
   std::vector<std::string>  __pyx_v_vec_info;
@@ -25340,96 +25469,135 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
   struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *__pyx_v_pnt = NULL;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
-  Py_ssize_t __pyx_t_1;
+  PyObject *__pyx_t_1 = NULL;
   PyObject *__pyx_t_2 = NULL;
-  Py_ssize_t __pyx_t_3;
-  Py_ssize_t __pyx_t_4;
-  PyObject *__pyx_t_5 = NULL;
-  PyObject *__pyx_t_6 = NULL;
-  int __pyx_t_7;
-  std::string __pyx_t_8;
+  PyObject *__pyx_t_3 = NULL;
+  int __pyx_t_4;
+  Py_ssize_t __pyx_t_5;
+  Py_ssize_t __pyx_t_6;
+  Py_ssize_t __pyx_t_7;
+  int __pyx_t_8;
+  std::string __pyx_t_9;
   int __pyx_lineno = 0;
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("create_blue_notes_file", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":863
+  /* "hyo2/enc/lib/s57/s57.pyx":915
+ * 
+ *     def create_blue_notes_file(self, filename: str, geo2notes, list_of_list: bool=True ):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython create_blue_notes_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_warnings); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 915, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_warn); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 915, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_2);
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+  /* "hyo2/enc/lib/s57/s57.pyx":917
+ *         warnings.warn(
+ *             "The Cython create_blue_notes_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,             # <<<<<<<<<<<<<<
+ *         )
+ *         cdef vector[_Geo2] vec_geo2
+ */
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 917, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_category, __pyx_builtin_FutureWarning) < 0) __PYX_ERR(1, 917, __pyx_L1_error)
+
+  /* "hyo2/enc/lib/s57/s57.pyx":915
+ * 
+ *     def create_blue_notes_file(self, filename: str, geo2notes, list_of_list: bool=True ):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython create_blue_notes_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_tuple__4, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 915, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+
+  /* "hyo2/enc/lib/s57/s57.pyx":924
  *         cdef bint has_info
  * 
  *         if list_of_list:             # <<<<<<<<<<<<<<
  *             has_info = len(geo2notes) == 4
  *             for m in range(len(geo2notes[0])):
  */
-  if (__pyx_v_list_of_list) {
+  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_list_of_list); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(1, 924, __pyx_L1_error)
+  if (__pyx_t_4) {
 
-    /* "hyo2/enc/lib/s57/s57.pyx":864
+    /* "hyo2/enc/lib/s57/s57.pyx":925
  * 
  *         if list_of_list:
  *             has_info = len(geo2notes) == 4             # <<<<<<<<<<<<<<
  *             for m in range(len(geo2notes[0])):
  *                 pnt = Geo2()
  */
-    __pyx_t_1 = PyObject_Length(__pyx_v_geo2notes); if (unlikely(__pyx_t_1 == ((Py_ssize_t)-1))) __PYX_ERR(1, 864, __pyx_L1_error)
-    __pyx_v_has_info = (__pyx_t_1 == 4);
+    __pyx_t_5 = PyObject_Length(__pyx_v_geo2notes); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 925, __pyx_L1_error)
+    __pyx_v_has_info = (__pyx_t_5 == 4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":865
+    /* "hyo2/enc/lib/s57/s57.pyx":926
  *         if list_of_list:
  *             has_info = len(geo2notes) == 4
  *             for m in range(len(geo2notes[0])):             # <<<<<<<<<<<<<<
  *                 pnt = Geo2()
  *                 pnt.x = geo2notes[0][m]
  */
-    __pyx_t_2 = __Pyx_GetItemInt(__pyx_v_geo2notes, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 865, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_1 = PyObject_Length(__pyx_t_2); if (unlikely(__pyx_t_1 == ((Py_ssize_t)-1))) __PYX_ERR(1, 865, __pyx_L1_error)
-    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    __pyx_t_3 = __pyx_t_1;
-    for (__pyx_t_4 = 0; __pyx_t_4 < __pyx_t_3; __pyx_t_4+=1) {
-      __pyx_v_m = __pyx_t_4;
+    __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo2notes, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 926, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_3);
+    __pyx_t_5 = PyObject_Length(__pyx_t_3); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 926, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+    __pyx_t_6 = __pyx_t_5;
+    for (__pyx_t_7 = 0; __pyx_t_7 < __pyx_t_6; __pyx_t_7+=1) {
+      __pyx_v_m = __pyx_t_7;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":866
+      /* "hyo2/enc/lib/s57/s57.pyx":927
  *             has_info = len(geo2notes) == 4
  *             for m in range(len(geo2notes[0])):
  *                 pnt = Geo2()             # <<<<<<<<<<<<<<
  *                 pnt.x = geo2notes[0][m]
  *                 pnt.y = geo2notes[1][m]
  */
-      __pyx_t_2 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 866, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_2);
-      __Pyx_XDECREF_SET(__pyx_v_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_2));
-      __pyx_t_2 = 0;
+      __pyx_t_3 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 927, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __Pyx_XDECREF_SET(__pyx_v_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_3));
+      __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":867
+      /* "hyo2/enc/lib/s57/s57.pyx":928
  *             for m in range(len(geo2notes[0])):
  *                 pnt = Geo2()
  *                 pnt.x = geo2notes[0][m]             # <<<<<<<<<<<<<<
  *                 pnt.y = geo2notes[1][m]
  *                 vec_geo2.push_back(deref(pnt._p))
  */
-      __pyx_t_2 = __Pyx_GetItemInt(__pyx_v_geo2notes, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 867, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_2);
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_t_2, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 867, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_x, __pyx_t_5) < 0) __PYX_ERR(1, 867, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo2notes, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 928, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 928, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_x, __pyx_t_1) < 0) __PYX_ERR(1, 928, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":868
+      /* "hyo2/enc/lib/s57/s57.pyx":929
  *                 pnt = Geo2()
  *                 pnt.x = geo2notes[0][m]
  *                 pnt.y = geo2notes[1][m]             # <<<<<<<<<<<<<<
  *                 vec_geo2.push_back(deref(pnt._p))
  *                 vec_note.push_back(geo2notes[2][m].encode())
  */
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo2notes, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 868, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_5, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 868, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_2);
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_y, __pyx_t_2) < 0) __PYX_ERR(1, 868, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2notes, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 929, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_t_1, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 929, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_y, __pyx_t_3) < 0) __PYX_ERR(1, 929, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":869
+      /* "hyo2/enc/lib/s57/s57.pyx":930
  *                 pnt.x = geo2notes[0][m]
  *                 pnt.y = geo2notes[1][m]
  *                 vec_geo2.push_back(deref(pnt._p))             # <<<<<<<<<<<<<<
@@ -25440,56 +25608,56 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
         __pyx_v_vec_geo2.push_back((*__pyx_v_pnt->_p));
       } catch(...) {
         __Pyx_CppExn2PyErr();
-        __PYX_ERR(1, 869, __pyx_L1_error)
+        __PYX_ERR(1, 930, __pyx_L1_error)
       }
 
-      /* "hyo2/enc/lib/s57/s57.pyx":870
+      /* "hyo2/enc/lib/s57/s57.pyx":931
  *                 pnt.y = geo2notes[1][m]
  *                 vec_geo2.push_back(deref(pnt._p))
  *                 vec_note.push_back(geo2notes[2][m].encode())             # <<<<<<<<<<<<<<
  *                 if has_info:
  *                     vec_info.push_back(geo2notes[3][m].encode())
  */
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo2notes, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 870, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_6 = __Pyx_GetItemInt(__pyx_t_5, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(1, 870, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_6);
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_encode); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 870, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-      __pyx_t_6 = NULL;
-      __pyx_t_7 = 0;
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2notes, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 931, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+      __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_1, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 931, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_2);
+      __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_encode); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 931, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+      __pyx_t_2 = NULL;
+      __pyx_t_8 = 0;
       #if CYTHON_UNPACK_METHODS
-      if (likely(PyMethod_Check(__pyx_t_5))) {
-        __pyx_t_6 = PyMethod_GET_SELF(__pyx_t_5);
-        if (likely(__pyx_t_6)) {
-          PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_5);
-          __Pyx_INCREF(__pyx_t_6);
+      if (likely(PyMethod_Check(__pyx_t_1))) {
+        __pyx_t_2 = PyMethod_GET_SELF(__pyx_t_1);
+        if (likely(__pyx_t_2)) {
+          PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_1);
+          __Pyx_INCREF(__pyx_t_2);
           __Pyx_INCREF(function);
-          __Pyx_DECREF_SET(__pyx_t_5, function);
-          __pyx_t_7 = 1;
+          __Pyx_DECREF_SET(__pyx_t_1, function);
+          __pyx_t_8 = 1;
         }
       }
       #endif
       {
-        PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
-        __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_5, __pyx_callargs+1-__pyx_t_7, 0+__pyx_t_7);
-        __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-        if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 870, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_2);
-        __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+        PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
+        __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_8, 0+__pyx_t_8);
+        __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
+        if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 931, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_3);
+        __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
       }
-      __pyx_t_8 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_2); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 870, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+      __pyx_t_9 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_3); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 931, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
       try {
-        __pyx_v_vec_note.push_back(__pyx_t_8);
+        __pyx_v_vec_note.push_back(__pyx_t_9);
       } catch(...) {
         __Pyx_CppExn2PyErr();
-        __PYX_ERR(1, 870, __pyx_L1_error)
+        __PYX_ERR(1, 931, __pyx_L1_error)
       }
 
-      /* "hyo2/enc/lib/s57/s57.pyx":871
+      /* "hyo2/enc/lib/s57/s57.pyx":932
  *                 vec_geo2.push_back(deref(pnt._p))
  *                 vec_note.push_back(geo2notes[2][m].encode())
  *                 if has_info:             # <<<<<<<<<<<<<<
@@ -25498,53 +25666,53 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
  */
       if (__pyx_v_has_info) {
 
-        /* "hyo2/enc/lib/s57/s57.pyx":872
+        /* "hyo2/enc/lib/s57/s57.pyx":933
  *                 vec_note.push_back(geo2notes[2][m].encode())
  *                 if has_info:
  *                     vec_info.push_back(geo2notes[3][m].encode())             # <<<<<<<<<<<<<<
  *         else:
  *             has_info = len(geo2notes[0]) == 4
  */
-        __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo2notes, 3, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 872, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_5);
-        __pyx_t_6 = __Pyx_GetItemInt(__pyx_t_5, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(1, 872, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_6);
-        __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-        __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_encode); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 872, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_5);
-        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-        __pyx_t_6 = NULL;
-        __pyx_t_7 = 0;
+        __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2notes, 3, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 933, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_1);
+        __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_1, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 933, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_2);
+        __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+        __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_encode); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 933, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_1);
+        __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+        __pyx_t_2 = NULL;
+        __pyx_t_8 = 0;
         #if CYTHON_UNPACK_METHODS
-        if (likely(PyMethod_Check(__pyx_t_5))) {
-          __pyx_t_6 = PyMethod_GET_SELF(__pyx_t_5);
-          if (likely(__pyx_t_6)) {
-            PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_5);
-            __Pyx_INCREF(__pyx_t_6);
+        if (likely(PyMethod_Check(__pyx_t_1))) {
+          __pyx_t_2 = PyMethod_GET_SELF(__pyx_t_1);
+          if (likely(__pyx_t_2)) {
+            PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_1);
+            __Pyx_INCREF(__pyx_t_2);
             __Pyx_INCREF(function);
-            __Pyx_DECREF_SET(__pyx_t_5, function);
-            __pyx_t_7 = 1;
+            __Pyx_DECREF_SET(__pyx_t_1, function);
+            __pyx_t_8 = 1;
           }
         }
         #endif
         {
-          PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
-          __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_5, __pyx_callargs+1-__pyx_t_7, 0+__pyx_t_7);
-          __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 872, __pyx_L1_error)
-          __Pyx_GOTREF(__pyx_t_2);
-          __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+          PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
+          __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_8, 0+__pyx_t_8);
+          __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
+          if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 933, __pyx_L1_error)
+          __Pyx_GOTREF(__pyx_t_3);
+          __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
         }
-        __pyx_t_8 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_2); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 872, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+        __pyx_t_9 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_3); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 933, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
         try {
-          __pyx_v_vec_info.push_back(__pyx_t_8);
+          __pyx_v_vec_info.push_back(__pyx_t_9);
         } catch(...) {
           __Pyx_CppExn2PyErr();
-          __PYX_ERR(1, 872, __pyx_L1_error)
+          __PYX_ERR(1, 933, __pyx_L1_error)
         }
 
-        /* "hyo2/enc/lib/s57/s57.pyx":871
+        /* "hyo2/enc/lib/s57/s57.pyx":932
  *                 vec_geo2.push_back(deref(pnt._p))
  *                 vec_note.push_back(geo2notes[2][m].encode())
  *                 if has_info:             # <<<<<<<<<<<<<<
@@ -25554,7 +25722,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
       }
     }
 
-    /* "hyo2/enc/lib/s57/s57.pyx":863
+    /* "hyo2/enc/lib/s57/s57.pyx":924
  *         cdef bint has_info
  * 
  *         if list_of_list:             # <<<<<<<<<<<<<<
@@ -25564,7 +25732,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
     goto __pyx_L3;
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":874
+  /* "hyo2/enc/lib/s57/s57.pyx":935
  *                     vec_info.push_back(geo2notes[3][m].encode())
  *         else:
  *             has_info = len(geo2notes[0]) == 4             # <<<<<<<<<<<<<<
@@ -25572,67 +25740,67 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
  *                 pnt = Geo2()
  */
   /*else*/ {
-    __pyx_t_2 = __Pyx_GetItemInt(__pyx_v_geo2notes, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 874, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_1 = PyObject_Length(__pyx_t_2); if (unlikely(__pyx_t_1 == ((Py_ssize_t)-1))) __PYX_ERR(1, 874, __pyx_L1_error)
-    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    __pyx_v_has_info = (__pyx_t_1 == 4);
+    __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo2notes, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 935, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_3);
+    __pyx_t_5 = PyObject_Length(__pyx_t_3); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 935, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+    __pyx_v_has_info = (__pyx_t_5 == 4);
 
-    /* "hyo2/enc/lib/s57/s57.pyx":875
+    /* "hyo2/enc/lib/s57/s57.pyx":936
  *         else:
  *             has_info = len(geo2notes[0]) == 4
  *             for m in range(len(geo2notes)):             # <<<<<<<<<<<<<<
  *                 pnt = Geo2()
  *                 pnt.x = geo2notes[m][0]
  */
-    __pyx_t_1 = PyObject_Length(__pyx_v_geo2notes); if (unlikely(__pyx_t_1 == ((Py_ssize_t)-1))) __PYX_ERR(1, 875, __pyx_L1_error)
-    __pyx_t_3 = __pyx_t_1;
-    for (__pyx_t_4 = 0; __pyx_t_4 < __pyx_t_3; __pyx_t_4+=1) {
-      __pyx_v_m = __pyx_t_4;
+    __pyx_t_5 = PyObject_Length(__pyx_v_geo2notes); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 936, __pyx_L1_error)
+    __pyx_t_6 = __pyx_t_5;
+    for (__pyx_t_7 = 0; __pyx_t_7 < __pyx_t_6; __pyx_t_7+=1) {
+      __pyx_v_m = __pyx_t_7;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":876
+      /* "hyo2/enc/lib/s57/s57.pyx":937
  *             has_info = len(geo2notes[0]) == 4
  *             for m in range(len(geo2notes)):
  *                 pnt = Geo2()             # <<<<<<<<<<<<<<
  *                 pnt.x = geo2notes[m][0]
  *                 pnt.y = geo2notes[m][1]
  */
-      __pyx_t_2 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 876, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_2);
-      __Pyx_XDECREF_SET(__pyx_v_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_2));
-      __pyx_t_2 = 0;
+      __pyx_t_3 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 937, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __Pyx_XDECREF_SET(__pyx_v_pnt, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_3));
+      __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":877
+      /* "hyo2/enc/lib/s57/s57.pyx":938
  *             for m in range(len(geo2notes)):
  *                 pnt = Geo2()
  *                 pnt.x = geo2notes[m][0]             # <<<<<<<<<<<<<<
  *                 pnt.y = geo2notes[m][1]
  *                 vec_geo2.push_back(deref(pnt._p))
  */
-      __pyx_t_2 = __Pyx_GetItemInt(__pyx_v_geo2notes, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 877, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_2);
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_t_2, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 877, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_x, __pyx_t_5) < 0) __PYX_ERR(1, 877, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo2notes, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 938, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 938, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_x, __pyx_t_1) < 0) __PYX_ERR(1, 938, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":878
+      /* "hyo2/enc/lib/s57/s57.pyx":939
  *                 pnt = Geo2()
  *                 pnt.x = geo2notes[m][0]
  *                 pnt.y = geo2notes[m][1]             # <<<<<<<<<<<<<<
  *                 vec_geo2.push_back(deref(pnt._p))
  *                 vec_note.push_back(geo2notes[m][2].encode())
  */
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo2notes, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 878, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_5, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 878, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_2);
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_y, __pyx_t_2) < 0) __PYX_ERR(1, 878, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2notes, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 939, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_t_1, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 939, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt), __pyx_n_s_y, __pyx_t_3) < 0) __PYX_ERR(1, 939, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":879
+      /* "hyo2/enc/lib/s57/s57.pyx":940
  *                 pnt.x = geo2notes[m][0]
  *                 pnt.y = geo2notes[m][1]
  *                 vec_geo2.push_back(deref(pnt._p))             # <<<<<<<<<<<<<<
@@ -25643,56 +25811,56 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
         __pyx_v_vec_geo2.push_back((*__pyx_v_pnt->_p));
       } catch(...) {
         __Pyx_CppExn2PyErr();
-        __PYX_ERR(1, 879, __pyx_L1_error)
+        __PYX_ERR(1, 940, __pyx_L1_error)
       }
 
-      /* "hyo2/enc/lib/s57/s57.pyx":880
+      /* "hyo2/enc/lib/s57/s57.pyx":941
  *                 pnt.y = geo2notes[m][1]
  *                 vec_geo2.push_back(deref(pnt._p))
  *                 vec_note.push_back(geo2notes[m][2].encode())             # <<<<<<<<<<<<<<
  *                 if has_info:
  *                     vec_info.push_back(geo2notes[m][3].encode())
  */
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo2notes, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 880, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_6 = __Pyx_GetItemInt(__pyx_t_5, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(1, 880, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_6);
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_encode); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 880, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-      __pyx_t_6 = NULL;
-      __pyx_t_7 = 0;
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2notes, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 941, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+      __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_1, 2, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 941, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_2);
+      __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_encode); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 941, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_1);
+      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+      __pyx_t_2 = NULL;
+      __pyx_t_8 = 0;
       #if CYTHON_UNPACK_METHODS
-      if (likely(PyMethod_Check(__pyx_t_5))) {
-        __pyx_t_6 = PyMethod_GET_SELF(__pyx_t_5);
-        if (likely(__pyx_t_6)) {
-          PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_5);
-          __Pyx_INCREF(__pyx_t_6);
+      if (likely(PyMethod_Check(__pyx_t_1))) {
+        __pyx_t_2 = PyMethod_GET_SELF(__pyx_t_1);
+        if (likely(__pyx_t_2)) {
+          PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_1);
+          __Pyx_INCREF(__pyx_t_2);
           __Pyx_INCREF(function);
-          __Pyx_DECREF_SET(__pyx_t_5, function);
-          __pyx_t_7 = 1;
+          __Pyx_DECREF_SET(__pyx_t_1, function);
+          __pyx_t_8 = 1;
         }
       }
       #endif
       {
-        PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
-        __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_5, __pyx_callargs+1-__pyx_t_7, 0+__pyx_t_7);
-        __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-        if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 880, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_2);
-        __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+        PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
+        __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_8, 0+__pyx_t_8);
+        __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
+        if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 941, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_3);
+        __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
       }
-      __pyx_t_8 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_2); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 880, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+      __pyx_t_9 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_3); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 941, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
       try {
-        __pyx_v_vec_note.push_back(__pyx_t_8);
+        __pyx_v_vec_note.push_back(__pyx_t_9);
       } catch(...) {
         __Pyx_CppExn2PyErr();
-        __PYX_ERR(1, 880, __pyx_L1_error)
+        __PYX_ERR(1, 941, __pyx_L1_error)
       }
 
-      /* "hyo2/enc/lib/s57/s57.pyx":881
+      /* "hyo2/enc/lib/s57/s57.pyx":942
  *                 vec_geo2.push_back(deref(pnt._p))
  *                 vec_note.push_back(geo2notes[m][2].encode())
  *                 if has_info:             # <<<<<<<<<<<<<<
@@ -25701,53 +25869,53 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
  */
       if (__pyx_v_has_info) {
 
-        /* "hyo2/enc/lib/s57/s57.pyx":882
+        /* "hyo2/enc/lib/s57/s57.pyx":943
  *                 vec_note.push_back(geo2notes[m][2].encode())
  *                 if has_info:
  *                     vec_info.push_back(geo2notes[m][3].encode())             # <<<<<<<<<<<<<<
  * 
  *         if has_info:
  */
-        __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo2notes, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 882, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_5);
-        __pyx_t_6 = __Pyx_GetItemInt(__pyx_t_5, 3, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_6)) __PYX_ERR(1, 882, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_6);
-        __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-        __pyx_t_5 = __Pyx_PyObject_GetAttrStr(__pyx_t_6, __pyx_n_s_encode); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 882, __pyx_L1_error)
-        __Pyx_GOTREF(__pyx_t_5);
-        __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-        __pyx_t_6 = NULL;
-        __pyx_t_7 = 0;
+        __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2notes, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 943, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_1);
+        __pyx_t_2 = __Pyx_GetItemInt(__pyx_t_1, 3, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 943, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_2);
+        __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+        __pyx_t_1 = __Pyx_PyObject_GetAttrStr(__pyx_t_2, __pyx_n_s_encode); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 943, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_1);
+        __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+        __pyx_t_2 = NULL;
+        __pyx_t_8 = 0;
         #if CYTHON_UNPACK_METHODS
-        if (likely(PyMethod_Check(__pyx_t_5))) {
-          __pyx_t_6 = PyMethod_GET_SELF(__pyx_t_5);
-          if (likely(__pyx_t_6)) {
-            PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_5);
-            __Pyx_INCREF(__pyx_t_6);
+        if (likely(PyMethod_Check(__pyx_t_1))) {
+          __pyx_t_2 = PyMethod_GET_SELF(__pyx_t_1);
+          if (likely(__pyx_t_2)) {
+            PyObject* function = PyMethod_GET_FUNCTION(__pyx_t_1);
+            __Pyx_INCREF(__pyx_t_2);
             __Pyx_INCREF(function);
-            __Pyx_DECREF_SET(__pyx_t_5, function);
-            __pyx_t_7 = 1;
+            __Pyx_DECREF_SET(__pyx_t_1, function);
+            __pyx_t_8 = 1;
           }
         }
         #endif
         {
-          PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
-          __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_5, __pyx_callargs+1-__pyx_t_7, 0+__pyx_t_7);
-          __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 882, __pyx_L1_error)
-          __Pyx_GOTREF(__pyx_t_2);
-          __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
+          PyObject *__pyx_callargs[2] = {__pyx_t_2, NULL};
+          __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_1, __pyx_callargs+1-__pyx_t_8, 0+__pyx_t_8);
+          __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
+          if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 943, __pyx_L1_error)
+          __Pyx_GOTREF(__pyx_t_3);
+          __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
         }
-        __pyx_t_8 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_2); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 882, __pyx_L1_error)
-        __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+        __pyx_t_9 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_3); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 943, __pyx_L1_error)
+        __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
         try {
-          __pyx_v_vec_info.push_back(__pyx_t_8);
+          __pyx_v_vec_info.push_back(__pyx_t_9);
         } catch(...) {
           __Pyx_CppExn2PyErr();
-          __PYX_ERR(1, 882, __pyx_L1_error)
+          __PYX_ERR(1, 943, __pyx_L1_error)
         }
 
-        /* "hyo2/enc/lib/s57/s57.pyx":881
+        /* "hyo2/enc/lib/s57/s57.pyx":942
  *                 vec_geo2.push_back(deref(pnt._p))
  *                 vec_note.push_back(geo2notes[m][2].encode())
  *                 if has_info:             # <<<<<<<<<<<<<<
@@ -25759,7 +25927,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
   }
   __pyx_L3:;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":884
+  /* "hyo2/enc/lib/s57/s57.pyx":945
  *                     vec_info.push_back(geo2notes[m][3].encode())
  * 
  *         if has_info:             # <<<<<<<<<<<<<<
@@ -25768,19 +25936,19 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
  */
   if (__pyx_v_has_info) {
 
-    /* "hyo2/enc/lib/s57/s57.pyx":885
+    /* "hyo2/enc/lib/s57/s57.pyx":946
  * 
  *         if has_info:
  *             deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note,             # <<<<<<<<<<<<<<
  *                                                   infos=vec_info)
  *         else:
  */
-    __pyx_t_2 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 885, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_8 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_2); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 885, __pyx_L1_error)
-    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+    __pyx_t_3 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 946, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_3);
+    __pyx_t_9 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_3); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 946, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "hyo2/enc/lib/s57/s57.pyx":886
+    /* "hyo2/enc/lib/s57/s57.pyx":947
  *         if has_info:
  *             deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note,
  *                                                   infos=vec_info)             # <<<<<<<<<<<<<<
@@ -25788,13 +25956,13 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
  *             deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note)
  */
     try {
-      (*__pyx_v_self->_p).create_blue_notes_file(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_8), __pyx_v_vec_geo2, __pyx_v_vec_note, __pyx_v_vec_info);
+      (*__pyx_v_self->_p).create_blue_notes_file(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_9), __pyx_v_vec_geo2, __pyx_v_vec_note, __pyx_v_vec_info);
     } catch(...) {
       __Pyx_CppExn2PyErr();
-      __PYX_ERR(1, 885, __pyx_L1_error)
+      __PYX_ERR(1, 946, __pyx_L1_error)
     }
 
-    /* "hyo2/enc/lib/s57/s57.pyx":884
+    /* "hyo2/enc/lib/s57/s57.pyx":945
  *                     vec_info.push_back(geo2notes[m][3].encode())
  * 
  *         if has_info:             # <<<<<<<<<<<<<<
@@ -25804,42 +25972,42 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
     goto __pyx_L10;
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":888
+  /* "hyo2/enc/lib/s57/s57.pyx":949
  *                                                   infos=vec_info)
  *         else:
  *             deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note)             # <<<<<<<<<<<<<<
  * 
- *     def create_tin_file(self, str filename, geo2edges_a, geo2edges_b, bint list_of_list=True ):
+ *     def create_tin_file(self, filename: str, geo2edges_a, geo2edges_b, list_of_list: bool=True ):
  */
   /*else*/ {
-    __pyx_t_2 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 888, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_2);
-    __pyx_t_8 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_2); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 888, __pyx_L1_error)
-    __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+    __pyx_t_3 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 949, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_3);
+    __pyx_t_9 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_3); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 949, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     try {
-      (*__pyx_v_self->_p).create_blue_notes_file(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_8), __pyx_v_vec_geo2, __pyx_v_vec_note);
+      (*__pyx_v_self->_p).create_blue_notes_file(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_9), __pyx_v_vec_geo2, __pyx_v_vec_note);
     } catch(...) {
       __Pyx_CppExn2PyErr();
-      __PYX_ERR(1, 888, __pyx_L1_error)
+      __PYX_ERR(1, 949, __pyx_L1_error)
     }
   }
   __pyx_L10:;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":857
+  /* "hyo2/enc/lib/s57/s57.pyx":914
  *         deref(self._p).create_soundings_file(filename=filename.encode(), geo3s=vec_geo3, splitting=True)
  * 
- *     def create_blue_notes_file(self, str filename, geo2notes, bint list_of_list=True ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo2] vec_geo2
- *         cdef vector[string] vec_note
+ *     def create_blue_notes_file(self, filename: str, geo2notes, list_of_list: bool=True ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_blue_notes_file() is deprecated since hyo2.enc v.1.4.0.",
  */
 
   /* function exit code */
   __pyx_r = Py_None; __Pyx_INCREF(Py_None);
   goto __pyx_L0;
   __pyx_L1_error:;
+  __Pyx_XDECREF(__pyx_t_1);
   __Pyx_XDECREF(__pyx_t_2);
-  __Pyx_XDECREF(__pyx_t_5);
-  __Pyx_XDECREF(__pyx_t_6);
+  __Pyx_XDECREF(__pyx_t_3);
   __Pyx_AddTraceback("hyo2.enc.lib.s57.s57.S57.create_blue_notes_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
@@ -25849,12 +26017,12 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_20create_blue_notes_fil
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":890
+/* "hyo2/enc/lib/s57/s57.pyx":951
  *             deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note)
  * 
- *     def create_tin_file(self, str filename, geo2edges_a, geo2edges_b, bint list_of_list=True ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo2] vec_geo2_a
- *         cdef vector[_Geo2] vec_geo2_b
+ *     def create_tin_file(self, filename: str, geo2edges_a, geo2edges_b, list_of_list: bool=True ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_tin_file() is deprecated since hyo2.enc v.1.4.0.",
  */
 
 /* Python wrapper */
@@ -25876,7 +26044,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   PyObject *__pyx_v_filename = 0;
   PyObject *__pyx_v_geo2edges_a = 0;
   PyObject *__pyx_v_geo2edges_b = 0;
-  int __pyx_v_list_of_list;
+  PyObject *__pyx_v_list_of_list = 0;
   #if !CYTHON_METH_FASTCALL
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   #endif
@@ -25898,6 +26066,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __pyx_kwvalues = __Pyx_KwValues_FASTCALL(__pyx_args, __pyx_nargs);
   {
     PyObject **__pyx_pyargnames[] = {&__pyx_n_s_filename,&__pyx_n_s_geo2edges_a,&__pyx_n_s_geo2edges_b,&__pyx_n_s_list_of_list,0};
+    values[3] = __Pyx_Arg_NewRef_FASTCALL(((PyObject *)Py_True));
     if (__pyx_kwds) {
       Py_ssize_t kw_args;
       switch (__pyx_nargs) {
@@ -25919,7 +26088,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 890, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 951, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -25927,9 +26096,9 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 890, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 951, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("create_tin_file", 0, 3, 4, 1); __PYX_ERR(1, 890, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("create_tin_file", 0, 3, 4, 1); __PYX_ERR(1, 951, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  2:
@@ -25937,21 +26106,21 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[2]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 890, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 951, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("create_tin_file", 0, 3, 4, 2); __PYX_ERR(1, 890, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("create_tin_file", 0, 3, 4, 2); __PYX_ERR(1, 951, __pyx_L3_error)
         }
         CYTHON_FALLTHROUGH;
         case  3:
         if (kw_args > 0) {
           PyObject* value = __Pyx_GetKwValue_FASTCALL(__pyx_kwds, __pyx_kwvalues, __pyx_n_s_list_of_list);
           if (value) { values[3] = __Pyx_Arg_NewRef_FASTCALL(value); kw_args--; }
-          else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 890, __pyx_L3_error)
+          else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 951, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "create_tin_file") < 0)) __PYX_ERR(1, 890, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "create_tin_file") < 0)) __PYX_ERR(1, 951, __pyx_L3_error)
       }
     } else {
       switch (__pyx_nargs) {
@@ -25967,15 +26136,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
     __pyx_v_filename = ((PyObject*)values[0]);
     __pyx_v_geo2edges_a = values[1];
     __pyx_v_geo2edges_b = values[2];
-    if (values[3]) {
-      __pyx_v_list_of_list = __Pyx_PyObject_IsTrue(values[3]); if (unlikely((__pyx_v_list_of_list == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 890, __pyx_L3_error)
-    } else {
-      __pyx_v_list_of_list = ((int)1);
-    }
+    __pyx_v_list_of_list = values[3];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("create_tin_file", 0, 3, 4, __pyx_nargs); __PYX_ERR(1, 890, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("create_tin_file", 0, 3, 4, __pyx_nargs); __PYX_ERR(1, 951, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -25989,7 +26154,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 1, "filename", 1))) __PYX_ERR(1, 890, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 0, "filename", 1))) __PYX_ERR(1, 951, __pyx_L1_error)
   __pyx_r = __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *)__pyx_v_self), __pyx_v_filename, __pyx_v_geo2edges_a, __pyx_v_geo2edges_b, __pyx_v_list_of_list);
 
   /* function exit code */
@@ -26007,7 +26172,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo2edges_a, PyObject *__pyx_v_geo2edges_b, int __pyx_v_list_of_list) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_geo2edges_a, PyObject *__pyx_v_geo2edges_b, PyObject *__pyx_v_list_of_list) {
   std::vector<hyo::geo2>  __pyx_v_vec_geo2_a;
   std::vector<hyo::geo2>  __pyx_v_vec_geo2_b;
   Py_ssize_t __pyx_v_m;
@@ -26016,83 +26181,123 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struc
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
-  Py_ssize_t __pyx_t_2;
-  Py_ssize_t __pyx_t_3;
-  Py_ssize_t __pyx_t_4;
-  PyObject *__pyx_t_5 = NULL;
-  std::string __pyx_t_6;
+  PyObject *__pyx_t_2 = NULL;
+  PyObject *__pyx_t_3 = NULL;
+  int __pyx_t_4;
+  Py_ssize_t __pyx_t_5;
+  Py_ssize_t __pyx_t_6;
+  Py_ssize_t __pyx_t_7;
+  std::string __pyx_t_8;
   int __pyx_lineno = 0;
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("create_tin_file", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":894
+  /* "hyo2/enc/lib/s57/s57.pyx":952
+ * 
+ *     def create_tin_file(self, filename: str, geo2edges_a, geo2edges_b, list_of_list: bool=True ):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython create_tin_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_warnings); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 952, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_warn); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 952, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_2);
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+  /* "hyo2/enc/lib/s57/s57.pyx":954
+ *         warnings.warn(
+ *             "The Cython create_tin_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,             # <<<<<<<<<<<<<<
+ *         )
+ *         cdef vector[_Geo2] vec_geo2_a
+ */
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 954, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_category, __pyx_builtin_FutureWarning) < 0) __PYX_ERR(1, 954, __pyx_L1_error)
+
+  /* "hyo2/enc/lib/s57/s57.pyx":952
+ * 
+ *     def create_tin_file(self, filename: str, geo2edges_a, geo2edges_b, list_of_list: bool=True ):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython create_tin_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_tuple__5, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 952, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+
+  /* "hyo2/enc/lib/s57/s57.pyx":959
  *         cdef vector[_Geo2] vec_geo2_b
  * 
  *         if list_of_list:             # <<<<<<<<<<<<<<
  *             for m in range(len(geo2edges_a[0])):
  *                 pnt_a = Geo2()
  */
-  if (__pyx_v_list_of_list) {
+  __pyx_t_4 = __Pyx_PyObject_IsTrue(__pyx_v_list_of_list); if (unlikely((__pyx_t_4 < 0))) __PYX_ERR(1, 959, __pyx_L1_error)
+  if (__pyx_t_4) {
 
-    /* "hyo2/enc/lib/s57/s57.pyx":895
+    /* "hyo2/enc/lib/s57/s57.pyx":960
  * 
  *         if list_of_list:
  *             for m in range(len(geo2edges_a[0])):             # <<<<<<<<<<<<<<
  *                 pnt_a = Geo2()
  *                 pnt_a.x = geo2edges_a[0][m]
  */
-    __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2edges_a, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 895, __pyx_L1_error)
-    __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_2 = PyObject_Length(__pyx_t_1); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(1, 895, __pyx_L1_error)
-    __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-    __pyx_t_3 = __pyx_t_2;
-    for (__pyx_t_4 = 0; __pyx_t_4 < __pyx_t_3; __pyx_t_4+=1) {
-      __pyx_v_m = __pyx_t_4;
+    __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo2edges_a, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 960, __pyx_L1_error)
+    __Pyx_GOTREF(__pyx_t_3);
+    __pyx_t_5 = PyObject_Length(__pyx_t_3); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 960, __pyx_L1_error)
+    __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+    __pyx_t_6 = __pyx_t_5;
+    for (__pyx_t_7 = 0; __pyx_t_7 < __pyx_t_6; __pyx_t_7+=1) {
+      __pyx_v_m = __pyx_t_7;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":896
+      /* "hyo2/enc/lib/s57/s57.pyx":961
  *         if list_of_list:
  *             for m in range(len(geo2edges_a[0])):
  *                 pnt_a = Geo2()             # <<<<<<<<<<<<<<
  *                 pnt_a.x = geo2edges_a[0][m]
  *                 pnt_a.y = geo2edges_a[1][m]
  */
-      __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 896, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_XDECREF_SET(__pyx_v_pnt_a, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_1));
-      __pyx_t_1 = 0;
+      __pyx_t_3 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 961, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __Pyx_XDECREF_SET(__pyx_v_pnt_a, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_3));
+      __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":897
+      /* "hyo2/enc/lib/s57/s57.pyx":962
  *             for m in range(len(geo2edges_a[0])):
  *                 pnt_a = Geo2()
  *                 pnt_a.x = geo2edges_a[0][m]             # <<<<<<<<<<<<<<
  *                 pnt_a.y = geo2edges_a[1][m]
  *                 vec_geo2_a.push_back(deref(pnt_a._p))
  */
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2edges_a, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 897, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo2edges_a, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 962, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 962, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_t_1, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 897, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_a), __pyx_n_s_x, __pyx_t_1) < 0) __PYX_ERR(1, 962, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_a), __pyx_n_s_x, __pyx_t_5) < 0) __PYX_ERR(1, 897, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":898
+      /* "hyo2/enc/lib/s57/s57.pyx":963
  *                 pnt_a = Geo2()
  *                 pnt_a.x = geo2edges_a[0][m]
  *                 pnt_a.y = geo2edges_a[1][m]             # <<<<<<<<<<<<<<
  *                 vec_geo2_a.push_back(deref(pnt_a._p))
  * 
  */
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo2edges_a, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 898, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_5, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 898, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2edges_a, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 963, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_a), __pyx_n_s_y, __pyx_t_1) < 0) __PYX_ERR(1, 898, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_t_1, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 963, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_a), __pyx_n_s_y, __pyx_t_3) < 0) __PYX_ERR(1, 963, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":899
+      /* "hyo2/enc/lib/s57/s57.pyx":964
  *                 pnt_a.x = geo2edges_a[0][m]
  *                 pnt_a.y = geo2edges_a[1][m]
  *                 vec_geo2_a.push_back(deref(pnt_a._p))             # <<<<<<<<<<<<<<
@@ -26103,52 +26308,52 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struc
         __pyx_v_vec_geo2_a.push_back((*__pyx_v_pnt_a->_p));
       } catch(...) {
         __Pyx_CppExn2PyErr();
-        __PYX_ERR(1, 899, __pyx_L1_error)
+        __PYX_ERR(1, 964, __pyx_L1_error)
       }
 
-      /* "hyo2/enc/lib/s57/s57.pyx":901
+      /* "hyo2/enc/lib/s57/s57.pyx":966
  *                 vec_geo2_a.push_back(deref(pnt_a._p))
  * 
  *                 pnt_b = Geo2()             # <<<<<<<<<<<<<<
  *                 pnt_b.x = geo2edges_b[0][m]
  *                 pnt_b.y = geo2edges_b[1][m]
  */
-      __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 901, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_XDECREF_SET(__pyx_v_pnt_b, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_1));
-      __pyx_t_1 = 0;
+      __pyx_t_3 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 966, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __Pyx_XDECREF_SET(__pyx_v_pnt_b, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_3));
+      __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":902
+      /* "hyo2/enc/lib/s57/s57.pyx":967
  * 
  *                 pnt_b = Geo2()
  *                 pnt_b.x = geo2edges_b[0][m]             # <<<<<<<<<<<<<<
  *                 pnt_b.y = geo2edges_b[1][m]
  *                 vec_geo2_b.push_back(deref(pnt_b._p))
  */
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2edges_b, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 902, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo2edges_b, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 967, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 967, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_t_1, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 902, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_b), __pyx_n_s_x, __pyx_t_1) < 0) __PYX_ERR(1, 967, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_b), __pyx_n_s_x, __pyx_t_5) < 0) __PYX_ERR(1, 902, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":903
+      /* "hyo2/enc/lib/s57/s57.pyx":968
  *                 pnt_b = Geo2()
  *                 pnt_b.x = geo2edges_b[0][m]
  *                 pnt_b.y = geo2edges_b[1][m]             # <<<<<<<<<<<<<<
  *                 vec_geo2_b.push_back(deref(pnt_b._p))
  * 
  */
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo2edges_b, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 903, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_5, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 903, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2edges_b, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 968, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_b), __pyx_n_s_y, __pyx_t_1) < 0) __PYX_ERR(1, 903, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_t_1, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 968, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_b), __pyx_n_s_y, __pyx_t_3) < 0) __PYX_ERR(1, 968, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":904
+      /* "hyo2/enc/lib/s57/s57.pyx":969
  *                 pnt_b.x = geo2edges_b[0][m]
  *                 pnt_b.y = geo2edges_b[1][m]
  *                 vec_geo2_b.push_back(deref(pnt_b._p))             # <<<<<<<<<<<<<<
@@ -26159,11 +26364,11 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struc
         __pyx_v_vec_geo2_b.push_back((*__pyx_v_pnt_b->_p));
       } catch(...) {
         __Pyx_CppExn2PyErr();
-        __PYX_ERR(1, 904, __pyx_L1_error)
+        __PYX_ERR(1, 969, __pyx_L1_error)
       }
     }
 
-    /* "hyo2/enc/lib/s57/s57.pyx":894
+    /* "hyo2/enc/lib/s57/s57.pyx":959
  *         cdef vector[_Geo2] vec_geo2_b
  * 
  *         if list_of_list:             # <<<<<<<<<<<<<<
@@ -26173,7 +26378,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struc
     goto __pyx_L3;
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":907
+  /* "hyo2/enc/lib/s57/s57.pyx":972
  * 
  *         else:
  *             for m in range(len(geo2edges_a)):             # <<<<<<<<<<<<<<
@@ -26181,54 +26386,54 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struc
  *                 pnt_a.x = geo2edges_a[m][0]
  */
   /*else*/ {
-    __pyx_t_2 = PyObject_Length(__pyx_v_geo2edges_a); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(1, 907, __pyx_L1_error)
-    __pyx_t_3 = __pyx_t_2;
-    for (__pyx_t_4 = 0; __pyx_t_4 < __pyx_t_3; __pyx_t_4+=1) {
-      __pyx_v_m = __pyx_t_4;
+    __pyx_t_5 = PyObject_Length(__pyx_v_geo2edges_a); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(1, 972, __pyx_L1_error)
+    __pyx_t_6 = __pyx_t_5;
+    for (__pyx_t_7 = 0; __pyx_t_7 < __pyx_t_6; __pyx_t_7+=1) {
+      __pyx_v_m = __pyx_t_7;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":908
+      /* "hyo2/enc/lib/s57/s57.pyx":973
  *         else:
  *             for m in range(len(geo2edges_a)):
  *                 pnt_a = Geo2()             # <<<<<<<<<<<<<<
  *                 pnt_a.x = geo2edges_a[m][0]
  *                 pnt_a.y = geo2edges_a[m][1]
  */
-      __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 908, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_XDECREF_SET(__pyx_v_pnt_a, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_1));
-      __pyx_t_1 = 0;
+      __pyx_t_3 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 973, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __Pyx_XDECREF_SET(__pyx_v_pnt_a, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_3));
+      __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":909
+      /* "hyo2/enc/lib/s57/s57.pyx":974
  *             for m in range(len(geo2edges_a)):
  *                 pnt_a = Geo2()
  *                 pnt_a.x = geo2edges_a[m][0]             # <<<<<<<<<<<<<<
  *                 pnt_a.y = geo2edges_a[m][1]
  *                 vec_geo2_a.push_back(deref(pnt_a._p))
  */
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2edges_a, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 909, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo2edges_a, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 974, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 974, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_t_1, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 909, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_a), __pyx_n_s_x, __pyx_t_1) < 0) __PYX_ERR(1, 974, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_a), __pyx_n_s_x, __pyx_t_5) < 0) __PYX_ERR(1, 909, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":910
+      /* "hyo2/enc/lib/s57/s57.pyx":975
  *                 pnt_a = Geo2()
  *                 pnt_a.x = geo2edges_a[m][0]
  *                 pnt_a.y = geo2edges_a[m][1]             # <<<<<<<<<<<<<<
  *                 vec_geo2_a.push_back(deref(pnt_a._p))
  * 
  */
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo2edges_a, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 910, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_5, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 910, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2edges_a, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 975, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_a), __pyx_n_s_y, __pyx_t_1) < 0) __PYX_ERR(1, 910, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_t_1, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 975, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_a), __pyx_n_s_y, __pyx_t_3) < 0) __PYX_ERR(1, 975, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":911
+      /* "hyo2/enc/lib/s57/s57.pyx":976
  *                 pnt_a.x = geo2edges_a[m][0]
  *                 pnt_a.y = geo2edges_a[m][1]
  *                 vec_geo2_a.push_back(deref(pnt_a._p))             # <<<<<<<<<<<<<<
@@ -26239,52 +26444,52 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struc
         __pyx_v_vec_geo2_a.push_back((*__pyx_v_pnt_a->_p));
       } catch(...) {
         __Pyx_CppExn2PyErr();
-        __PYX_ERR(1, 911, __pyx_L1_error)
+        __PYX_ERR(1, 976, __pyx_L1_error)
       }
 
-      /* "hyo2/enc/lib/s57/s57.pyx":913
+      /* "hyo2/enc/lib/s57/s57.pyx":978
  *                 vec_geo2_a.push_back(deref(pnt_a._p))
  * 
  *                 pnt_b = Geo2()             # <<<<<<<<<<<<<<
  *                 pnt_b.x = geo2edges_b[m][0]
  *                 pnt_b.y = geo2edges_b[m][1]
  */
-      __pyx_t_1 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 913, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_XDECREF_SET(__pyx_v_pnt_b, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_1));
-      __pyx_t_1 = 0;
+      __pyx_t_3 = __Pyx_PyObject_CallNoArg(((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 978, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __Pyx_XDECREF_SET(__pyx_v_pnt_b, ((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *)__pyx_t_3));
+      __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":914
+      /* "hyo2/enc/lib/s57/s57.pyx":979
  * 
  *                 pnt_b = Geo2()
  *                 pnt_b.x = geo2edges_b[m][0]             # <<<<<<<<<<<<<<
  *                 pnt_b.y = geo2edges_b[m][1]
  *                 vec_geo2_b.push_back(deref(pnt_b._p))
  */
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2edges_b, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 914, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_v_geo2edges_b, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 979, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_3, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 979, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_t_1, 0, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 914, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_b), __pyx_n_s_x, __pyx_t_1) < 0) __PYX_ERR(1, 979, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_b), __pyx_n_s_x, __pyx_t_5) < 0) __PYX_ERR(1, 914, __pyx_L1_error)
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":915
+      /* "hyo2/enc/lib/s57/s57.pyx":980
  *                 pnt_b = Geo2()
  *                 pnt_b.x = geo2edges_b[m][0]
  *                 pnt_b.y = geo2edges_b[m][1]             # <<<<<<<<<<<<<<
  *                 vec_geo2_b.push_back(deref(pnt_b._p))
  * 
  */
-      __pyx_t_5 = __Pyx_GetItemInt(__pyx_v_geo2edges_b, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_5)) __PYX_ERR(1, 915, __pyx_L1_error)
-      __Pyx_GOTREF(__pyx_t_5);
-      __pyx_t_1 = __Pyx_GetItemInt(__pyx_t_5, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 915, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_GetItemInt(__pyx_v_geo2edges_b, __pyx_v_m, Py_ssize_t, 1, PyInt_FromSsize_t, 0, 1, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 980, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
-      __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_b), __pyx_n_s_y, __pyx_t_1) < 0) __PYX_ERR(1, 915, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_GetItemInt(__pyx_t_1, 1, long, 1, __Pyx_PyInt_From_long, 0, 0, 1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 980, __pyx_L1_error)
+      __Pyx_GOTREF(__pyx_t_3);
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+      if (__Pyx_PyObject_SetAttrStr(((PyObject *)__pyx_v_pnt_b), __pyx_n_s_y, __pyx_t_3) < 0) __PYX_ERR(1, 980, __pyx_L1_error)
+      __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-      /* "hyo2/enc/lib/s57/s57.pyx":916
+      /* "hyo2/enc/lib/s57/s57.pyx":981
  *                 pnt_b.x = geo2edges_b[m][0]
  *                 pnt_b.y = geo2edges_b[m][1]
  *                 vec_geo2_b.push_back(deref(pnt_b._p))             # <<<<<<<<<<<<<<
@@ -26295,36 +26500,36 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struc
         __pyx_v_vec_geo2_b.push_back((*__pyx_v_pnt_b->_p));
       } catch(...) {
         __Pyx_CppExn2PyErr();
-        __PYX_ERR(1, 916, __pyx_L1_error)
+        __PYX_ERR(1, 981, __pyx_L1_error)
       }
     }
   }
   __pyx_L3:;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":918
+  /* "hyo2/enc/lib/s57/s57.pyx":983
  *                 vec_geo2_b.push_back(deref(pnt_b._p))
  * 
  *         deref(self._p).create_tin_file(filename=filename.encode(), geo2s_a=vec_geo2_a, geo2s_b=vec_geo2_b)             # <<<<<<<<<<<<<<
  * 
- *     def depth_truncate(self, str filename, int precision):
+ *     def depth_truncate(self, filename: str, precision: int):
  */
-  __pyx_t_1 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 918, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_6 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 918, __pyx_L1_error)
-  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  __pyx_t_3 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 983, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  __pyx_t_8 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_3); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 983, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   try {
-    (*__pyx_v_self->_p).create_tin_file(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_6), __pyx_v_vec_geo2_a, __pyx_v_vec_geo2_b);
+    (*__pyx_v_self->_p).create_tin_file(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_8), __pyx_v_vec_geo2_a, __pyx_v_vec_geo2_b);
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 918, __pyx_L1_error)
+    __PYX_ERR(1, 983, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":890
+  /* "hyo2/enc/lib/s57/s57.pyx":951
  *             deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note)
  * 
- *     def create_tin_file(self, str filename, geo2edges_a, geo2edges_b, bint list_of_list=True ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo2] vec_geo2_a
- *         cdef vector[_Geo2] vec_geo2_b
+ *     def create_tin_file(self, filename: str, geo2edges_a, geo2edges_b, list_of_list: bool=True ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_tin_file() is deprecated since hyo2.enc v.1.4.0.",
  */
 
   /* function exit code */
@@ -26332,7 +26537,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struc
   goto __pyx_L0;
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_XDECREF(__pyx_t_5);
+  __Pyx_XDECREF(__pyx_t_2);
+  __Pyx_XDECREF(__pyx_t_3);
   __Pyx_AddTraceback("hyo2.enc.lib.s57.s57.S57.create_tin_file", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
@@ -26343,12 +26549,12 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_22create_tin_file(struc
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":920
+/* "hyo2/enc/lib/s57/s57.pyx":985
  *         deref(self._p).create_tin_file(filename=filename.encode(), geo2s_a=vec_geo2_a, geo2s_b=vec_geo2_b)
  * 
- *     def depth_truncate(self, str filename, int precision):             # <<<<<<<<<<<<<<
- *         deref(self._p).depth_truncate(filename=filename.encode(), precision=precision)
- * 
+ *     def depth_truncate(self, filename: str, precision: int):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython depth_truncate() is deprecated since hyo2.enc v.1.4.0.",
  */
 
 /* Python wrapper */
@@ -26368,7 +26574,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ) {
   PyObject *__pyx_v_filename = 0;
-  int __pyx_v_precision;
+  PyObject *__pyx_v_precision = 0;
   #if !CYTHON_METH_FASTCALL
   CYTHON_UNUSED Py_ssize_t __pyx_nargs;
   #endif
@@ -26407,7 +26613,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[0]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 920, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 985, __pyx_L3_error)
         else goto __pyx_L5_argtuple_error;
         CYTHON_FALLTHROUGH;
         case  1:
@@ -26415,14 +26621,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
           (void)__Pyx_Arg_NewRef_FASTCALL(values[1]);
           kw_args--;
         }
-        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 920, __pyx_L3_error)
+        else if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 985, __pyx_L3_error)
         else {
-          __Pyx_RaiseArgtupleInvalid("depth_truncate", 1, 2, 2, 1); __PYX_ERR(1, 920, __pyx_L3_error)
+          __Pyx_RaiseArgtupleInvalid("depth_truncate", 1, 2, 2, 1); __PYX_ERR(1, 985, __pyx_L3_error)
         }
       }
       if (unlikely(kw_args > 0)) {
         const Py_ssize_t kwd_pos_args = __pyx_nargs;
-        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "depth_truncate") < 0)) __PYX_ERR(1, 920, __pyx_L3_error)
+        if (unlikely(__Pyx_ParseOptionalKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values + 0, kwd_pos_args, "depth_truncate") < 0)) __PYX_ERR(1, 985, __pyx_L3_error)
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
@@ -26431,11 +26637,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       values[1] = __Pyx_Arg_FASTCALL(__pyx_args, 1);
     }
     __pyx_v_filename = ((PyObject*)values[0]);
-    __pyx_v_precision = __Pyx_PyInt_As_int(values[1]); if (unlikely((__pyx_v_precision == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 920, __pyx_L3_error)
+    __pyx_v_precision = ((PyObject*)values[1]);
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("depth_truncate", 1, 2, 2, __pyx_nargs); __PYX_ERR(1, 920, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("depth_truncate", 1, 2, 2, __pyx_nargs); __PYX_ERR(1, 985, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -26449,7 +26655,8 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 1, "filename", 1))) __PYX_ERR(1, 920, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_filename), (&PyString_Type), 0, "filename", 1))) __PYX_ERR(1, 985, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_precision), (&PyInt_Type), 0, "precision", 1))) __PYX_ERR(1, 985, __pyx_L1_error)
   __pyx_r = __pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_24depth_truncate(((struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *)__pyx_v_self), __pyx_v_filename, __pyx_v_precision);
 
   /* function exit code */
@@ -26467,40 +26674,81 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_24depth_truncate(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, int __pyx_v_precision) {
+static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_24depth_truncate(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57 *__pyx_v_self, PyObject *__pyx_v_filename, PyObject *__pyx_v_precision) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
-  std::string __pyx_t_2;
+  PyObject *__pyx_t_2 = NULL;
+  PyObject *__pyx_t_3 = NULL;
+  std::string __pyx_t_4;
+  int __pyx_t_5;
   int __pyx_lineno = 0;
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("depth_truncate", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":921
+  /* "hyo2/enc/lib/s57/s57.pyx":986
  * 
- *     def depth_truncate(self, str filename, int precision):
+ *     def depth_truncate(self, filename: str, precision: int):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython depth_truncate() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __Pyx_GetModuleGlobalName(__pyx_t_1, __pyx_n_s_warnings); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 986, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  __pyx_t_2 = __Pyx_PyObject_GetAttrStr(__pyx_t_1, __pyx_n_s_warn); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 986, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_2);
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+
+  /* "hyo2/enc/lib/s57/s57.pyx":988
+ *         warnings.warn(
+ *             "The Cython depth_truncate() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,             # <<<<<<<<<<<<<<
+ *         )
+ *         deref(self._p).depth_truncate(filename=filename.encode(), precision=precision)
+ */
+  __pyx_t_1 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 988, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_1);
+  if (PyDict_SetItem(__pyx_t_1, __pyx_n_s_category, __pyx_builtin_FutureWarning) < 0) __PYX_ERR(1, 988, __pyx_L1_error)
+
+  /* "hyo2/enc/lib/s57/s57.pyx":986
+ * 
+ *     def depth_truncate(self, filename: str, precision: int):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython depth_truncate() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __pyx_t_3 = __Pyx_PyObject_Call(__pyx_t_2, __pyx_tuple__6, __pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 986, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+
+  /* "hyo2/enc/lib/s57/s57.pyx":990
+ *             category=FutureWarning,
+ *         )
  *         deref(self._p).depth_truncate(filename=filename.encode(), precision=precision)             # <<<<<<<<<<<<<<
  * 
  *     def __str__(self):
  */
-  __pyx_t_1 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_1)) __PYX_ERR(1, 921, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_1); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 921, __pyx_L1_error)
-  __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
+  __pyx_t_3 = __Pyx_CallUnboundCMethod0(&__pyx_umethod_PyString_Type_encode, __pyx_v_filename); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 990, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  __pyx_t_4 = __pyx_convert_string_from_py_6libcpp_6string_std__in_string(__pyx_t_3); if (unlikely(PyErr_Occurred())) __PYX_ERR(1, 990, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+  __pyx_t_5 = __Pyx_PyInt_As_int(__pyx_v_precision); if (unlikely((__pyx_t_5 == (int)-1) && PyErr_Occurred())) __PYX_ERR(1, 990, __pyx_L1_error)
   try {
-    (*__pyx_v_self->_p).depth_truncate(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_2), __pyx_v_precision);
+    (*__pyx_v_self->_p).depth_truncate(__PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_4), __pyx_t_5);
   } catch(...) {
     __Pyx_CppExn2PyErr();
-    __PYX_ERR(1, 921, __pyx_L1_error)
+    __PYX_ERR(1, 990, __pyx_L1_error)
   }
 
-  /* "hyo2/enc/lib/s57/s57.pyx":920
+  /* "hyo2/enc/lib/s57/s57.pyx":985
  *         deref(self._p).create_tin_file(filename=filename.encode(), geo2s_a=vec_geo2_a, geo2s_b=vec_geo2_b)
  * 
- *     def depth_truncate(self, str filename, int precision):             # <<<<<<<<<<<<<<
- *         deref(self._p).depth_truncate(filename=filename.encode(), precision=precision)
- * 
+ *     def depth_truncate(self, filename: str, precision: int):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython depth_truncate() is deprecated since hyo2.enc v.1.4.0.",
  */
 
   /* function exit code */
@@ -26508,6 +26756,8 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_24depth_truncate(struct
   goto __pyx_L0;
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
+  __Pyx_XDECREF(__pyx_t_2);
+  __Pyx_XDECREF(__pyx_t_3);
   __Pyx_AddTraceback("hyo2.enc.lib.s57.s57.S57.depth_truncate", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
@@ -26516,7 +26766,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_24depth_truncate(struct
   return __pyx_r;
 }
 
-/* "hyo2/enc/lib/s57/s57.pyx":923
+/* "hyo2/enc/lib/s57/s57.pyx":992
  *         deref(self._p).depth_truncate(filename=filename.encode(), precision=precision)
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -26545,7 +26795,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_26__str__(CYTHON_UNUSED
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__str__", 1);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":924
+  /* "hyo2/enc/lib/s57/s57.pyx":993
  * 
  *     def __str__(self):
  *         msg = "<S57>"             # <<<<<<<<<<<<<<
@@ -26554,7 +26804,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_26__str__(CYTHON_UNUSED
   __Pyx_INCREF(__pyx_kp_s_S57);
   __pyx_v_msg = __pyx_kp_s_S57;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":925
+  /* "hyo2/enc/lib/s57/s57.pyx":994
  *     def __str__(self):
  *         msg = "<S57>"
  *         return msg             # <<<<<<<<<<<<<<
@@ -26564,7 +26814,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57_3S57_26__str__(CYTHON_UNUSED
   __pyx_r = __pyx_v_msg;
   goto __pyx_L0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":923
+  /* "hyo2/enc/lib/s57/s57.pyx":992
  *         deref(self._p).depth_truncate(filename=filename.encode(), precision=precision)
  * 
  *     def __str__(self):             # <<<<<<<<<<<<<<
@@ -26950,7 +27200,7 @@ static PyObject *__pyx_pf_4hyo2_3enc_3lib_3s57_3s57___pyx_unpickle_S57Attribute(
  */
   __pyx_t_1 = __Pyx_PyInt_From_long(__pyx_v___pyx_checksum); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 4, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
-  __pyx_t_2 = (__Pyx_PySequence_ContainsTF(__pyx_t_1, __pyx_tuple__3, Py_NE)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 4, __pyx_L1_error)
+  __pyx_t_2 = (__Pyx_PySequence_ContainsTF(__pyx_t_1, __pyx_tuple__7, Py_NE)); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 4, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   if (__pyx_t_2) {
 
@@ -31065,6 +31315,7 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
     {&__pyx_n_s_DSPM___reduce_cython, __pyx_k_DSPM___reduce_cython, sizeof(__pyx_k_DSPM___reduce_cython), 0, 0, 1, 1},
     {&__pyx_n_s_DSPM___setstate_cython, __pyx_k_DSPM___setstate_cython, sizeof(__pyx_k_DSPM___setstate_cython), 0, 0, 1, 1},
     {&__pyx_n_s_DSPM_validate, __pyx_k_DSPM_validate, sizeof(__pyx_k_DSPM_validate), 0, 0, 1, 1},
+    {&__pyx_n_s_FutureWarning, __pyx_k_FutureWarning, sizeof(__pyx_k_FutureWarning), 0, 0, 1, 1},
     {&__pyx_n_s_Geo2, __pyx_k_Geo2, sizeof(__pyx_k_Geo2), 0, 0, 1, 1},
     {&__pyx_n_s_Geo2___reduce_cython, __pyx_k_Geo2___reduce_cython, sizeof(__pyx_k_Geo2___reduce_cython), 0, 0, 1, 1},
     {&__pyx_n_s_Geo2___setstate_cython, __pyx_k_Geo2___setstate_cython, sizeof(__pyx_k_Geo2___setstate_cython), 0, 0, 1, 1},
@@ -31156,11 +31407,16 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
     {&__pyx_n_s_S57_set_input_filename, __pyx_k_S57_set_input_filename, sizeof(__pyx_k_S57_set_input_filename), 0, 0, 1, 1},
     {&__pyx_n_s_S57_set_output_filename, __pyx_k_S57_set_output_filename, sizeof(__pyx_k_S57_set_output_filename), 0, 0, 1, 1},
     {&__pyx_n_s_S57_write, __pyx_k_S57_write, sizeof(__pyx_k_S57_write), 0, 0, 1, 1},
+    {&__pyx_kp_s_The_Cython_create_blue_notes_fil, __pyx_k_The_Cython_create_blue_notes_fil, sizeof(__pyx_k_The_Cython_create_blue_notes_fil), 0, 0, 1, 0},
+    {&__pyx_kp_s_The_Cython_create_soundings_file, __pyx_k_The_Cython_create_soundings_file, sizeof(__pyx_k_The_Cython_create_soundings_file), 0, 0, 1, 0},
+    {&__pyx_kp_s_The_Cython_create_tin_file_is_de, __pyx_k_The_Cython_create_tin_file_is_de, sizeof(__pyx_k_The_Cython_create_tin_file_is_de), 0, 0, 1, 0},
+    {&__pyx_kp_s_The_Cython_depth_truncate_is_dep, __pyx_k_The_Cython_depth_truncate_is_dep, sizeof(__pyx_k_The_Cython_depth_truncate_is_dep), 0, 0, 1, 0},
     {&__pyx_n_s_TypeError, __pyx_k_TypeError, sizeof(__pyx_k_TypeError), 0, 0, 1, 1},
     {&__pyx_n_s_UnicodeDecodeError, __pyx_k_UnicodeDecodeError, sizeof(__pyx_k_UnicodeDecodeError), 0, 0, 1, 1},
     {&__pyx_kp_s__2, __pyx_k__2, sizeof(__pyx_k__2), 0, 0, 1, 0},
-    {&__pyx_kp_u__4, __pyx_k__4, sizeof(__pyx_k__4), 0, 1, 0, 0},
-    {&__pyx_n_s__88, __pyx_k__88, sizeof(__pyx_k__88), 0, 0, 1, 1},
+    {&__pyx_kp_u__8, __pyx_k__8, sizeof(__pyx_k__8), 0, 1, 0, 0},
+    {&__pyx_n_s__9, __pyx_k__9, sizeof(__pyx_k__9), 0, 0, 1, 1},
+    {&__pyx_n_s__93, __pyx_k__93, sizeof(__pyx_k__93), 0, 0, 1, 1},
     {&__pyx_n_s_acronym, __pyx_k_acronym, sizeof(__pyx_k_acronym), 0, 0, 1, 1},
     {&__pyx_n_s_asyncio_coroutines, __pyx_k_asyncio_coroutines, sizeof(__pyx_k_asyncio_coroutines), 0, 0, 1, 1},
     {&__pyx_n_s_attr, __pyx_k_attr, sizeof(__pyx_k_attr), 0, 0, 1, 1},
@@ -31168,6 +31424,8 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
     {&__pyx_n_s_attributes_2, __pyx_k_attributes_2, sizeof(__pyx_k_attributes_2), 0, 0, 1, 1},
     {&__pyx_n_s_backslashreplace, __pyx_k_backslashreplace, sizeof(__pyx_k_backslashreplace), 0, 0, 1, 1},
     {&__pyx_n_s_blob, __pyx_k_blob, sizeof(__pyx_k_blob), 0, 0, 1, 1},
+    {&__pyx_n_s_bool, __pyx_k_bool, sizeof(__pyx_k_bool), 0, 0, 1, 1},
+    {&__pyx_n_s_category, __pyx_k_category, sizeof(__pyx_k_category), 0, 0, 1, 1},
     {&__pyx_n_s_centroid, __pyx_k_centroid, sizeof(__pyx_k_centroid), 0, 0, 1, 1},
     {&__pyx_kp_s_centroid_s, __pyx_k_centroid_s, sizeof(__pyx_k_centroid_s), 0, 0, 1, 0},
     {&__pyx_n_s_cline_in_traceback, __pyx_k_cline_in_traceback, sizeof(__pyx_k_cline_in_traceback), 0, 0, 1, 1},
@@ -31205,8 +31463,10 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
     {&__pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_k_hyo2_enc_lib_s57_s57, sizeof(__pyx_k_hyo2_enc_lib_s57_s57), 0, 0, 1, 1},
     {&__pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_k_hyo2_enc_lib_s57_s57_pyx, sizeof(__pyx_k_hyo2_enc_lib_s57_s57_pyx), 0, 0, 1, 0},
     {&__pyx_n_s_import, __pyx_k_import, sizeof(__pyx_k_import), 0, 0, 1, 1},
+    {&__pyx_n_s_initializing, __pyx_k_initializing, sizeof(__pyx_k_initializing), 0, 0, 1, 1},
     {&__pyx_n_s_input_blob_size, __pyx_k_input_blob_size, sizeof(__pyx_k_input_blob_size), 0, 0, 1, 1},
     {&__pyx_n_s_input_filename, __pyx_k_input_filename, sizeof(__pyx_k_input_filename), 0, 0, 1, 1},
+    {&__pyx_n_s_int, __pyx_k_int, sizeof(__pyx_k_int), 0, 0, 1, 1},
     {&__pyx_n_s_is_coroutine, __pyx_k_is_coroutine, sizeof(__pyx_k_is_coroutine), 0, 0, 1, 1},
     {&__pyx_kp_u_isenabled, __pyx_k_isenabled, sizeof(__pyx_k_isenabled), 0, 1, 0, 0},
     {&__pyx_n_s_label, __pyx_k_label, sizeof(__pyx_k_label), 0, 0, 1, 1},
@@ -31253,7 +31513,9 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
     {&__pyx_n_s_setstate, __pyx_k_setstate, sizeof(__pyx_k_setstate), 0, 0, 1, 1},
     {&__pyx_n_s_setstate_cython, __pyx_k_setstate_cython, sizeof(__pyx_k_setstate_cython), 0, 0, 1, 1},
     {&__pyx_n_s_somf, __pyx_k_somf, sizeof(__pyx_k_somf), 0, 0, 1, 1},
+    {&__pyx_n_s_spec, __pyx_k_spec, sizeof(__pyx_k_spec), 0, 0, 1, 1},
     {&__pyx_n_s_state, __pyx_k_state, sizeof(__pyx_k_state), 0, 0, 1, 1},
+    {&__pyx_n_s_str, __pyx_k_str, sizeof(__pyx_k_str), 0, 0, 1, 1},
     {&__pyx_kp_s_stringsource, __pyx_k_stringsource, sizeof(__pyx_k_stringsource), 0, 0, 1, 0},
     {&__pyx_n_s_test, __pyx_k_test, sizeof(__pyx_k_test), 0, 0, 1, 1},
     {&__pyx_kp_s_unable_to_retrieve_points_to_cal, __pyx_k_unable_to_retrieve_points_to_cal, sizeof(__pyx_k_unable_to_retrieve_points_to_cal), 0, 0, 1, 0},
@@ -31268,6 +31530,8 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
     {&__pyx_n_s_vec_geo3, __pyx_k_vec_geo3, sizeof(__pyx_k_vec_geo3), 0, 0, 1, 1},
     {&__pyx_n_s_vec_info, __pyx_k_vec_info, sizeof(__pyx_k_vec_info), 0, 0, 1, 1},
     {&__pyx_n_s_vec_note, __pyx_k_vec_note, sizeof(__pyx_k_vec_note), 0, 0, 1, 1},
+    {&__pyx_n_s_warn, __pyx_k_warn, sizeof(__pyx_k_warn), 0, 0, 1, 1},
+    {&__pyx_n_s_warnings, __pyx_k_warnings, sizeof(__pyx_k_warnings), 0, 0, 1, 1},
     {&__pyx_n_s_write, __pyx_k_write, sizeof(__pyx_k_write), 0, 0, 1, 1},
     {&__pyx_n_s_x, __pyx_k_x, sizeof(__pyx_k_x), 0, 0, 1, 1},
     {&__pyx_n_s_y, __pyx_k_y, sizeof(__pyx_k_y), 0, 0, 1, 1},
@@ -31279,10 +31543,11 @@ static int __Pyx_CreateStringTabAndInitStrings(void) {
 /* #### Code section: cached_builtins ### */
 static CYTHON_SMALL_CODE int __Pyx_InitCachedBuiltins(void) {
   __pyx_builtin_TypeError = __Pyx_GetBuiltinName(__pyx_n_s_TypeError); if (!__pyx_builtin_TypeError) __PYX_ERR(0, 2, __pyx_L1_error)
-  __pyx_builtin_UnicodeDecodeError = __Pyx_GetBuiltinName(__pyx_n_s_UnicodeDecodeError); if (!__pyx_builtin_UnicodeDecodeError) __PYX_ERR(1, 390, __pyx_L1_error)
-  __pyx_builtin_print = __Pyx_GetBuiltinName(__pyx_n_s_print); if (!__pyx_builtin_print) __PYX_ERR(1, 391, __pyx_L1_error)
-  __pyx_builtin_range = __Pyx_GetBuiltinName(__pyx_n_s_range); if (!__pyx_builtin_range) __PYX_ERR(1, 431, __pyx_L1_error)
-  __pyx_builtin_RuntimeError = __Pyx_GetBuiltinName(__pyx_n_s_RuntimeError); if (!__pyx_builtin_RuntimeError) __PYX_ERR(1, 547, __pyx_L1_error)
+  __pyx_builtin_UnicodeDecodeError = __Pyx_GetBuiltinName(__pyx_n_s_UnicodeDecodeError); if (!__pyx_builtin_UnicodeDecodeError) __PYX_ERR(1, 431, __pyx_L1_error)
+  __pyx_builtin_print = __Pyx_GetBuiltinName(__pyx_n_s_print); if (!__pyx_builtin_print) __PYX_ERR(1, 432, __pyx_L1_error)
+  __pyx_builtin_range = __Pyx_GetBuiltinName(__pyx_n_s_range); if (!__pyx_builtin_range) __PYX_ERR(1, 473, __pyx_L1_error)
+  __pyx_builtin_RuntimeError = __Pyx_GetBuiltinName(__pyx_n_s_RuntimeError); if (!__pyx_builtin_RuntimeError) __PYX_ERR(1, 589, __pyx_L1_error)
+  __pyx_builtin_FutureWarning = __Pyx_GetBuiltinName(__pyx_n_s_FutureWarning); if (!__pyx_builtin_FutureWarning) __PYX_ERR(1, 892, __pyx_L1_error)
   return 0;
   __pyx_L1_error:;
   return -1;
@@ -31293,16 +31558,60 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__Pyx_InitCachedConstants", 0);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":547
+  /* "hyo2/enc/lib/s57/s57.pyx":589
  *                 return new_geo3
  * 
  *             raise RuntimeError("unable to retrieve points to calculate centroid")             # <<<<<<<<<<<<<<
  * 
  *     def __str__(self):
  */
-  __pyx_tuple_ = PyTuple_Pack(1, __pyx_kp_s_unable_to_retrieve_points_to_cal); if (unlikely(!__pyx_tuple_)) __PYX_ERR(1, 547, __pyx_L1_error)
+  __pyx_tuple_ = PyTuple_Pack(1, __pyx_kp_s_unable_to_retrieve_points_to_cal); if (unlikely(!__pyx_tuple_)) __PYX_ERR(1, 589, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple_);
   __Pyx_GIVEREF(__pyx_tuple_);
+
+  /* "hyo2/enc/lib/s57/s57.pyx":890
+ * 
+ *     def create_soundings_file(self, filename: str, geo3s, list_of_list: bool=False ):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython create_soundings_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __pyx_tuple__3 = PyTuple_Pack(1, __pyx_kp_s_The_Cython_create_soundings_file); if (unlikely(!__pyx_tuple__3)) __PYX_ERR(1, 890, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__3);
+  __Pyx_GIVEREF(__pyx_tuple__3);
+
+  /* "hyo2/enc/lib/s57/s57.pyx":915
+ * 
+ *     def create_blue_notes_file(self, filename: str, geo2notes, list_of_list: bool=True ):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython create_blue_notes_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __pyx_tuple__4 = PyTuple_Pack(1, __pyx_kp_s_The_Cython_create_blue_notes_fil); if (unlikely(!__pyx_tuple__4)) __PYX_ERR(1, 915, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__4);
+  __Pyx_GIVEREF(__pyx_tuple__4);
+
+  /* "hyo2/enc/lib/s57/s57.pyx":952
+ * 
+ *     def create_tin_file(self, filename: str, geo2edges_a, geo2edges_b, list_of_list: bool=True ):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython create_tin_file() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __pyx_tuple__5 = PyTuple_Pack(1, __pyx_kp_s_The_Cython_create_tin_file_is_de); if (unlikely(!__pyx_tuple__5)) __PYX_ERR(1, 952, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__5);
+  __Pyx_GIVEREF(__pyx_tuple__5);
+
+  /* "hyo2/enc/lib/s57/s57.pyx":986
+ * 
+ *     def depth_truncate(self, filename: str, precision: int):
+ *         warnings.warn(             # <<<<<<<<<<<<<<
+ *             "The Cython depth_truncate() is deprecated since hyo2.enc v.1.4.0.",
+ *             category=FutureWarning,
+ */
+  __pyx_tuple__6 = PyTuple_Pack(1, __pyx_kp_s_The_Cython_depth_truncate_is_dep); if (unlikely(!__pyx_tuple__6)) __PYX_ERR(1, 986, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__6);
+  __Pyx_GIVEREF(__pyx_tuple__6);
 
   /* "(tree fragment)":4
  *     cdef object __pyx_PickleError
@@ -31311,37 +31620,19 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  *         from pickle import PickleError as __pyx_PickleError
  *         raise __pyx_PickleError, "Incompatible checksums (0x%x vs (0xf6854ae, 0xccb5006, 0xcb8080c) = (acronym, code, name, value))" % __pyx_checksum
  */
-  __pyx_tuple__3 = PyTuple_Pack(3, __pyx_int_258495662, __pyx_int_214650886, __pyx_int_213387276); if (unlikely(!__pyx_tuple__3)) __PYX_ERR(0, 4, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__3);
-  __Pyx_GIVEREF(__pyx_tuple__3);
-
-  /* "(tree fragment)":1
- * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
- *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
- * def __setstate_cython__(self, __pyx_state):
- */
-  __pyx_tuple__5 = PyTuple_Pack(1, __pyx_n_s_self); if (unlikely(!__pyx_tuple__5)) __PYX_ERR(0, 1, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__5);
-  __Pyx_GIVEREF(__pyx_tuple__5);
-  __pyx_codeobj__6 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__6)) __PYX_ERR(0, 1, __pyx_L1_error)
-
-  /* "(tree fragment)":3
- * def __reduce_cython__(self):
- *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
- * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
- *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
- */
-  __pyx_tuple__7 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_pyx_state); if (unlikely(!__pyx_tuple__7)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_tuple__7 = PyTuple_Pack(3, __pyx_int_258495662, __pyx_int_214650886, __pyx_int_213387276); if (unlikely(!__pyx_tuple__7)) __PYX_ERR(0, 4, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__7);
   __Pyx_GIVEREF(__pyx_tuple__7);
-  __pyx_codeobj__8 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__8)) __PYX_ERR(0, 3, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__9 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__9)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_tuple__10 = PyTuple_Pack(1, __pyx_n_s_self); if (unlikely(!__pyx_tuple__10)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__10);
+  __Pyx_GIVEREF(__pyx_tuple__10);
+  __pyx_codeobj__11 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__11)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31349,23 +31640,41 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__10 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__10)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_tuple__12 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_pyx_state); if (unlikely(!__pyx_tuple__12)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__12);
+  __Pyx_GIVEREF(__pyx_tuple__12);
+  __pyx_codeobj__13 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__13)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":78
+  /* "(tree fragment)":1
+ * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
+ *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
+ * def __setstate_cython__(self, __pyx_state):
+ */
+  __pyx_codeobj__14 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__14)) __PYX_ERR(0, 1, __pyx_L1_error)
+
+  /* "(tree fragment)":3
+ * def __reduce_cython__(self):
+ *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
+ * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
+ *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
+ */
+  __pyx_codeobj__15 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__15)) __PYX_ERR(0, 3, __pyx_L1_error)
+
+  /* "hyo2/enc/lib/s57/s57.pyx":95
  *         self._p.reset(new _DSPM(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__11 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 78, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__11)) __PYX_ERR(1, 78, __pyx_L1_error)
+  __pyx_codeobj__16 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 95, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__16)) __PYX_ERR(1, 95, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__12 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__12)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__17 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__17)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31373,23 +31682,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__13 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__13)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__18 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__18)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":176
+  /* "hyo2/enc/lib/s57/s57.pyx":195
  *         self._p.reset(new _S57Record01(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__14 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 176, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__14)) __PYX_ERR(1, 176, __pyx_L1_error)
+  __pyx_codeobj__19 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 195, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__19)) __PYX_ERR(1, 195, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__15 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__15)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__20 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__20)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31397,23 +31706,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__16 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__16)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__21 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__21)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":196
+  /* "hyo2/enc/lib/s57/s57.pyx":217
  *         self._p.reset(new _S57Record02(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__17 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 196, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__17)) __PYX_ERR(1, 196, __pyx_L1_error)
+  __pyx_codeobj__22 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 217, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__22)) __PYX_ERR(1, 217, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__18 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__18)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__23 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__23)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31421,23 +31730,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__19 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__19)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__24 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__24)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":235
+  /* "hyo2/enc/lib/s57/s57.pyx":258
  *         self._p.reset(new _S57Record03(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__20 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 235, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__20)) __PYX_ERR(1, 235, __pyx_L1_error)
+  __pyx_codeobj__25 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 258, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__25)) __PYX_ERR(1, 258, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__21 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__21)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__26 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__26)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31445,23 +31754,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__22 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__22)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__27 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__27)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":255
+  /* "hyo2/enc/lib/s57/s57.pyx":280
  *         self._p.reset(new _S57Record04(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__23 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 255, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__23)) __PYX_ERR(1, 255, __pyx_L1_error)
+  __pyx_codeobj__28 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 280, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__28)) __PYX_ERR(1, 280, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__24 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__24)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__29 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__29)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31469,23 +31778,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__25 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__25)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__30 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__30)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":275
+  /* "hyo2/enc/lib/s57/s57.pyx":303
  *         self._p.reset(new _S57Record05(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__26 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 275, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__26)) __PYX_ERR(1, 275, __pyx_L1_error)
+  __pyx_codeobj__31 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 303, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__31)) __PYX_ERR(1, 303, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__27 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__27)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__32 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__32)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31493,23 +31802,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__28 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__28)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__33 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__33)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":295
+  /* "hyo2/enc/lib/s57/s57.pyx":325
  *         self._p.reset(new _S57Record06(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__29 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 295, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__29)) __PYX_ERR(1, 295, __pyx_L1_error)
+  __pyx_codeobj__34 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 325, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__34)) __PYX_ERR(1, 325, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__30 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__30)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__35 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__35)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31517,23 +31826,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__31 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__31)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__36 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__36)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":315
+  /* "hyo2/enc/lib/s57/s57.pyx":347
  *         self._p.reset(new _S57Record07(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__32 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 315, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__32)) __PYX_ERR(1, 315, __pyx_L1_error)
+  __pyx_codeobj__37 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 347, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__37)) __PYX_ERR(1, 347, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__33 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__33)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__38 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__38)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31541,23 +31850,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__34 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__34)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__39 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__39)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":335
+  /* "hyo2/enc/lib/s57/s57.pyx":369
  *         self._p.reset(new _S57Record08(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__35 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 335, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__35)) __PYX_ERR(1, 335, __pyx_L1_error)
+  __pyx_codeobj__40 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 369, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__40)) __PYX_ERR(1, 369, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__36 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__36)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__41 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__41)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31565,23 +31874,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__37 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__37)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__42 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__42)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":355
+  /* "hyo2/enc/lib/s57/s57.pyx":391
  *         self._p.reset(new _S57Record09(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__38 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 355, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__38)) __PYX_ERR(1, 355, __pyx_L1_error)
+  __pyx_codeobj__43 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 391, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__43)) __PYX_ERR(1, 391, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__39 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__39)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__44 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__44)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31589,17 +31898,17 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__40 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__40)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__45 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__45)) __PYX_ERR(0, 3, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     cdef tuple state
  *     cdef object _dict
  */
-  __pyx_tuple__41 = PyTuple_Pack(4, __pyx_n_s_self, __pyx_n_s_state, __pyx_n_s_dict_2, __pyx_n_s_use_setstate); if (unlikely(!__pyx_tuple__41)) __PYX_ERR(0, 1, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__41);
-  __Pyx_GIVEREF(__pyx_tuple__41);
-  __pyx_codeobj__42 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 4, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__41, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__42)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_tuple__46 = PyTuple_Pack(4, __pyx_n_s_self, __pyx_n_s_state, __pyx_n_s_dict_2, __pyx_n_s_use_setstate); if (unlikely(!__pyx_tuple__46)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__46);
+  __Pyx_GIVEREF(__pyx_tuple__46);
+  __pyx_codeobj__47 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 4, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__46, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__47)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":16
  *     else:
@@ -31607,35 +31916,35 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     __pyx_unpickle_S57Attribute__set_state(self, __pyx_state)
  */
-  __pyx_codeobj__43 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 16, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__43)) __PYX_ERR(0, 16, __pyx_L1_error)
+  __pyx_codeobj__48 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 16, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__48)) __PYX_ERR(0, 16, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":403
+  /* "hyo2/enc/lib/s57/s57.pyx":445
  *         self._p.reset(new _S57Record10(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__44 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 403, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__44)) __PYX_ERR(1, 403, __pyx_L1_error)
+  __pyx_codeobj__49 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 445, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__49)) __PYX_ERR(1, 445, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":552
+  /* "hyo2/enc/lib/s57/s57.pyx":594
  *         return deref(self._p).info().decode()
  * 
  *     def feature_info(self):             # <<<<<<<<<<<<<<
  *         msg = str()
  * 
  */
-  __pyx_tuple__45 = PyTuple_Pack(7, __pyx_n_s_self, __pyx_n_s_msg, __pyx_n_s_attr, __pyx_n_s_geo2s, __pyx_n_s_geo3s, __pyx_n_s_geo2, __pyx_n_s_geo3); if (unlikely(!__pyx_tuple__45)) __PYX_ERR(1, 552, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__45);
-  __Pyx_GIVEREF(__pyx_tuple__45);
-  __pyx_codeobj__46 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__45, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_feature_info, 552, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__46)) __PYX_ERR(1, 552, __pyx_L1_error)
+  __pyx_tuple__50 = PyTuple_Pack(7, __pyx_n_s_self, __pyx_n_s_msg, __pyx_n_s_attr, __pyx_n_s_geo2s, __pyx_n_s_geo3s, __pyx_n_s_geo2, __pyx_n_s_geo3); if (unlikely(!__pyx_tuple__50)) __PYX_ERR(1, 594, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__50);
+  __Pyx_GIVEREF(__pyx_tuple__50);
+  __pyx_codeobj__51 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__50, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_feature_info, 594, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__51)) __PYX_ERR(1, 594, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__47 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__47)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__52 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__52)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31643,23 +31952,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__48 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__48)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__53 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__53)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":581
+  /* "hyo2/enc/lib/s57/s57.pyx":625
  *         self._p.reset(new _S57Record11(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__49 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 581, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__49)) __PYX_ERR(1, 581, __pyx_L1_error)
+  __pyx_codeobj__54 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 625, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__54)) __PYX_ERR(1, 625, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__50 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__50)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__55 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__55)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31667,23 +31976,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__51 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__51)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__56 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__56)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":601
+  /* "hyo2/enc/lib/s57/s57.pyx":647
  *         self._p.reset(new _S57Record12(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__52 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 601, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__52)) __PYX_ERR(1, 601, __pyx_L1_error)
+  __pyx_codeobj__57 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 647, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__57)) __PYX_ERR(1, 647, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__53 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__53)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__58 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__58)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31691,23 +32000,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__54 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__54)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__59 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__59)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":621
+  /* "hyo2/enc/lib/s57/s57.pyx":669
  *         self._p.reset(new _S57Record13(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__55 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 621, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__55)) __PYX_ERR(1, 621, __pyx_L1_error)
+  __pyx_codeobj__60 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 669, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__60)) __PYX_ERR(1, 669, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__56 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__56)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__61 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__61)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31715,23 +32024,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__57 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__57)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__62 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__62)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":641
+  /* "hyo2/enc/lib/s57/s57.pyx":691
  *         self._p.reset(new _S57Record14(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__58 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 641, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__58)) __PYX_ERR(1, 641, __pyx_L1_error)
+  __pyx_codeobj__63 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 691, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__63)) __PYX_ERR(1, 691, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__59 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__59)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__64 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__64)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31739,23 +32048,23 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__60 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__60)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__65 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__65)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":661
+  /* "hyo2/enc/lib/s57/s57.pyx":713
  *         self._p.reset(new _S57File(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_codeobj__61 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 661, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__61)) __PYX_ERR(1, 661, __pyx_L1_error)
+  __pyx_codeobj__66 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_validate, 713, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__66)) __PYX_ERR(1, 713, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__62 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__62)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__67 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__67)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31763,146 +32072,146 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__63 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__63)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__68 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__68)) __PYX_ERR(0, 3, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":812
+  /* "hyo2/enc/lib/s57/s57.pyx":865
  *             return s
  * 
- *     def set_input_filename(self, str filename):             # <<<<<<<<<<<<<<
+ *     def set_input_filename(self, filename: str ):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  */
-  __pyx_tuple__64 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_filename); if (unlikely(!__pyx_tuple__64)) __PYX_ERR(1, 812, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__64);
-  __Pyx_GIVEREF(__pyx_tuple__64);
-  __pyx_codeobj__65 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__64, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_set_input_filename, 812, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__65)) __PYX_ERR(1, 812, __pyx_L1_error)
+  __pyx_tuple__69 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_filename); if (unlikely(!__pyx_tuple__69)) __PYX_ERR(1, 865, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__69);
+  __Pyx_GIVEREF(__pyx_tuple__69);
+  __pyx_codeobj__70 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__69, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_set_input_filename, 865, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__70)) __PYX_ERR(1, 865, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":815
+  /* "hyo2/enc/lib/s57/s57.pyx":868
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  *     def input_filename(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).input_filename().decode()
  * 
  */
-  __pyx_codeobj__66 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_input_filename, 815, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__66)) __PYX_ERR(1, 815, __pyx_L1_error)
+  __pyx_codeobj__71 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_input_filename, 868, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__71)) __PYX_ERR(1, 868, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":818
+  /* "hyo2/enc/lib/s57/s57.pyx":871
  *         return deref(self._p).input_filename().decode()
  * 
  *     def set_input_blob(self, bytes blob):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_input_blob(blob)
  * 
  */
-  __pyx_tuple__67 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_blob); if (unlikely(!__pyx_tuple__67)) __PYX_ERR(1, 818, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__67);
-  __Pyx_GIVEREF(__pyx_tuple__67);
-  __pyx_codeobj__68 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__67, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_set_input_blob, 818, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__68)) __PYX_ERR(1, 818, __pyx_L1_error)
+  __pyx_tuple__72 = PyTuple_Pack(2, __pyx_n_s_self, __pyx_n_s_blob); if (unlikely(!__pyx_tuple__72)) __PYX_ERR(1, 871, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__72);
+  __Pyx_GIVEREF(__pyx_tuple__72);
+  __pyx_codeobj__73 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__72, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_set_input_blob, 871, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__73)) __PYX_ERR(1, 871, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":821
+  /* "hyo2/enc/lib/s57/s57.pyx":874
  *         deref(self._p).set_input_blob(blob)
  * 
  *     def input_blob_size(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).input_blob_size()
  * 
  */
-  __pyx_codeobj__69 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_input_blob_size, 821, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__69)) __PYX_ERR(1, 821, __pyx_L1_error)
+  __pyx_codeobj__74 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_input_blob_size, 874, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__74)) __PYX_ERR(1, 874, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":824
+  /* "hyo2/enc/lib/s57/s57.pyx":877
  *         return deref(self._p).input_blob_size()
  * 
  *     def read(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).read()
  * 
  */
-  __pyx_codeobj__70 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_read, 824, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__70)) __PYX_ERR(1, 824, __pyx_L1_error)
+  __pyx_codeobj__75 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_read, 877, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__75)) __PYX_ERR(1, 877, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":827
+  /* "hyo2/enc/lib/s57/s57.pyx":880
  *         deref(self._p).read()
  * 
- *     def set_output_filename(self, str filename):             # <<<<<<<<<<<<<<
+ *     def set_output_filename(self, filename: str):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  */
-  __pyx_codeobj__71 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__64, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_set_output_filename, 827, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__71)) __PYX_ERR(1, 827, __pyx_L1_error)
+  __pyx_codeobj__76 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__69, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_set_output_filename, 880, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__76)) __PYX_ERR(1, 880, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":830
+  /* "hyo2/enc/lib/s57/s57.pyx":883
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  *     def output_filename(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).output_filename().decode()
  * 
  */
-  __pyx_codeobj__72 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_output_filename, 830, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__72)) __PYX_ERR(1, 830, __pyx_L1_error)
+  __pyx_codeobj__77 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_output_filename, 883, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__77)) __PYX_ERR(1, 883, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":833
+  /* "hyo2/enc/lib/s57/s57.pyx":886
  *         return deref(self._p).output_filename().decode()
  * 
  *     def write(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).write()
  * 
  */
-  __pyx_codeobj__73 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_write, 833, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__73)) __PYX_ERR(1, 833, __pyx_L1_error)
+  __pyx_codeobj__78 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_write, 886, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__78)) __PYX_ERR(1, 886, __pyx_L1_error)
 
-  /* "hyo2/enc/lib/s57/s57.pyx":836
+  /* "hyo2/enc/lib/s57/s57.pyx":889
  *         deref(self._p).write()
  * 
- *     def create_soundings_file(self, str filename, geo3s, bint list_of_list=False ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo3] vec_geo3
- * 
+ *     def create_soundings_file(self, filename: str, geo3s, list_of_list: bool=False ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_soundings_file() is deprecated since hyo2.enc v.1.4.0.",
  */
-  __pyx_tuple__74 = PyTuple_Pack(7, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_geo3s, __pyx_n_s_list_of_list, __pyx_n_s_vec_geo3, __pyx_n_s_m, __pyx_n_s_pnt); if (unlikely(!__pyx_tuple__74)) __PYX_ERR(1, 836, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__74);
-  __Pyx_GIVEREF(__pyx_tuple__74);
-  __pyx_codeobj__75 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__74, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_create_soundings_file, 836, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__75)) __PYX_ERR(1, 836, __pyx_L1_error)
-  __pyx_tuple__76 = PyTuple_Pack(1, Py_False); if (unlikely(!__pyx_tuple__76)) __PYX_ERR(1, 836, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__76);
-  __Pyx_GIVEREF(__pyx_tuple__76);
-
-  /* "hyo2/enc/lib/s57/s57.pyx":857
- *         deref(self._p).create_soundings_file(filename=filename.encode(), geo3s=vec_geo3, splitting=True)
- * 
- *     def create_blue_notes_file(self, str filename, geo2notes, bint list_of_list=True ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo2] vec_geo2
- *         cdef vector[string] vec_note
- */
-  __pyx_tuple__77 = PyTuple_Pack(10, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_geo2notes, __pyx_n_s_list_of_list, __pyx_n_s_vec_geo2, __pyx_n_s_vec_note, __pyx_n_s_vec_info, __pyx_n_s_has_info, __pyx_n_s_m, __pyx_n_s_pnt); if (unlikely(!__pyx_tuple__77)) __PYX_ERR(1, 857, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__77);
-  __Pyx_GIVEREF(__pyx_tuple__77);
-  __pyx_codeobj__78 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 10, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__77, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_create_blue_notes_file, 857, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__78)) __PYX_ERR(1, 857, __pyx_L1_error)
-  __pyx_tuple__79 = PyTuple_Pack(1, Py_True); if (unlikely(!__pyx_tuple__79)) __PYX_ERR(1, 857, __pyx_L1_error)
+  __pyx_tuple__79 = PyTuple_Pack(7, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_geo3s, __pyx_n_s_list_of_list, __pyx_n_s_vec_geo3, __pyx_n_s_m, __pyx_n_s_pnt); if (unlikely(!__pyx_tuple__79)) __PYX_ERR(1, 889, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__79);
   __Pyx_GIVEREF(__pyx_tuple__79);
+  __pyx_codeobj__80 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 7, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__79, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_create_soundings_file, 889, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__80)) __PYX_ERR(1, 889, __pyx_L1_error)
+  __pyx_tuple__81 = PyTuple_Pack(1, Py_False); if (unlikely(!__pyx_tuple__81)) __PYX_ERR(1, 889, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__81);
+  __Pyx_GIVEREF(__pyx_tuple__81);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":890
- *             deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note)
+  /* "hyo2/enc/lib/s57/s57.pyx":914
+ *         deref(self._p).create_soundings_file(filename=filename.encode(), geo3s=vec_geo3, splitting=True)
  * 
- *     def create_tin_file(self, str filename, geo2edges_a, geo2edges_b, bint list_of_list=True ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo2] vec_geo2_a
- *         cdef vector[_Geo2] vec_geo2_b
+ *     def create_blue_notes_file(self, filename: str, geo2notes, list_of_list: bool=True ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_blue_notes_file() is deprecated since hyo2.enc v.1.4.0.",
  */
-  __pyx_tuple__80 = PyTuple_Pack(10, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_geo2edges_a, __pyx_n_s_geo2edges_b, __pyx_n_s_list_of_list, __pyx_n_s_vec_geo2_a, __pyx_n_s_vec_geo2_b, __pyx_n_s_m, __pyx_n_s_pnt_a, __pyx_n_s_pnt_b); if (unlikely(!__pyx_tuple__80)) __PYX_ERR(1, 890, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__80);
-  __Pyx_GIVEREF(__pyx_tuple__80);
-  __pyx_codeobj__81 = (PyObject*)__Pyx_PyCode_New(5, 0, 0, 10, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__80, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_create_tin_file, 890, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__81)) __PYX_ERR(1, 890, __pyx_L1_error)
-
-  /* "hyo2/enc/lib/s57/s57.pyx":920
- *         deref(self._p).create_tin_file(filename=filename.encode(), geo2s_a=vec_geo2_a, geo2s_b=vec_geo2_b)
- * 
- *     def depth_truncate(self, str filename, int precision):             # <<<<<<<<<<<<<<
- *         deref(self._p).depth_truncate(filename=filename.encode(), precision=precision)
- * 
- */
-  __pyx_tuple__82 = PyTuple_Pack(3, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_precision); if (unlikely(!__pyx_tuple__82)) __PYX_ERR(1, 920, __pyx_L1_error)
+  __pyx_tuple__82 = PyTuple_Pack(10, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_geo2notes, __pyx_n_s_list_of_list, __pyx_n_s_vec_geo2, __pyx_n_s_vec_note, __pyx_n_s_vec_info, __pyx_n_s_has_info, __pyx_n_s_m, __pyx_n_s_pnt); if (unlikely(!__pyx_tuple__82)) __PYX_ERR(1, 914, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_tuple__82);
   __Pyx_GIVEREF(__pyx_tuple__82);
-  __pyx_codeobj__83 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 3, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__82, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_depth_truncate, 920, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__83)) __PYX_ERR(1, 920, __pyx_L1_error)
+  __pyx_codeobj__83 = (PyObject*)__Pyx_PyCode_New(4, 0, 0, 10, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__82, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_create_blue_notes_file, 914, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__83)) __PYX_ERR(1, 914, __pyx_L1_error)
+  __pyx_tuple__84 = PyTuple_Pack(1, Py_True); if (unlikely(!__pyx_tuple__84)) __PYX_ERR(1, 914, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__84);
+  __Pyx_GIVEREF(__pyx_tuple__84);
+
+  /* "hyo2/enc/lib/s57/s57.pyx":951
+ *             deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note)
+ * 
+ *     def create_tin_file(self, filename: str, geo2edges_a, geo2edges_b, list_of_list: bool=True ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_tin_file() is deprecated since hyo2.enc v.1.4.0.",
+ */
+  __pyx_tuple__85 = PyTuple_Pack(10, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_geo2edges_a, __pyx_n_s_geo2edges_b, __pyx_n_s_list_of_list, __pyx_n_s_vec_geo2_a, __pyx_n_s_vec_geo2_b, __pyx_n_s_m, __pyx_n_s_pnt_a, __pyx_n_s_pnt_b); if (unlikely(!__pyx_tuple__85)) __PYX_ERR(1, 951, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__85);
+  __Pyx_GIVEREF(__pyx_tuple__85);
+  __pyx_codeobj__86 = (PyObject*)__Pyx_PyCode_New(5, 0, 0, 10, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__85, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_create_tin_file, 951, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__86)) __PYX_ERR(1, 951, __pyx_L1_error)
+
+  /* "hyo2/enc/lib/s57/s57.pyx":985
+ *         deref(self._p).create_tin_file(filename=filename.encode(), geo2s_a=vec_geo2_a, geo2s_b=vec_geo2_b)
+ * 
+ *     def depth_truncate(self, filename: str, precision: int):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython depth_truncate() is deprecated since hyo2.enc v.1.4.0.",
+ */
+  __pyx_tuple__87 = PyTuple_Pack(3, __pyx_n_s_self, __pyx_n_s_filename, __pyx_n_s_precision); if (unlikely(!__pyx_tuple__87)) __PYX_ERR(1, 985, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__87);
+  __Pyx_GIVEREF(__pyx_tuple__87);
+  __pyx_codeobj__88 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 3, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__87, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_hyo2_enc_lib_s57_s57_pyx, __pyx_n_s_depth_truncate, 985, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__88)) __PYX_ERR(1, 985, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_codeobj__84 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__5, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__84)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_codeobj__89 = (PyObject*)__Pyx_PyCode_New(1, 0, 0, 1, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__10, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_reduce_cython, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__89)) __PYX_ERR(0, 1, __pyx_L1_error)
 
   /* "(tree fragment)":3
  * def __reduce_cython__(self):
@@ -31910,17 +32219,17 @@ static CYTHON_SMALL_CODE int __Pyx_InitCachedConstants(void) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_codeobj__85 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__7, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__85)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_codeobj__90 = (PyObject*)__Pyx_PyCode_New(2, 0, 0, 2, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__12, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_setstate_cython, 3, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__90)) __PYX_ERR(0, 3, __pyx_L1_error)
 
   /* "(tree fragment)":1
  * def __pyx_unpickle_S57Attribute(__pyx_type, long __pyx_checksum, __pyx_state):             # <<<<<<<<<<<<<<
  *     cdef object __pyx_PickleError
  *     cdef object __pyx_result
  */
-  __pyx_tuple__86 = PyTuple_Pack(5, __pyx_n_s_pyx_type, __pyx_n_s_pyx_checksum, __pyx_n_s_pyx_state, __pyx_n_s_pyx_PickleError, __pyx_n_s_pyx_result); if (unlikely(!__pyx_tuple__86)) __PYX_ERR(0, 1, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_tuple__86);
-  __Pyx_GIVEREF(__pyx_tuple__86);
-  __pyx_codeobj__87 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 5, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__86, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_pyx_unpickle_S57Attribute, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__87)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_tuple__91 = PyTuple_Pack(5, __pyx_n_s_pyx_type, __pyx_n_s_pyx_checksum, __pyx_n_s_pyx_state, __pyx_n_s_pyx_PickleError, __pyx_n_s_pyx_result); if (unlikely(!__pyx_tuple__91)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_tuple__91);
+  __Pyx_GIVEREF(__pyx_tuple__91);
+  __pyx_codeobj__92 = (PyObject*)__Pyx_PyCode_New(3, 0, 0, 5, 0, CO_OPTIMIZED|CO_NEWLOCALS, __pyx_empty_bytes, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_tuple__91, __pyx_empty_tuple, __pyx_empty_tuple, __pyx_kp_s_stringsource, __pyx_n_s_pyx_unpickle_S57Attribute, 1, __pyx_empty_bytes); if (unlikely(!__pyx_codeobj__92)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_RefNannyFinishContext();
   return 0;
   __pyx_L1_error:;
@@ -31989,15 +32298,15 @@ static int __Pyx_modinit_type_init_code(void) {
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_Geo2 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_Geo2;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_Geo2.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo2 *, hyo::geo2 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4Geo2_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_Geo2_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)) __PYX_ERR(1, 9, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_Geo2_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 9, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_Geo2_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2)) __PYX_ERR(1, 18, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_Geo2_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 18, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_Geo2;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 9, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 18, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2->tp_print = 0;
@@ -32009,7 +32318,7 @@ static int __Pyx_modinit_type_init_code(void) {
   #endif
   #if CYTHON_UPDATE_DESCRIPTOR_DOC
   {
-    PyObject *wrapper = PyObject_GetAttrString((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2, "__str__"); if (unlikely(!wrapper)) __PYX_ERR(1, 9, __pyx_L1_error)
+    PyObject *wrapper = PyObject_GetAttrString((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2, "__str__"); if (unlikely(!wrapper)) __PYX_ERR(1, 18, __pyx_L1_error)
     if (__Pyx_IS_TYPE(wrapper, &PyWrapperDescr_Type)) {
       __pyx_wrapperbase_4hyo2_3enc_3lib_3s57_3s57_4Geo2_2__str__ = *((PyWrapperDescrObject *)wrapper)->d_base;
       __pyx_wrapperbase_4hyo2_3enc_3lib_3s57_3s57_4Geo2_2__str__.doc = __pyx_doc_4hyo2_3enc_3lib_3s57_3s57_4Geo2_2__str__;
@@ -32017,26 +32326,26 @@ static int __Pyx_modinit_type_init_code(void) {
     }
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 9, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 18, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 9, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 18, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Geo2, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 9, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Geo2, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 18, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 9, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo2) < 0) __PYX_ERR(1, 18, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_Geo3 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_Geo3;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_Geo3.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_Geo3 *, hyo::geo3 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4Geo3_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_Geo3_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)) __PYX_ERR(1, 37, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_Geo3_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 37, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_Geo3_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3)) __PYX_ERR(1, 48, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_Geo3_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 48, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_Geo3;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 37, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 48, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3->tp_print = 0;
@@ -32046,26 +32355,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 37, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 48, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 37, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 48, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Geo3, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 37, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_Geo3, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 48, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 37, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_Geo3) < 0) __PYX_ERR(1, 48, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_DSPM = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_DSPM;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_DSPM.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_DSPM *, hyo::DSPM *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_4DSPM_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_DSPM_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM)) __PYX_ERR(1, 70, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_DSPM_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 70, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_DSPM_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM)) __PYX_ERR(1, 84, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_DSPM_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 84, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_DSPM;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 70, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 84, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM->tp_print = 0;
@@ -32075,26 +32384,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 70, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 84, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 70, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 84, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_DSPM, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 70, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_DSPM, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 84, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 70, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM) < 0) __PYX_ERR(1, 84, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record01 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record01;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record01.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record01 *, hyo::S57Record01 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record01_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01)) __PYX_ERR(1, 168, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record01_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 168, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record01_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01)) __PYX_ERR(1, 185, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record01_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 185, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record01;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 168, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 185, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01->tp_print = 0;
@@ -32104,26 +32413,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 168, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 185, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 168, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 185, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record01, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 168, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record01, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 185, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 168, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01) < 0) __PYX_ERR(1, 185, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record02 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record02;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record02.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record02 *, hyo::S57Record02 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record02_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02)) __PYX_ERR(1, 188, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record02_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 188, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record02_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02)) __PYX_ERR(1, 207, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record02_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 207, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record02;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 188, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 207, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02->tp_print = 0;
@@ -32133,26 +32442,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 188, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 207, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 188, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 207, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record02, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 188, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record02, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 207, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 188, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02) < 0) __PYX_ERR(1, 207, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record03 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record03;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record03.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record03 *, hyo::S57Record03 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record03_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03)) __PYX_ERR(1, 227, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record03_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 227, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record03_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03)) __PYX_ERR(1, 248, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record03_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 248, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record03;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 227, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 248, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03->tp_print = 0;
@@ -32162,26 +32471,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 227, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 248, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 227, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 248, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record03, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 227, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record03, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 248, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 227, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03) < 0) __PYX_ERR(1, 248, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record04 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record04;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record04.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record04 *, hyo::S57Record04 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record04_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04)) __PYX_ERR(1, 247, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record04_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 247, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record04_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04)) __PYX_ERR(1, 270, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record04_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 270, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record04;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 247, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 270, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04->tp_print = 0;
@@ -32191,26 +32500,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 247, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 270, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 247, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 270, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record04, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 247, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record04, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 270, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 247, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04) < 0) __PYX_ERR(1, 270, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record05 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record05;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record05.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record05 *, hyo::S57Record05 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record05_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05)) __PYX_ERR(1, 267, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record05_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 267, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record05_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05)) __PYX_ERR(1, 292, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record05_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 292, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record05;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 267, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 292, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05->tp_print = 0;
@@ -32220,26 +32529,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 267, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 292, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 267, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 292, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record05, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 267, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record05, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 292, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 267, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05) < 0) __PYX_ERR(1, 292, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record06 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record06;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record06.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record06 *, hyo::S57Record06 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record06_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06)) __PYX_ERR(1, 287, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record06_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 287, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record06_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06)) __PYX_ERR(1, 315, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record06_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 315, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record06;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 287, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 315, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06->tp_print = 0;
@@ -32249,26 +32558,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 287, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 315, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 287, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 315, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record06, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 287, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record06, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 315, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 287, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06) < 0) __PYX_ERR(1, 315, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record07 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record07;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record07.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record07 *, hyo::S57Record07 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record07_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07)) __PYX_ERR(1, 307, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record07_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 307, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record07_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07)) __PYX_ERR(1, 337, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record07_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 337, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record07;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 307, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 337, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07->tp_print = 0;
@@ -32278,26 +32587,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 307, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 337, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 307, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 337, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record07, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 307, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record07, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 337, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 307, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07) < 0) __PYX_ERR(1, 337, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record08 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record08;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record08.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record08 *, hyo::S57Record08 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record08_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08)) __PYX_ERR(1, 327, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record08_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 327, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record08_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08)) __PYX_ERR(1, 359, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record08_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 359, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record08;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 327, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 359, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08->tp_print = 0;
@@ -32307,26 +32616,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 327, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 359, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 327, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 359, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record08, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 327, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record08, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 359, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 327, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08) < 0) __PYX_ERR(1, 359, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record09 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record09;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record09.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record09 *, hyo::S57Record09 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record09_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09)) __PYX_ERR(1, 347, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record09_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 347, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record09_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09)) __PYX_ERR(1, 381, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record09_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 381, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record09;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 347, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 381, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09->tp_print = 0;
@@ -32336,24 +32645,24 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 347, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 381, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 347, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 381, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record09, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 347, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record09, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 381, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 347, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09) < 0) __PYX_ERR(1, 381, __pyx_L1_error)
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Attribute_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute)) __PYX_ERR(1, 367, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Attribute_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute) < 0) __PYX_ERR(1, 367, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Attribute_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute)) __PYX_ERR(1, 403, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Attribute_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute) < 0) __PYX_ERR(1, 403, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Attribute;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute) < 0) __PYX_ERR(1, 367, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute) < 0) __PYX_ERR(1, 403, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute->tp_print = 0;
@@ -32363,22 +32672,22 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Attribute, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute) < 0) __PYX_ERR(1, 367, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Attribute, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute) < 0) __PYX_ERR(1, 403, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute) < 0) __PYX_ERR(1, 367, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute) < 0) __PYX_ERR(1, 403, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record10 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record10;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record10.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record10 *, hyo::S57Record10 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record10_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10)) __PYX_ERR(1, 395, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record10_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 395, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record10_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10)) __PYX_ERR(1, 435, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record10_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 435, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record10;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 395, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 435, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10->tp_print = 0;
@@ -32388,26 +32697,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 395, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 435, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 395, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 435, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record10, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 395, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record10, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 435, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 395, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10) < 0) __PYX_ERR(1, 435, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record11 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record11;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record11.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record11 *, hyo::S57Record11 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record11_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11)) __PYX_ERR(1, 573, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record11_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 573, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record11_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11)) __PYX_ERR(1, 615, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record11_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 615, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record11;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 573, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 615, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11->tp_print = 0;
@@ -32417,26 +32726,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 573, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 615, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 573, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 615, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record11, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 573, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record11, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 615, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 573, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11) < 0) __PYX_ERR(1, 615, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record12 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record12;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record12.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record12 *, hyo::S57Record12 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record12_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12)) __PYX_ERR(1, 593, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record12_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 593, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record12_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12)) __PYX_ERR(1, 637, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record12_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 637, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record12;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 593, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 637, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12->tp_print = 0;
@@ -32446,26 +32755,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 593, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 637, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 593, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 637, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record12, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 593, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record12, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 637, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 593, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12) < 0) __PYX_ERR(1, 637, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record13 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record13;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record13.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record13 *, hyo::S57Record13 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record13_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13)) __PYX_ERR(1, 613, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record13_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 613, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record13_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13)) __PYX_ERR(1, 659, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record13_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 659, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record13;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 613, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 659, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13->tp_print = 0;
@@ -32475,26 +32784,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 613, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 659, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 613, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 659, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record13, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 613, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record13, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 659, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 613, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13) < 0) __PYX_ERR(1, 659, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record14 = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record14;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57Record14.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57Record14 *, hyo::S57Record14 *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record14_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14)) __PYX_ERR(1, 633, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record14_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 633, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record14_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14)) __PYX_ERR(1, 681, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record14_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 681, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57Record14;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 633, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 681, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14->tp_print = 0;
@@ -32504,26 +32813,26 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 633, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 681, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 633, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 681, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record14, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 633, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57Record14, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 681, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 633, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14) < 0) __PYX_ERR(1, 681, __pyx_L1_error)
   #endif
   __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57File = &__pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57File;
   __pyx_vtable_4hyo2_3enc_3lib_3s57_3s57_S57File.clone = (PyObject *(*)(struct __pyx_obj_4hyo2_3enc_3lib_3s57_3s57_S57File *, hyo::S57File *))__pyx_f_4hyo2_3enc_3lib_3s57_3s57_7S57File_clone;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57File_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File)) __PYX_ERR(1, 653, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57File_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 653, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57File_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File)) __PYX_ERR(1, 703, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57File_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 703, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57File;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 653, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 703, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File->tp_print = 0;
@@ -32533,24 +32842,24 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 653, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File, __pyx_vtabptr_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 703, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 653, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 703, __pyx_L1_error)
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57File, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 653, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57File, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 703, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 653, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File) < 0) __PYX_ERR(1, 703, __pyx_L1_error)
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57)) __PYX_ERR(1, 800, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57) < 0) __PYX_ERR(1, 800, __pyx_L1_error)
+  __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57 = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57_spec, NULL); if (unlikely(!__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57)) __PYX_ERR(1, 852, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57_spec, __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57) < 0) __PYX_ERR(1, 852, __pyx_L1_error)
   #else
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57 = &__pyx_type_4hyo2_3enc_3lib_3s57_3s57_S57;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57) < 0) __PYX_ERR(1, 800, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57) < 0) __PYX_ERR(1, 852, __pyx_L1_error)
   #endif
   #if PY_MAJOR_VERSION < 3
   __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57->tp_print = 0;
@@ -32560,9 +32869,9 @@ static int __Pyx_modinit_type_init_code(void) {
     __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57->tp_getattro = __Pyx_PyObject_GenericGetAttr;
   }
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57_2, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57) < 0) __PYX_ERR(1, 800, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_n_s_S57_2, (PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57) < 0) __PYX_ERR(1, 852, __pyx_L1_error)
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57) < 0) __PYX_ERR(1, 800, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57) < 0) __PYX_ERR(1, 852, __pyx_L1_error)
   #endif
   __Pyx_RefNannyFinishContext();
   return 0;
@@ -32758,6 +33067,7 @@ static CYTHON_SMALL_CODE int __pyx_pymod_exec_s57(PyObject *__pyx_pyinit_module)
   #endif
   PyObject *__pyx_t_1 = NULL;
   PyObject *__pyx_t_2 = NULL;
+  PyObject *__pyx_t_3 = NULL;
   int __pyx_lineno = 0;
   const char *__pyx_filename = NULL;
   int __pyx_clineno = 0;
@@ -32873,12 +33183,22 @@ if (!__Pyx_RefNanny) {
   if (__Pyx_patch_abc() < 0) __PYX_ERR(1, 1, __pyx_L1_error)
   #endif
 
+  /* "hyo2/enc/lib/s57/s57.pyx":1
+ * import warnings             # <<<<<<<<<<<<<<
+ * 
+ * from ._s57 cimport _Geo2, get_geo2_x, set_geo2_x, get_geo2_y, set_geo2_y, \
+ */
+  __pyx_t_2 = __Pyx_ImportDottedModule(__pyx_n_s_warnings, NULL); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 1, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_2);
+  if (PyDict_SetItem(__pyx_d, __pyx_n_s_warnings, __pyx_t_2) < 0) __PYX_ERR(1, 1, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+
   /* "(tree fragment)":1
  * def __reduce_cython__(self):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4Geo2_5__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Geo2___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__6)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4Geo2_5__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Geo2___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__11)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -32889,7 +33209,7 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4Geo2_7__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Geo2___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__8)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4Geo2_7__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Geo2___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__13)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -32899,7 +33219,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4Geo3_5__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Geo3___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__9)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4Geo3_5__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Geo3___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__14)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -32910,21 +33230,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4Geo3_7__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Geo3___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__10)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4Geo3_7__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_Geo3___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__15)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":78
+  /* "hyo2/enc/lib/s57/s57.pyx":95
  *         self._p.reset(new _DSPM(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4DSPM_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_DSPM_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__11)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 78, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4DSPM_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_DSPM_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__16)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 95, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 78, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 95, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_DSPM);
 
@@ -32933,7 +33253,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4DSPM_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_DSPM___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__12)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4DSPM_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_DSPM___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__17)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -32944,21 +33264,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4DSPM_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_DSPM___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__13)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_4DSPM_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_DSPM___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__18)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":176
+  /* "hyo2/enc/lib/s57/s57.pyx":195
  *         self._p.reset(new _S57Record01(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record01_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__14)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 176, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record01_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__19)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 195, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 176, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 195, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record01);
 
@@ -32967,7 +33287,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record01___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__15)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record01___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__20)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -32978,21 +33298,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record01___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__16)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record01_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record01___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__21)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":196
+  /* "hyo2/enc/lib/s57/s57.pyx":217
  *         self._p.reset(new _S57Record02(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record02_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__17)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 196, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record02_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__22)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 217, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 196, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 217, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record02);
 
@@ -33001,7 +33321,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record02___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__18)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record02___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__23)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33012,21 +33332,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record02___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__19)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record02_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record02___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__24)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":235
+  /* "hyo2/enc/lib/s57/s57.pyx":258
  *         self._p.reset(new _S57Record03(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record03_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__20)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 235, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record03_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__25)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 258, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 235, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 258, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record03);
 
@@ -33035,7 +33355,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record03___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__21)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record03___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__26)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33046,21 +33366,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record03___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__22)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record03_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record03___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__27)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":255
+  /* "hyo2/enc/lib/s57/s57.pyx":280
  *         self._p.reset(new _S57Record04(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record04_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__23)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 255, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record04_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__28)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 280, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 255, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 280, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record04);
 
@@ -33069,7 +33389,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record04___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__24)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record04___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__29)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33080,21 +33400,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record04___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__25)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record04_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record04___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__30)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":275
+  /* "hyo2/enc/lib/s57/s57.pyx":303
  *         self._p.reset(new _S57Record05(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record05_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__26)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 275, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record05_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__31)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 303, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 275, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 303, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record05);
 
@@ -33103,7 +33423,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record05___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__27)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record05___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__32)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33114,21 +33434,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record05___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__28)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record05_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record05___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__33)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":295
+  /* "hyo2/enc/lib/s57/s57.pyx":325
  *         self._p.reset(new _S57Record06(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record06_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__29)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 295, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record06_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__34)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 325, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 295, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 325, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record06);
 
@@ -33137,7 +33457,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record06___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__30)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record06___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__35)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33148,21 +33468,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record06___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__31)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record06_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record06___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__36)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":315
+  /* "hyo2/enc/lib/s57/s57.pyx":347
  *         self._p.reset(new _S57Record07(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record07_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__32)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 315, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record07_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__37)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 347, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 315, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 347, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record07);
 
@@ -33171,7 +33491,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record07___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__33)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record07___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__38)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33182,21 +33502,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record07___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__34)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record07_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record07___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__39)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":335
+  /* "hyo2/enc/lib/s57/s57.pyx":369
  *         self._p.reset(new _S57Record08(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record08_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__35)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 335, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record08_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__40)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 369, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 335, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 369, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record08);
 
@@ -33205,7 +33525,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record08___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__36)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record08___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__41)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33216,21 +33536,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record08___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__37)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record08_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record08___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__42)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":355
+  /* "hyo2/enc/lib/s57/s57.pyx":391
  *         self._p.reset(new _S57Record09(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record09_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__38)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 355, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record09_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__43)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 391, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 355, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 391, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record09);
 
@@ -33239,7 +33559,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record09___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__39)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record09___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__44)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33250,7 +33570,7 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record09___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__40)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record09_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record09___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__45)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33260,7 +33580,7 @@ if (!__Pyx_RefNanny) {
  *     cdef tuple state
  *     cdef object _dict
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_3__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Attribute___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__42)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_3__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Attribute___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__47)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33272,35 +33592,35 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     __pyx_unpickle_S57Attribute__set_state(self, __pyx_state)
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_5__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Attribute___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__43)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 16, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_12S57Attribute_5__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Attribute___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__48)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 16, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 16, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Attribute);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":403
+  /* "hyo2/enc/lib/s57/s57.pyx":445
  *         self._p.reset(new _S57Record10(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record10_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__44)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 403, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record10_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__49)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 445, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 403, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 445, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":552
+  /* "hyo2/enc/lib/s57/s57.pyx":594
  *         return deref(self._p).info().decode()
  * 
  *     def feature_info(self):             # <<<<<<<<<<<<<<
  *         msg = str()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_7feature_info, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record10_feature_info, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__46)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 552, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_7feature_info, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record10_feature_info, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__51)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 594, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10, __pyx_n_s_feature_info, __pyx_t_2) < 0) __PYX_ERR(1, 552, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10, __pyx_n_s_feature_info, __pyx_t_2) < 0) __PYX_ERR(1, 594, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record10);
 
@@ -33309,7 +33629,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_9__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record10___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__47)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_9__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record10___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__52)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33320,21 +33640,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record10___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__48)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record10_11__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record10___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__53)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":581
+  /* "hyo2/enc/lib/s57/s57.pyx":625
  *         self._p.reset(new _S57Record11(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record11_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__49)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 581, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record11_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__54)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 625, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 581, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 625, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record11);
 
@@ -33343,7 +33663,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record11___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__50)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record11___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__55)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33354,21 +33674,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record11___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__51)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record11_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record11___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__56)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":601
+  /* "hyo2/enc/lib/s57/s57.pyx":647
  *         self._p.reset(new _S57Record12(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record12_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__52)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 601, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record12_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__57)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 647, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 601, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 647, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record12);
 
@@ -33377,7 +33697,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record12___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__53)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record12___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__58)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33388,21 +33708,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record12___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__54)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record12_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record12___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__59)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":621
+  /* "hyo2/enc/lib/s57/s57.pyx":669
  *         self._p.reset(new _S57Record13(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record13_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__55)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 621, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record13_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__60)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 669, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 621, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 669, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record13);
 
@@ -33411,7 +33731,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record13___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__56)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record13___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__61)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33422,21 +33742,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record13___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__57)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record13_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record13___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__62)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":641
+  /* "hyo2/enc/lib/s57/s57.pyx":691
  *         self._p.reset(new _S57Record14(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record14_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__58)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 641, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record14_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__63)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 691, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 641, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 691, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57Record14);
 
@@ -33445,7 +33765,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record14___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__59)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record14___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__64)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33456,21 +33776,21 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record14___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__60)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_11S57Record14_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57Record14___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__65)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":661
+  /* "hyo2/enc/lib/s57/s57.pyx":713
  *         self._p.reset(new _S57File(deref(ptr)))
  * 
  *     def validate(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).validate()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_7S57File_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57File_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__61)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 661, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_7S57File_3validate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57File_validate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__66)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 713, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 661, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File, __pyx_n_s_validate, __pyx_t_2) < 0) __PYX_ERR(1, 713, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57File);
 
@@ -33479,7 +33799,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_7S57File_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57File___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__62)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_7S57File_7__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57File___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__67)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33490,167 +33810,201 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_7S57File_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57File___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__63)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_7S57File_9__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57File___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__68)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "hyo2/enc/lib/s57/s57.pyx":812
+  /* "hyo2/enc/lib/s57/s57.pyx":865
  *             return s
  * 
- *     def set_input_filename(self, str filename):             # <<<<<<<<<<<<<<
+ *     def set_input_filename(self, filename: str ):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_3set_input_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_set_input_filename, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__65)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 812, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 865, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_set_input_filename, __pyx_t_2) < 0) __PYX_ERR(1, 812, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_filename, __pyx_n_s_str) < 0) __PYX_ERR(1, 865, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_3set_input_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_set_input_filename, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__70)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 865, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_3, __pyx_t_2);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_set_input_filename, __pyx_t_3) < 0) __PYX_ERR(1, 865, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":815
+  /* "hyo2/enc/lib/s57/s57.pyx":868
  *         deref(self._p).set_input_filename(filename=filename.encode())
  * 
  *     def input_filename(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).input_filename().decode()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_5input_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_input_filename, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__66)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 815, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_input_filename, __pyx_t_2) < 0) __PYX_ERR(1, 815, __pyx_L1_error)
-  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_5input_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_input_filename, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__71)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 868, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_input_filename, __pyx_t_3) < 0) __PYX_ERR(1, 868, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":818
+  /* "hyo2/enc/lib/s57/s57.pyx":871
  *         return deref(self._p).input_filename().decode()
  * 
  *     def set_input_blob(self, bytes blob):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_input_blob(blob)
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_7set_input_blob, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_set_input_blob, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__68)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 818, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_set_input_blob, __pyx_t_2) < 0) __PYX_ERR(1, 818, __pyx_L1_error)
-  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_7set_input_blob, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_set_input_blob, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__73)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 871, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_set_input_blob, __pyx_t_3) < 0) __PYX_ERR(1, 871, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":821
+  /* "hyo2/enc/lib/s57/s57.pyx":874
  *         deref(self._p).set_input_blob(blob)
  * 
  *     def input_blob_size(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).input_blob_size()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_9input_blob_size, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_input_blob_size, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__69)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 821, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_input_blob_size, __pyx_t_2) < 0) __PYX_ERR(1, 821, __pyx_L1_error)
-  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_9input_blob_size, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_input_blob_size, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__74)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 874, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_input_blob_size, __pyx_t_3) < 0) __PYX_ERR(1, 874, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":824
+  /* "hyo2/enc/lib/s57/s57.pyx":877
  *         return deref(self._p).input_blob_size()
  * 
  *     def read(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).read()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_11read, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_read, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__70)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 824, __pyx_L1_error)
-  __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_read, __pyx_t_2) < 0) __PYX_ERR(1, 824, __pyx_L1_error)
-  __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_11read, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_read, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__75)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 877, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_read, __pyx_t_3) < 0) __PYX_ERR(1, 877, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":827
+  /* "hyo2/enc/lib/s57/s57.pyx":880
  *         deref(self._p).read()
  * 
- *     def set_output_filename(self, str filename):             # <<<<<<<<<<<<<<
+ *     def set_output_filename(self, filename: str):             # <<<<<<<<<<<<<<
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_13set_output_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_set_output_filename, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__71)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 827, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyDict_NewPresized(1); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 880, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  if (PyDict_SetItem(__pyx_t_3, __pyx_n_s_filename, __pyx_n_s_str) < 0) __PYX_ERR(1, 880, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_13set_output_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_set_output_filename, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__76)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 880, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_set_output_filename, __pyx_t_2) < 0) __PYX_ERR(1, 827, __pyx_L1_error)
+  __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_2, __pyx_t_3);
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_set_output_filename, __pyx_t_2) < 0) __PYX_ERR(1, 880, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":830
+  /* "hyo2/enc/lib/s57/s57.pyx":883
  *         deref(self._p).set_output_filename(filename=filename.encode())
  * 
  *     def output_filename(self):             # <<<<<<<<<<<<<<
  *         return deref(self._p).output_filename().decode()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_15output_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_output_filename, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__72)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 830, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_15output_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_output_filename, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__77)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 883, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_output_filename, __pyx_t_2) < 0) __PYX_ERR(1, 830, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_output_filename, __pyx_t_2) < 0) __PYX_ERR(1, 883, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":833
+  /* "hyo2/enc/lib/s57/s57.pyx":886
  *         return deref(self._p).output_filename().decode()
  * 
  *     def write(self):             # <<<<<<<<<<<<<<
  *         deref(self._p).write()
  * 
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_17write, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_write, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__73)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 833, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_17write, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_write, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__78)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 886, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_write, __pyx_t_2) < 0) __PYX_ERR(1, 833, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_write, __pyx_t_2) < 0) __PYX_ERR(1, 886, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":836
+  /* "hyo2/enc/lib/s57/s57.pyx":889
  *         deref(self._p).write()
  * 
- *     def create_soundings_file(self, str filename, geo3s, bint list_of_list=False ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo3] vec_geo3
- * 
+ *     def create_soundings_file(self, filename: str, geo3s, list_of_list: bool=False ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_soundings_file() is deprecated since hyo2.enc v.1.4.0.",
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_19create_soundings_file, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_create_soundings_file, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__75)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 836, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 889, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_tuple__76);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_create_soundings_file, __pyx_t_2) < 0) __PYX_ERR(1, 836, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_filename, __pyx_n_s_str) < 0) __PYX_ERR(1, 889, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_list_of_list, __pyx_n_s_bool) < 0) __PYX_ERR(1, 889, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_19create_soundings_file, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_create_soundings_file, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__80)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 889, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_3, __pyx_tuple__81);
+  __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_3, __pyx_t_2);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_create_soundings_file, __pyx_t_3) < 0) __PYX_ERR(1, 889, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":857
+  /* "hyo2/enc/lib/s57/s57.pyx":914
  *         deref(self._p).create_soundings_file(filename=filename.encode(), geo3s=vec_geo3, splitting=True)
  * 
- *     def create_blue_notes_file(self, str filename, geo2notes, bint list_of_list=True ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo2] vec_geo2
- *         cdef vector[string] vec_note
+ *     def create_blue_notes_file(self, filename: str, geo2notes, list_of_list: bool=True ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_blue_notes_file() is deprecated since hyo2.enc v.1.4.0.",
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_21create_blue_notes_file, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_create_blue_notes_file, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__78)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 857, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 914, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  if (PyDict_SetItem(__pyx_t_3, __pyx_n_s_filename, __pyx_n_s_str) < 0) __PYX_ERR(1, 914, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_3, __pyx_n_s_list_of_list, __pyx_n_s_bool) < 0) __PYX_ERR(1, 914, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_21create_blue_notes_file, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_create_blue_notes_file, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__83)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 914, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_tuple__79);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_create_blue_notes_file, __pyx_t_2) < 0) __PYX_ERR(1, 857, __pyx_L1_error)
+  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_tuple__84);
+  __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_2, __pyx_t_3);
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_create_blue_notes_file, __pyx_t_2) < 0) __PYX_ERR(1, 914, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":890
+  /* "hyo2/enc/lib/s57/s57.pyx":951
  *             deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note)
  * 
- *     def create_tin_file(self, str filename, geo2edges_a, geo2edges_b, bint list_of_list=True ):             # <<<<<<<<<<<<<<
- *         cdef vector[_Geo2] vec_geo2_a
- *         cdef vector[_Geo2] vec_geo2_b
+ *     def create_tin_file(self, filename: str, geo2edges_a, geo2edges_b, list_of_list: bool=True ):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython create_tin_file() is deprecated since hyo2.enc v.1.4.0.",
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_23create_tin_file, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_create_tin_file, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__81)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 890, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 951, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_tuple__79);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_create_tin_file, __pyx_t_2) < 0) __PYX_ERR(1, 890, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_filename, __pyx_n_s_str) < 0) __PYX_ERR(1, 951, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_2, __pyx_n_s_list_of_list, __pyx_n_s_bool) < 0) __PYX_ERR(1, 951, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_23create_tin_file, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_create_tin_file, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__86)); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 951, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_3, __pyx_tuple__84);
+  __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_3, __pyx_t_2);
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_create_tin_file, __pyx_t_3) < 0) __PYX_ERR(1, 951, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
-  /* "hyo2/enc/lib/s57/s57.pyx":920
+  /* "hyo2/enc/lib/s57/s57.pyx":985
  *         deref(self._p).create_tin_file(filename=filename.encode(), geo2s_a=vec_geo2_a, geo2s_b=vec_geo2_b)
  * 
- *     def depth_truncate(self, str filename, int precision):             # <<<<<<<<<<<<<<
- *         deref(self._p).depth_truncate(filename=filename.encode(), precision=precision)
- * 
+ *     def depth_truncate(self, filename: str, precision: int):             # <<<<<<<<<<<<<<
+ *         warnings.warn(
+ *             "The Cython depth_truncate() is deprecated since hyo2.enc v.1.4.0.",
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_25depth_truncate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_depth_truncate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__83)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 920, __pyx_L1_error)
+  __pyx_t_3 = __Pyx_PyDict_NewPresized(2); if (unlikely(!__pyx_t_3)) __PYX_ERR(1, 985, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_3);
+  if (PyDict_SetItem(__pyx_t_3, __pyx_n_s_filename, __pyx_n_s_str) < 0) __PYX_ERR(1, 985, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_t_3, __pyx_n_s_precision, __pyx_n_s_int) < 0) __PYX_ERR(1, 985, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_25depth_truncate, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57_depth_truncate, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__88)); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 985, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
-  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_depth_truncate, __pyx_t_2) < 0) __PYX_ERR(1, 920, __pyx_L1_error)
+  __Pyx_CyFunction_SetAnnotationsDict(__pyx_t_2, __pyx_t_3);
+  __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
+  if (__Pyx_SetItemOnTypeDict((PyObject *)__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57, __pyx_n_s_depth_truncate, __pyx_t_2) < 0) __PYX_ERR(1, 985, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
   PyType_Modified(__pyx_ptype_4hyo2_3enc_3lib_3s57_3s57_S57);
 
@@ -33659,7 +34013,7 @@ if (!__Pyx_RefNanny) {
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_29__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__84)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_29__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57___reduce_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__89)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_reduce_cython, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33670,7 +34024,7 @@ if (!__Pyx_RefNanny) {
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_31__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__85)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_3S57_31__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_n_s_S57___setstate_cython, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__90)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_setstate_cython, __pyx_t_2) < 0) __PYX_ERR(0, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
@@ -33680,15 +34034,15 @@ if (!__Pyx_RefNanny) {
  *     cdef object __pyx_PickleError
  *     cdef object __pyx_result
  */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_1__pyx_unpickle_S57Attribute, 0, __pyx_n_s_pyx_unpickle_S57Attribute, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__87)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_4hyo2_3enc_3lib_3s57_3s57_1__pyx_unpickle_S57Attribute, 0, __pyx_n_s_pyx_unpickle_S57Attribute, NULL, __pyx_n_s_hyo2_enc_lib_s57_s57, __pyx_d, ((PyObject *)__pyx_codeobj__92)); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   if (PyDict_SetItem(__pyx_d, __pyx_n_s_pyx_unpickle_S57Attribute, __pyx_t_2) < 0) __PYX_ERR(0, 1, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
   /* "hyo2/enc/lib/s57/s57.pyx":1
- * from ._s57 cimport _S57, _S57File             # <<<<<<<<<<<<<<
+ * import warnings             # <<<<<<<<<<<<<<
  * 
- * # from libcpp.string cimport string
+ * from ._s57 cimport _Geo2, get_geo2_x, set_geo2_x, get_geo2_y, set_geo2_y, \
  */
   __pyx_t_2 = __Pyx_PyDict_NewPresized(0); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
@@ -33700,6 +34054,7 @@ if (!__Pyx_RefNanny) {
   goto __pyx_L0;
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_2);
+  __Pyx_XDECREF(__pyx_t_3);
   if (__pyx_m) {
     if (__pyx_d && stringtab_initialized) {
       __Pyx_AddTraceback("init hyo2.enc.lib.s57.s57", __pyx_clineno, __pyx_lineno, __pyx_filename);
@@ -35499,7 +35854,7 @@ static PyObject* __Pyx_ImportFrom(PyObject* module, PyObject* name) {
         if (unlikely(!module_name_str)) { goto modbad; }
         module_name = PyUnicode_FromString(module_name_str);
         if (unlikely(!module_name)) { goto modbad; }
-        module_dot = PyUnicode_Concat(module_name, __pyx_kp_u__4);
+        module_dot = PyUnicode_Concat(module_name, __pyx_kp_u__8);
         if (unlikely(!module_dot)) { goto modbad; }
         full_name = PyUnicode_Concat(module_dot, name);
         if (unlikely(!full_name)) { goto modbad; }
@@ -36172,6 +36527,134 @@ __PYX_GOOD:
     return ret;
 }
 #endif
+
+/* ImportDottedModule */
+#if PY_MAJOR_VERSION >= 3
+static PyObject *__Pyx__ImportDottedModule_Error(PyObject *name, PyObject *parts_tuple, Py_ssize_t count) {
+    PyObject *partial_name = NULL, *slice = NULL, *sep = NULL;
+    if (unlikely(PyErr_Occurred())) {
+        PyErr_Clear();
+    }
+    if (likely(PyTuple_GET_SIZE(parts_tuple) == count)) {
+        partial_name = name;
+    } else {
+        slice = PySequence_GetSlice(parts_tuple, 0, count);
+        if (unlikely(!slice))
+            goto bad;
+        sep = PyUnicode_FromStringAndSize(".", 1);
+        if (unlikely(!sep))
+            goto bad;
+        partial_name = PyUnicode_Join(sep, slice);
+    }
+    PyErr_Format(
+#if PY_MAJOR_VERSION < 3
+        PyExc_ImportError,
+        "No module named '%s'", PyString_AS_STRING(partial_name));
+#else
+#if PY_VERSION_HEX >= 0x030600B1
+        PyExc_ModuleNotFoundError,
+#else
+        PyExc_ImportError,
+#endif
+        "No module named '%U'", partial_name);
+#endif
+bad:
+    Py_XDECREF(sep);
+    Py_XDECREF(slice);
+    Py_XDECREF(partial_name);
+    return NULL;
+}
+#endif
+#if PY_MAJOR_VERSION >= 3
+static PyObject *__Pyx__ImportDottedModule_Lookup(PyObject *name) {
+    PyObject *imported_module;
+#if PY_VERSION_HEX < 0x030700A1 || (CYTHON_COMPILING_IN_PYPY && PYPY_VERSION_NUM  < 0x07030400)
+    PyObject *modules = PyImport_GetModuleDict();
+    if (unlikely(!modules))
+        return NULL;
+    imported_module = __Pyx_PyDict_GetItemStr(modules, name);
+    Py_XINCREF(imported_module);
+#else
+    imported_module = PyImport_GetModule(name);
+#endif
+    return imported_module;
+}
+#endif
+#if PY_MAJOR_VERSION >= 3
+static PyObject *__Pyx_ImportDottedModule_WalkParts(PyObject *module, PyObject *name, PyObject *parts_tuple) {
+    Py_ssize_t i, nparts;
+    nparts = PyTuple_GET_SIZE(parts_tuple);
+    for (i=1; i < nparts && module; i++) {
+        PyObject *part, *submodule;
+#if CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS
+        part = PyTuple_GET_ITEM(parts_tuple, i);
+#else
+        part = PySequence_ITEM(parts_tuple, i);
+#endif
+        submodule = __Pyx_PyObject_GetAttrStrNoError(module, part);
+#if !(CYTHON_ASSUME_SAFE_MACROS && !CYTHON_AVOID_BORROWED_REFS)
+        Py_DECREF(part);
+#endif
+        Py_DECREF(module);
+        module = submodule;
+    }
+    if (unlikely(!module)) {
+        return __Pyx__ImportDottedModule_Error(name, parts_tuple, i);
+    }
+    return module;
+}
+#endif
+static PyObject *__Pyx__ImportDottedModule(PyObject *name, PyObject *parts_tuple) {
+#if PY_MAJOR_VERSION < 3
+    PyObject *module, *from_list, *star = __pyx_n_s__9;
+    CYTHON_UNUSED_VAR(parts_tuple);
+    from_list = PyList_New(1);
+    if (unlikely(!from_list))
+        return NULL;
+    Py_INCREF(star);
+    PyList_SET_ITEM(from_list, 0, star);
+    module = __Pyx_Import(name, from_list, 0);
+    Py_DECREF(from_list);
+    return module;
+#else
+    PyObject *imported_module;
+    PyObject *module = __Pyx_Import(name, NULL, 0);
+    if (!parts_tuple || unlikely(!module))
+        return module;
+    imported_module = __Pyx__ImportDottedModule_Lookup(name);
+    if (likely(imported_module)) {
+        Py_DECREF(module);
+        return imported_module;
+    }
+    PyErr_Clear();
+    return __Pyx_ImportDottedModule_WalkParts(module, name, parts_tuple);
+#endif
+}
+static PyObject *__Pyx_ImportDottedModule(PyObject *name, PyObject *parts_tuple) {
+#if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030400B1
+    PyObject *module = __Pyx__ImportDottedModule_Lookup(name);
+    if (likely(module)) {
+        PyObject *spec = __Pyx_PyObject_GetAttrStrNoError(module, __pyx_n_s_spec);
+        if (likely(spec)) {
+            PyObject *unsafe = __Pyx_PyObject_GetAttrStrNoError(spec, __pyx_n_s_initializing);
+            if (likely(!unsafe || !__Pyx_PyObject_IsTrue(unsafe))) {
+                Py_DECREF(spec);
+                spec = NULL;
+            }
+            Py_XDECREF(unsafe);
+        }
+        if (likely(!spec)) {
+            PyErr_Clear();
+            return module;
+        }
+        Py_DECREF(spec);
+        Py_DECREF(module);
+    } else if (PyErr_Occurred()) {
+        PyErr_Clear();
+    }
+#endif
+    return __Pyx__ImportDottedModule(name, parts_tuple);
+}
 
 /* FetchSharedCythonModule */
 static PyObject *__Pyx_FetchSharedCythonABIModule(void) {
@@ -38573,279 +39056,6 @@ raise_neg_overflow:
 }
 
 /* CIntFromPy */
-static CYTHON_INLINE int __Pyx_PyInt_As_int(PyObject *x) {
-#ifdef __Pyx_HAS_GCC_DIAGNOSTIC
-#pragma GCC diagnostic push
-#pragma GCC diagnostic ignored "-Wconversion"
-#endif
-    const int neg_one = (int) -1, const_zero = (int) 0;
-#ifdef __Pyx_HAS_GCC_DIAGNOSTIC
-#pragma GCC diagnostic pop
-#endif
-    const int is_unsigned = neg_one > const_zero;
-#if PY_MAJOR_VERSION < 3
-    if (likely(PyInt_Check(x))) {
-        if ((sizeof(int) < sizeof(long))) {
-            __PYX_VERIFY_RETURN_INT(int, long, PyInt_AS_LONG(x))
-        } else {
-            long val = PyInt_AS_LONG(x);
-            if (is_unsigned && unlikely(val < 0)) {
-                goto raise_neg_overflow;
-            }
-            return (int) val;
-        }
-    } else
-#endif
-    if (likely(PyLong_Check(x))) {
-        if (is_unsigned) {
-#if CYTHON_USE_PYLONG_INTERNALS
-            if (unlikely(__Pyx_PyLong_IsNeg(x))) {
-                goto raise_neg_overflow;
-            } else if (__Pyx_PyLong_IsCompact(x)) {
-                __PYX_VERIFY_RETURN_INT(int, __Pyx_compact_upylong, __Pyx_PyLong_CompactValueUnsigned(x))
-            } else {
-                const digit* digits = __Pyx_PyLong_Digits(x);
-                assert(__Pyx_PyLong_DigitCount(x) > 1);
-                switch (__Pyx_PyLong_DigitCount(x)) {
-                    case 2:
-                        if ((8 * sizeof(int) > 1 * PyLong_SHIFT)) {
-                            if ((8 * sizeof(unsigned long) > 2 * PyLong_SHIFT)) {
-                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
-                            } else if ((8 * sizeof(int) >= 2 * PyLong_SHIFT)) {
-                                return (int) (((((int)digits[1]) << PyLong_SHIFT) | (int)digits[0]));
-                            }
-                        }
-                        break;
-                    case 3:
-                        if ((8 * sizeof(int) > 2 * PyLong_SHIFT)) {
-                            if ((8 * sizeof(unsigned long) > 3 * PyLong_SHIFT)) {
-                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((((unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
-                            } else if ((8 * sizeof(int) >= 3 * PyLong_SHIFT)) {
-                                return (int) (((((((int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0]));
-                            }
-                        }
-                        break;
-                    case 4:
-                        if ((8 * sizeof(int) > 3 * PyLong_SHIFT)) {
-                            if ((8 * sizeof(unsigned long) > 4 * PyLong_SHIFT)) {
-                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((((((unsigned long)digits[3]) << PyLong_SHIFT) | (unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
-                            } else if ((8 * sizeof(int) >= 4 * PyLong_SHIFT)) {
-                                return (int) (((((((((int)digits[3]) << PyLong_SHIFT) | (int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0]));
-                            }
-                        }
-                        break;
-                }
-            }
-#endif
-#if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX < 0x030C00A7
-            if (unlikely(Py_SIZE(x) < 0)) {
-                goto raise_neg_overflow;
-            }
-#else
-            {
-                int result = PyObject_RichCompareBool(x, Py_False, Py_LT);
-                if (unlikely(result < 0))
-                    return (int) -1;
-                if (unlikely(result == 1))
-                    goto raise_neg_overflow;
-            }
-#endif
-            if ((sizeof(int) <= sizeof(unsigned long))) {
-                __PYX_VERIFY_RETURN_INT_EXC(int, unsigned long, PyLong_AsUnsignedLong(x))
-#ifdef HAVE_LONG_LONG
-            } else if ((sizeof(int) <= sizeof(unsigned PY_LONG_LONG))) {
-                __PYX_VERIFY_RETURN_INT_EXC(int, unsigned PY_LONG_LONG, PyLong_AsUnsignedLongLong(x))
-#endif
-            }
-        } else {
-#if CYTHON_USE_PYLONG_INTERNALS
-            if (__Pyx_PyLong_IsCompact(x)) {
-                __PYX_VERIFY_RETURN_INT(int, __Pyx_compact_pylong, __Pyx_PyLong_CompactValue(x))
-            } else {
-                const digit* digits = __Pyx_PyLong_Digits(x);
-                assert(__Pyx_PyLong_DigitCount(x) > 1);
-                switch (__Pyx_PyLong_SignedDigitCount(x)) {
-                    case -2:
-                        if ((8 * sizeof(int) - 1 > 1 * PyLong_SHIFT)) {
-                            if ((8 * sizeof(unsigned long) > 2 * PyLong_SHIFT)) {
-                                __PYX_VERIFY_RETURN_INT(int, long, -(long) (((((unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
-                            } else if ((8 * sizeof(int) - 1 > 2 * PyLong_SHIFT)) {
-                                return (int) (((int)-1)*(((((int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
-                            }
-                        }
-                        break;
-                    case 2:
-                        if ((8 * sizeof(int) > 1 * PyLong_SHIFT)) {
-                            if ((8 * sizeof(unsigned long) > 2 * PyLong_SHIFT)) {
-                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
-                            } else if ((8 * sizeof(int) - 1 > 2 * PyLong_SHIFT)) {
-                                return (int) ((((((int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
-                            }
-                        }
-                        break;
-                    case -3:
-                        if ((8 * sizeof(int) - 1 > 2 * PyLong_SHIFT)) {
-                            if ((8 * sizeof(unsigned long) > 3 * PyLong_SHIFT)) {
-                                __PYX_VERIFY_RETURN_INT(int, long, -(long) (((((((unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
-                            } else if ((8 * sizeof(int) - 1 > 3 * PyLong_SHIFT)) {
-                                return (int) (((int)-1)*(((((((int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
-                            }
-                        }
-                        break;
-                    case 3:
-                        if ((8 * sizeof(int) > 2 * PyLong_SHIFT)) {
-                            if ((8 * sizeof(unsigned long) > 3 * PyLong_SHIFT)) {
-                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((((unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
-                            } else if ((8 * sizeof(int) - 1 > 3 * PyLong_SHIFT)) {
-                                return (int) ((((((((int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
-                            }
-                        }
-                        break;
-                    case -4:
-                        if ((8 * sizeof(int) - 1 > 3 * PyLong_SHIFT)) {
-                            if ((8 * sizeof(unsigned long) > 4 * PyLong_SHIFT)) {
-                                __PYX_VERIFY_RETURN_INT(int, long, -(long) (((((((((unsigned long)digits[3]) << PyLong_SHIFT) | (unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
-                            } else if ((8 * sizeof(int) - 1 > 4 * PyLong_SHIFT)) {
-                                return (int) (((int)-1)*(((((((((int)digits[3]) << PyLong_SHIFT) | (int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
-                            }
-                        }
-                        break;
-                    case 4:
-                        if ((8 * sizeof(int) > 3 * PyLong_SHIFT)) {
-                            if ((8 * sizeof(unsigned long) > 4 * PyLong_SHIFT)) {
-                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((((((unsigned long)digits[3]) << PyLong_SHIFT) | (unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
-                            } else if ((8 * sizeof(int) - 1 > 4 * PyLong_SHIFT)) {
-                                return (int) ((((((((((int)digits[3]) << PyLong_SHIFT) | (int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
-                            }
-                        }
-                        break;
-                }
-            }
-#endif
-            if ((sizeof(int) <= sizeof(long))) {
-                __PYX_VERIFY_RETURN_INT_EXC(int, long, PyLong_AsLong(x))
-#ifdef HAVE_LONG_LONG
-            } else if ((sizeof(int) <= sizeof(PY_LONG_LONG))) {
-                __PYX_VERIFY_RETURN_INT_EXC(int, PY_LONG_LONG, PyLong_AsLongLong(x))
-#endif
-            }
-        }
-        {
-            int val;
-            PyObject *v = __Pyx_PyNumber_IntOrLong(x);
-#if PY_MAJOR_VERSION < 3
-            if (likely(v) && !PyLong_Check(v)) {
-                PyObject *tmp = v;
-                v = PyNumber_Long(tmp);
-                Py_DECREF(tmp);
-            }
-#endif
-            if (likely(v)) {
-                int ret = -1;
-#if PY_VERSION_HEX < 0x030d0000 && !(CYTHON_COMPILING_IN_PYPY || CYTHON_COMPILING_IN_LIMITED_API) || defined(_PyLong_AsByteArray)
-                int one = 1; int is_little = (int)*(unsigned char *)&one;
-                unsigned char *bytes = (unsigned char *)&val;
-                ret = _PyLong_AsByteArray((PyLongObject *)v,
-                                           bytes, sizeof(val),
-                                           is_little, !is_unsigned);
-#else
-                PyObject *stepval = NULL, *mask = NULL, *shift = NULL;
-                int bits, remaining_bits, is_negative = 0;
-                long idigit;
-                int chunk_size = (sizeof(long) < 8) ? 30 : 62;
-                if (unlikely(!PyLong_CheckExact(v))) {
-                    PyObject *tmp = v;
-                    v = PyNumber_Long(v);
-                    assert(PyLong_CheckExact(v));
-                    Py_DECREF(tmp);
-                    if (unlikely(!v)) return (int) -1;
-                }
-#if CYTHON_COMPILING_IN_LIMITED_API && PY_VERSION_HEX < 0x030B0000
-                if (Py_SIZE(x) == 0)
-                    return (int) 0;
-                is_negative = Py_SIZE(x) < 0;
-#else
-                {
-                    int result = PyObject_RichCompareBool(x, Py_False, Py_LT);
-                    if (unlikely(result < 0))
-                        return (int) -1;
-                    is_negative = result == 1;
-                }
-#endif
-                if (is_unsigned && unlikely(is_negative)) {
-                    goto raise_neg_overflow;
-                } else if (is_negative) {
-                    stepval = PyNumber_Invert(v);
-                    if (unlikely(!stepval))
-                        return (int) -1;
-                } else {
-                    stepval = __Pyx_NewRef(v);
-                }
-                val = (int) 0;
-                mask = PyLong_FromLong((1L << chunk_size) - 1); if (unlikely(!mask)) goto done;
-                shift = PyLong_FromLong(chunk_size); if (unlikely(!shift)) goto done;
-                for (bits = 0; bits < (int) sizeof(int) * 8 - chunk_size; bits += chunk_size) {
-                    PyObject *tmp, *digit;
-                    digit = PyNumber_And(stepval, mask);
-                    if (unlikely(!digit)) goto done;
-                    idigit = PyLong_AsLong(digit);
-                    Py_DECREF(digit);
-                    if (unlikely(idigit < 0)) goto done;
-                    tmp = PyNumber_Rshift(stepval, shift);
-                    if (unlikely(!tmp)) goto done;
-                    Py_DECREF(stepval); stepval = tmp;
-                    val |= ((int) idigit) << bits;
-                    #if CYTHON_COMPILING_IN_LIMITED_API && PY_VERSION_HEX < 0x030B0000
-                    if (Py_SIZE(stepval) == 0)
-                        goto unpacking_done;
-                    #endif
-                }
-                idigit = PyLong_AsLong(stepval);
-                if (unlikely(idigit < 0)) goto done;
-                remaining_bits = ((int) sizeof(int) * 8) - bits - (is_unsigned ? 0 : 1);
-                if (unlikely(idigit >= (1L << remaining_bits)))
-                    goto raise_overflow;
-                val |= ((int) idigit) << bits;
-            #if CYTHON_COMPILING_IN_LIMITED_API && PY_VERSION_HEX < 0x030B0000
-            unpacking_done:
-            #endif
-                if (!is_unsigned) {
-                    if (unlikely(val & (((int) 1) << (sizeof(int) * 8 - 1))))
-                        goto raise_overflow;
-                    if (is_negative)
-                        val = ~val;
-                }
-                ret = 0;
-            done:
-                Py_XDECREF(shift);
-                Py_XDECREF(mask);
-                Py_XDECREF(stepval);
-#endif
-                Py_DECREF(v);
-                if (likely(!ret))
-                    return val;
-            }
-            return (int) -1;
-        }
-    } else {
-        int val;
-        PyObject *tmp = __Pyx_PyNumber_IntOrLong(x);
-        if (!tmp) return (int) -1;
-        val = __Pyx_PyInt_As_int(tmp);
-        Py_DECREF(tmp);
-        return val;
-    }
-raise_overflow:
-    PyErr_SetString(PyExc_OverflowError,
-        "value too large to convert to int");
-    return (int) -1;
-raise_neg_overflow:
-    PyErr_SetString(PyExc_OverflowError,
-        "can't convert negative value to int");
-    return (int) -1;
-}
-
-/* CIntFromPy */
 static CYTHON_INLINE long __Pyx_PyInt_As_long(PyObject *x) {
 #ifdef __Pyx_HAS_GCC_DIAGNOSTIC
 #pragma GCC diagnostic push
@@ -39583,6 +39793,279 @@ static CYTHON_INLINE PyObject* __Pyx_PyInt_From_long(long value) {
     }
 }
 
+/* CIntFromPy */
+static CYTHON_INLINE int __Pyx_PyInt_As_int(PyObject *x) {
+#ifdef __Pyx_HAS_GCC_DIAGNOSTIC
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Wconversion"
+#endif
+    const int neg_one = (int) -1, const_zero = (int) 0;
+#ifdef __Pyx_HAS_GCC_DIAGNOSTIC
+#pragma GCC diagnostic pop
+#endif
+    const int is_unsigned = neg_one > const_zero;
+#if PY_MAJOR_VERSION < 3
+    if (likely(PyInt_Check(x))) {
+        if ((sizeof(int) < sizeof(long))) {
+            __PYX_VERIFY_RETURN_INT(int, long, PyInt_AS_LONG(x))
+        } else {
+            long val = PyInt_AS_LONG(x);
+            if (is_unsigned && unlikely(val < 0)) {
+                goto raise_neg_overflow;
+            }
+            return (int) val;
+        }
+    } else
+#endif
+    if (likely(PyLong_Check(x))) {
+        if (is_unsigned) {
+#if CYTHON_USE_PYLONG_INTERNALS
+            if (unlikely(__Pyx_PyLong_IsNeg(x))) {
+                goto raise_neg_overflow;
+            } else if (__Pyx_PyLong_IsCompact(x)) {
+                __PYX_VERIFY_RETURN_INT(int, __Pyx_compact_upylong, __Pyx_PyLong_CompactValueUnsigned(x))
+            } else {
+                const digit* digits = __Pyx_PyLong_Digits(x);
+                assert(__Pyx_PyLong_DigitCount(x) > 1);
+                switch (__Pyx_PyLong_DigitCount(x)) {
+                    case 2:
+                        if ((8 * sizeof(int) > 1 * PyLong_SHIFT)) {
+                            if ((8 * sizeof(unsigned long) > 2 * PyLong_SHIFT)) {
+                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
+                            } else if ((8 * sizeof(int) >= 2 * PyLong_SHIFT)) {
+                                return (int) (((((int)digits[1]) << PyLong_SHIFT) | (int)digits[0]));
+                            }
+                        }
+                        break;
+                    case 3:
+                        if ((8 * sizeof(int) > 2 * PyLong_SHIFT)) {
+                            if ((8 * sizeof(unsigned long) > 3 * PyLong_SHIFT)) {
+                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((((unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
+                            } else if ((8 * sizeof(int) >= 3 * PyLong_SHIFT)) {
+                                return (int) (((((((int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0]));
+                            }
+                        }
+                        break;
+                    case 4:
+                        if ((8 * sizeof(int) > 3 * PyLong_SHIFT)) {
+                            if ((8 * sizeof(unsigned long) > 4 * PyLong_SHIFT)) {
+                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((((((unsigned long)digits[3]) << PyLong_SHIFT) | (unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
+                            } else if ((8 * sizeof(int) >= 4 * PyLong_SHIFT)) {
+                                return (int) (((((((((int)digits[3]) << PyLong_SHIFT) | (int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0]));
+                            }
+                        }
+                        break;
+                }
+            }
+#endif
+#if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX < 0x030C00A7
+            if (unlikely(Py_SIZE(x) < 0)) {
+                goto raise_neg_overflow;
+            }
+#else
+            {
+                int result = PyObject_RichCompareBool(x, Py_False, Py_LT);
+                if (unlikely(result < 0))
+                    return (int) -1;
+                if (unlikely(result == 1))
+                    goto raise_neg_overflow;
+            }
+#endif
+            if ((sizeof(int) <= sizeof(unsigned long))) {
+                __PYX_VERIFY_RETURN_INT_EXC(int, unsigned long, PyLong_AsUnsignedLong(x))
+#ifdef HAVE_LONG_LONG
+            } else if ((sizeof(int) <= sizeof(unsigned PY_LONG_LONG))) {
+                __PYX_VERIFY_RETURN_INT_EXC(int, unsigned PY_LONG_LONG, PyLong_AsUnsignedLongLong(x))
+#endif
+            }
+        } else {
+#if CYTHON_USE_PYLONG_INTERNALS
+            if (__Pyx_PyLong_IsCompact(x)) {
+                __PYX_VERIFY_RETURN_INT(int, __Pyx_compact_pylong, __Pyx_PyLong_CompactValue(x))
+            } else {
+                const digit* digits = __Pyx_PyLong_Digits(x);
+                assert(__Pyx_PyLong_DigitCount(x) > 1);
+                switch (__Pyx_PyLong_SignedDigitCount(x)) {
+                    case -2:
+                        if ((8 * sizeof(int) - 1 > 1 * PyLong_SHIFT)) {
+                            if ((8 * sizeof(unsigned long) > 2 * PyLong_SHIFT)) {
+                                __PYX_VERIFY_RETURN_INT(int, long, -(long) (((((unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
+                            } else if ((8 * sizeof(int) - 1 > 2 * PyLong_SHIFT)) {
+                                return (int) (((int)-1)*(((((int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
+                            }
+                        }
+                        break;
+                    case 2:
+                        if ((8 * sizeof(int) > 1 * PyLong_SHIFT)) {
+                            if ((8 * sizeof(unsigned long) > 2 * PyLong_SHIFT)) {
+                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
+                            } else if ((8 * sizeof(int) - 1 > 2 * PyLong_SHIFT)) {
+                                return (int) ((((((int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
+                            }
+                        }
+                        break;
+                    case -3:
+                        if ((8 * sizeof(int) - 1 > 2 * PyLong_SHIFT)) {
+                            if ((8 * sizeof(unsigned long) > 3 * PyLong_SHIFT)) {
+                                __PYX_VERIFY_RETURN_INT(int, long, -(long) (((((((unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
+                            } else if ((8 * sizeof(int) - 1 > 3 * PyLong_SHIFT)) {
+                                return (int) (((int)-1)*(((((((int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
+                            }
+                        }
+                        break;
+                    case 3:
+                        if ((8 * sizeof(int) > 2 * PyLong_SHIFT)) {
+                            if ((8 * sizeof(unsigned long) > 3 * PyLong_SHIFT)) {
+                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((((unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
+                            } else if ((8 * sizeof(int) - 1 > 3 * PyLong_SHIFT)) {
+                                return (int) ((((((((int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
+                            }
+                        }
+                        break;
+                    case -4:
+                        if ((8 * sizeof(int) - 1 > 3 * PyLong_SHIFT)) {
+                            if ((8 * sizeof(unsigned long) > 4 * PyLong_SHIFT)) {
+                                __PYX_VERIFY_RETURN_INT(int, long, -(long) (((((((((unsigned long)digits[3]) << PyLong_SHIFT) | (unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
+                            } else if ((8 * sizeof(int) - 1 > 4 * PyLong_SHIFT)) {
+                                return (int) (((int)-1)*(((((((((int)digits[3]) << PyLong_SHIFT) | (int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
+                            }
+                        }
+                        break;
+                    case 4:
+                        if ((8 * sizeof(int) > 3 * PyLong_SHIFT)) {
+                            if ((8 * sizeof(unsigned long) > 4 * PyLong_SHIFT)) {
+                                __PYX_VERIFY_RETURN_INT(int, unsigned long, (((((((((unsigned long)digits[3]) << PyLong_SHIFT) | (unsigned long)digits[2]) << PyLong_SHIFT) | (unsigned long)digits[1]) << PyLong_SHIFT) | (unsigned long)digits[0])))
+                            } else if ((8 * sizeof(int) - 1 > 4 * PyLong_SHIFT)) {
+                                return (int) ((((((((((int)digits[3]) << PyLong_SHIFT) | (int)digits[2]) << PyLong_SHIFT) | (int)digits[1]) << PyLong_SHIFT) | (int)digits[0])));
+                            }
+                        }
+                        break;
+                }
+            }
+#endif
+            if ((sizeof(int) <= sizeof(long))) {
+                __PYX_VERIFY_RETURN_INT_EXC(int, long, PyLong_AsLong(x))
+#ifdef HAVE_LONG_LONG
+            } else if ((sizeof(int) <= sizeof(PY_LONG_LONG))) {
+                __PYX_VERIFY_RETURN_INT_EXC(int, PY_LONG_LONG, PyLong_AsLongLong(x))
+#endif
+            }
+        }
+        {
+            int val;
+            PyObject *v = __Pyx_PyNumber_IntOrLong(x);
+#if PY_MAJOR_VERSION < 3
+            if (likely(v) && !PyLong_Check(v)) {
+                PyObject *tmp = v;
+                v = PyNumber_Long(tmp);
+                Py_DECREF(tmp);
+            }
+#endif
+            if (likely(v)) {
+                int ret = -1;
+#if PY_VERSION_HEX < 0x030d0000 && !(CYTHON_COMPILING_IN_PYPY || CYTHON_COMPILING_IN_LIMITED_API) || defined(_PyLong_AsByteArray)
+                int one = 1; int is_little = (int)*(unsigned char *)&one;
+                unsigned char *bytes = (unsigned char *)&val;
+                ret = _PyLong_AsByteArray((PyLongObject *)v,
+                                           bytes, sizeof(val),
+                                           is_little, !is_unsigned);
+#else
+                PyObject *stepval = NULL, *mask = NULL, *shift = NULL;
+                int bits, remaining_bits, is_negative = 0;
+                long idigit;
+                int chunk_size = (sizeof(long) < 8) ? 30 : 62;
+                if (unlikely(!PyLong_CheckExact(v))) {
+                    PyObject *tmp = v;
+                    v = PyNumber_Long(v);
+                    assert(PyLong_CheckExact(v));
+                    Py_DECREF(tmp);
+                    if (unlikely(!v)) return (int) -1;
+                }
+#if CYTHON_COMPILING_IN_LIMITED_API && PY_VERSION_HEX < 0x030B0000
+                if (Py_SIZE(x) == 0)
+                    return (int) 0;
+                is_negative = Py_SIZE(x) < 0;
+#else
+                {
+                    int result = PyObject_RichCompareBool(x, Py_False, Py_LT);
+                    if (unlikely(result < 0))
+                        return (int) -1;
+                    is_negative = result == 1;
+                }
+#endif
+                if (is_unsigned && unlikely(is_negative)) {
+                    goto raise_neg_overflow;
+                } else if (is_negative) {
+                    stepval = PyNumber_Invert(v);
+                    if (unlikely(!stepval))
+                        return (int) -1;
+                } else {
+                    stepval = __Pyx_NewRef(v);
+                }
+                val = (int) 0;
+                mask = PyLong_FromLong((1L << chunk_size) - 1); if (unlikely(!mask)) goto done;
+                shift = PyLong_FromLong(chunk_size); if (unlikely(!shift)) goto done;
+                for (bits = 0; bits < (int) sizeof(int) * 8 - chunk_size; bits += chunk_size) {
+                    PyObject *tmp, *digit;
+                    digit = PyNumber_And(stepval, mask);
+                    if (unlikely(!digit)) goto done;
+                    idigit = PyLong_AsLong(digit);
+                    Py_DECREF(digit);
+                    if (unlikely(idigit < 0)) goto done;
+                    tmp = PyNumber_Rshift(stepval, shift);
+                    if (unlikely(!tmp)) goto done;
+                    Py_DECREF(stepval); stepval = tmp;
+                    val |= ((int) idigit) << bits;
+                    #if CYTHON_COMPILING_IN_LIMITED_API && PY_VERSION_HEX < 0x030B0000
+                    if (Py_SIZE(stepval) == 0)
+                        goto unpacking_done;
+                    #endif
+                }
+                idigit = PyLong_AsLong(stepval);
+                if (unlikely(idigit < 0)) goto done;
+                remaining_bits = ((int) sizeof(int) * 8) - bits - (is_unsigned ? 0 : 1);
+                if (unlikely(idigit >= (1L << remaining_bits)))
+                    goto raise_overflow;
+                val |= ((int) idigit) << bits;
+            #if CYTHON_COMPILING_IN_LIMITED_API && PY_VERSION_HEX < 0x030B0000
+            unpacking_done:
+            #endif
+                if (!is_unsigned) {
+                    if (unlikely(val & (((int) 1) << (sizeof(int) * 8 - 1))))
+                        goto raise_overflow;
+                    if (is_negative)
+                        val = ~val;
+                }
+                ret = 0;
+            done:
+                Py_XDECREF(shift);
+                Py_XDECREF(mask);
+                Py_XDECREF(stepval);
+#endif
+                Py_DECREF(v);
+                if (likely(!ret))
+                    return val;
+            }
+            return (int) -1;
+        }
+    } else {
+        int val;
+        PyObject *tmp = __Pyx_PyNumber_IntOrLong(x);
+        if (!tmp) return (int) -1;
+        val = __Pyx_PyInt_As_int(tmp);
+        Py_DECREF(tmp);
+        return val;
+    }
+raise_overflow:
+    PyErr_SetString(PyExc_OverflowError,
+        "value too large to convert to int");
+    return (int) -1;
+raise_neg_overflow:
+    PyErr_SetString(PyExc_OverflowError,
+        "can't convert negative value to int");
+    return (int) -1;
+}
+
 /* FormatTypeName */
 #if CYTHON_COMPILING_IN_LIMITED_API
 static __Pyx_TypeName
@@ -39593,7 +40076,7 @@ __Pyx_PyType_GetName(PyTypeObject* tp)
     if (unlikely(name == NULL) || unlikely(!PyUnicode_Check(name))) {
         PyErr_Clear();
         Py_XDECREF(name);
-        name = __Pyx_NewRef(__pyx_n_s__88);
+        name = __Pyx_NewRef(__pyx_n_s__93);
     }
     return name;
 }

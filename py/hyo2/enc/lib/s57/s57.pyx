@@ -1,12 +1,24 @@
-from ._s57 cimport _S57, _S57File
+import warnings
 
-# from libcpp.string cimport string
+from ._s57 cimport _Geo2, get_geo2_x, set_geo2_x, get_geo2_y, set_geo2_y, \
+    _Geo3, get_geo3_x, get_geo3_y, get_geo3_z, set_geo3_x, set_geo3_y, set_geo3_z, \
+    _DSPM, _S57Record01, _S57Record02, _S57Record03, _S57Record04, _S57Record05, \
+    _S57Record06, _S57Record07, _S57Record08, _S57Record09, _S57Record10, \
+    _S57Record11, _S57Record12, _S57Record13, _S57Record14, _S57File, _S57
+
+from .memory cimport shared_ptr
+
+# noinspection unresolved-references
 from cython.operator cimport dereference as deref
-from libc.stdint cimport uint8_t, uint16_t, uint32_t, uint64_t
-from libc.stdint cimport int8_t, int16_t, int32_t, int64_t
 
+from libc.stdint cimport uint8_t, uint32_t
+from libcpp.string cimport string
+from libcpp.vector cimport vector
 
 cdef class Geo2:
+
+    cdef shared_ptr[_Geo2] _p
+    cdef clone(self, _Geo2* ptr)
 
     def __cinit__(self):
         self._p.reset(new _Geo2())
@@ -33,8 +45,10 @@ cdef class Geo2:
         """Info about the geographic 2D point"""
         return "<Geo2 x:%.3f y:%.3f>" % (self.x, self.y)
 
-
 cdef class Geo3:
+
+    cdef shared_ptr[_Geo3] _p
+    cdef clone(self, _Geo3* ptr)
 
     def __cinit__(self):
         self._p.reset(new _Geo3())
@@ -68,6 +82,9 @@ cdef class Geo3:
         return "<Geo3 x:%.3f y:%.3f z:%.3f>" % (self.x, self.y, self.z)
 
 cdef class DSPM:
+
+    cdef shared_ptr[_DSPM] _p
+    cdef clone(self, _DSPM* ptr)
 
     def __cinit__(self):
         self._p.reset(new _DSPM())
@@ -166,6 +183,8 @@ cdef class DSPM:
         return deref(self._p).info().decode()
 
 cdef class S57Record01:
+    cdef shared_ptr[_S57Record01] _p
+    cdef clone(self, _S57Record01* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record01())
@@ -186,6 +205,8 @@ cdef class S57Record01:
         return deref(self._p).info().decode()
 
 cdef class S57Record02:
+    cdef shared_ptr[_S57Record02] _p
+    cdef clone(self, _S57Record02* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record02())
@@ -225,6 +246,8 @@ cdef class S57Record02:
         return deref(self._p).info().decode()
 
 cdef class S57Record03:
+    cdef shared_ptr[_S57Record03] _p
+    cdef clone(self, _S57Record03* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record03())
@@ -245,6 +268,8 @@ cdef class S57Record03:
         return deref(self._p).info().decode()
 
 cdef class S57Record04:
+    cdef shared_ptr[_S57Record04] _p
+    cdef clone(self, _S57Record04* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record04())
@@ -265,6 +290,9 @@ cdef class S57Record04:
         return deref(self._p).info().decode()
 
 cdef class S57Record05:
+    cdef shared_ptr[_S57Record05] _p
+    cdef clone(self, _S57Record05* ptr)
+
 
     def __cinit__(self):
         self._p.reset(new _S57Record05())
@@ -285,6 +313,8 @@ cdef class S57Record05:
         return deref(self._p).info().decode()
 
 cdef class S57Record06:
+    cdef shared_ptr[_S57Record06] _p
+    cdef clone(self, _S57Record06* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record06())
@@ -305,6 +335,8 @@ cdef class S57Record06:
         return deref(self._p).info().decode()
 
 cdef class S57Record07:
+    cdef shared_ptr[_S57Record07] _p
+    cdef clone(self, _S57Record07* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record07())
@@ -325,6 +357,8 @@ cdef class S57Record07:
         return deref(self._p).info().decode()
 
 cdef class S57Record08:
+    cdef shared_ptr[_S57Record08] _p
+    cdef clone(self, _S57Record08* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record08())
@@ -345,6 +379,8 @@ cdef class S57Record08:
         return deref(self._p).info().decode()
 
 cdef class S57Record09:
+    cdef shared_ptr[_S57Record09] _p
+    cdef clone(self, _S57Record09* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record09())
@@ -365,6 +401,11 @@ cdef class S57Record09:
         return deref(self._p).info().decode()
 
 cdef class S57Attribute:
+    cdef unsigned short code
+    cdef string acronym
+    cdef string name
+    cdef string value
+
     def __init__(self):
         self.code = 65535
         self.acronym = bytes()
@@ -391,8 +432,9 @@ cdef class S57Attribute:
                 print("Back-slashing a decoding issue: %s -> %s (%s)" % (self.acronym, self.value, e))
                 return self.value.decode(errors="backslashreplace")
 
-
 cdef class S57Record10:
+    cdef shared_ptr[_S57Record10] _p
+    cdef clone(self, _S57Record10* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record10())
@@ -571,6 +613,8 @@ cdef class S57Record10:
         return msg
 
 cdef class S57Record11:
+    cdef shared_ptr[_S57Record11] _p
+    cdef clone(self, _S57Record11* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record11())
@@ -591,6 +635,8 @@ cdef class S57Record11:
         return deref(self._p).info().decode()
 
 cdef class S57Record12:
+    cdef shared_ptr[_S57Record12] _p
+    cdef clone(self, _S57Record12* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record12())
@@ -611,6 +657,8 @@ cdef class S57Record12:
         return deref(self._p).info().decode()
 
 cdef class S57Record13:
+    cdef shared_ptr[_S57Record13] _p
+    cdef clone(self, _S57Record13* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record13())
@@ -631,6 +679,8 @@ cdef class S57Record13:
         return deref(self._p).info().decode()
 
 cdef class S57Record14:
+    cdef shared_ptr[_S57Record14] _p
+    cdef clone(self, _S57Record14* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57Record14())
@@ -651,6 +701,8 @@ cdef class S57Record14:
         return deref(self._p).info().decode()
 
 cdef class S57File:
+    cdef shared_ptr[_S57File] _p
+    cdef clone(self, _S57File* ptr)
 
     def __cinit__(self):
         self._p.reset(new _S57File())
@@ -796,8 +848,9 @@ cdef class S57File:
     def __str__(self):
         return deref(self._p).info().decode()
 
-
+# noinspection protected-member
 cdef class S57:
+    cdef shared_ptr[_S57] _p
 
     def __cinit__(self):
         self._p.reset(new _S57())
@@ -809,7 +862,7 @@ cdef class S57:
             s.clone(&s57file)
             return s
 
-    def set_input_filename(self, str filename):
+    def set_input_filename(self, filename: str ):
         deref(self._p).set_input_filename(filename=filename.encode())
 
     def input_filename(self):
@@ -824,7 +877,7 @@ cdef class S57:
     def read(self):
         deref(self._p).read()
 
-    def set_output_filename(self, str filename):
+    def set_output_filename(self, filename: str):
         deref(self._p).set_output_filename(filename=filename.encode())
 
     def output_filename(self):
@@ -833,7 +886,11 @@ cdef class S57:
     def write(self):
         deref(self._p).write()
 
-    def create_soundings_file(self, str filename, geo3s, bint list_of_list=False ):
+    def create_soundings_file(self, filename: str, geo3s, list_of_list: bool=False ):
+        warnings.warn(
+            "The Cython create_soundings_file() is deprecated since hyo2.enc v.1.4.0.",
+            category=FutureWarning,
+        )
         cdef vector[_Geo3] vec_geo3
 
         if list_of_list:
@@ -854,7 +911,11 @@ cdef class S57:
 
         deref(self._p).create_soundings_file(filename=filename.encode(), geo3s=vec_geo3, splitting=True)
 
-    def create_blue_notes_file(self, str filename, geo2notes, bint list_of_list=True ):
+    def create_blue_notes_file(self, filename: str, geo2notes, list_of_list: bool=True ):
+        warnings.warn(
+            "The Cython create_blue_notes_file() is deprecated since hyo2.enc v.1.4.0.",
+            category=FutureWarning,
+        )
         cdef vector[_Geo2] vec_geo2
         cdef vector[string] vec_note
         cdef vector[string] vec_info
@@ -887,7 +948,11 @@ cdef class S57:
         else:
             deref(self._p).create_blue_notes_file(filename=filename.encode(), geo2s=vec_geo2, notes=vec_note)
 
-    def create_tin_file(self, str filename, geo2edges_a, geo2edges_b, bint list_of_list=True ):
+    def create_tin_file(self, filename: str, geo2edges_a, geo2edges_b, list_of_list: bool=True ):
+        warnings.warn(
+            "The Cython create_tin_file() is deprecated since hyo2.enc v.1.4.0.",
+            category=FutureWarning,
+        )
         cdef vector[_Geo2] vec_geo2_a
         cdef vector[_Geo2] vec_geo2_b
 
@@ -917,7 +982,11 @@ cdef class S57:
 
         deref(self._p).create_tin_file(filename=filename.encode(), geo2s_a=vec_geo2_a, geo2s_b=vec_geo2_b)
 
-    def depth_truncate(self, str filename, int precision):
+    def depth_truncate(self, filename: str, precision: int):
+        warnings.warn(
+            "The Cython depth_truncate() is deprecated since hyo2.enc v.1.4.0.",
+            category=FutureWarning,
+        )
         deref(self._p).depth_truncate(filename=filename.encode(), precision=precision)
 
     def __str__(self):

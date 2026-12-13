@@ -2,15 +2,15 @@ from libcpp.string cimport string
 from libcpp.vector cimport vector
 from libc.stdint cimport uint8_t
 from libc.stdint cimport uint32_t
-    #, uint16_t, uint32_t, uint64_t
-#from libc.stdint cimport int8_t, int16_t, int32_t, int64_t
 
 
 cdef extern from "s57/data/geometries.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _Geo2 "hyo::geo2":
         _Geo2()
         _Geo2( const _Geo2& other )
 
+    # noinspection pep8-naming
     cdef cppclass _Geo3 "hyo::geo3":
         _Geo3()
         _Geo3( const _Geo3& other )
@@ -28,6 +28,7 @@ cdef extern from "s57/data/geometries.h" namespace "hyo":
     cdef void set_geo3_z(_Geo3 pnt, double value) except +
 
 cdef extern from "s57/data/fields.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _DSPM "hyo::DSPM":
         _DSPM()
         _DSPM( const _DSPM& other )
@@ -40,6 +41,7 @@ cdef extern from "s57/data/fields.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record01.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record01 "hyo::S57Record01":
         _S57Record01()
         _S57Record01( const _S57Record01& other )
@@ -49,6 +51,7 @@ cdef extern from "s57/data/record01.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record02.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record02 "hyo::S57Record02":
         _S57Record02()
         _S57Record02( const _S57Record02& other )
@@ -59,6 +62,7 @@ cdef extern from "s57/data/record02.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record03.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record03 "hyo::S57Record03":
         _S57Record03()
         _S57Record03( const _S57Record03& other )
@@ -68,6 +72,7 @@ cdef extern from "s57/data/record03.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record04.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record04 "hyo::S57Record04":
         _S57Record04()
         _S57Record04( const _S57Record04& other )
@@ -77,6 +82,7 @@ cdef extern from "s57/data/record04.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record05.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record05 "hyo::S57Record05":
         _S57Record05()
         _S57Record05( const _S57Record05& other )
@@ -86,6 +92,7 @@ cdef extern from "s57/data/record05.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record06.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record06 "hyo::S57Record06":
         _S57Record06()
         _S57Record06( const _S57Record06& other )
@@ -95,6 +102,7 @@ cdef extern from "s57/data/record06.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record07.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record07 "hyo::S57Record07":
         _S57Record07()
         _S57Record07( const _S57Record07& other )
@@ -104,6 +112,7 @@ cdef extern from "s57/data/record07.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record08.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record08 "hyo::S57Record08":
         _S57Record08()
         _S57Record08( const _S57Record08& other )
@@ -113,6 +122,7 @@ cdef extern from "s57/data/record08.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record09.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record09 "hyo::S57Record09":
         _S57Record09()
         _S57Record09( const _S57Record09& other )
@@ -122,6 +132,7 @@ cdef extern from "s57/data/record09.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record10.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record10 "hyo::S57Record10":
         _S57Record10()
         _S57Record10( const _S57Record10& other )
@@ -148,6 +159,7 @@ cdef extern from "s57/data/record10.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record11.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record11 "hyo::S57Record11":
         _S57Record11()
         _S57Record11( const _S57Record11& other )
@@ -157,6 +169,7 @@ cdef extern from "s57/data/record11.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record12.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record12 "hyo::S57Record12":
         _S57Record12()
         _S57Record12( const _S57Record12& other )
@@ -166,6 +179,7 @@ cdef extern from "s57/data/record12.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record13.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record13 "hyo::S57Record13":
         _S57Record13()
         _S57Record13( const _S57Record13& other )
@@ -175,6 +189,7 @@ cdef extern from "s57/data/record13.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/record14.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57Record14 "hyo::S57Record14":
         _S57Record14()
         _S57Record14( const _S57Record14& other )
@@ -184,6 +199,7 @@ cdef extern from "s57/data/record14.h" namespace "hyo":
         bint is_valid
 
 cdef extern from "s57/data/s57file.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57File "hyo::S57File":
         _S57File()
         _S57File( const _S57File& other )
@@ -207,6 +223,7 @@ cdef extern from "s57/data/s57file.h" namespace "hyo":
         vector[_S57Record14] rec14s
 
 cdef extern from "s57/interface/s57file_parser.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57FileParser "hyo::S57FileParser":
         _S57FileParser()
         void set_input_filename(string filename) except +
@@ -218,6 +235,7 @@ cdef extern from "s57/interface/s57file_parser.h" namespace "hyo":
         _S57File s57file
 
 cdef extern from "s57/interface/s57file_dumper.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57FileDumper "hyo::S57FileDumper":
         _S57FileDumper()
 
@@ -228,6 +246,7 @@ cdef extern from "s57/interface/s57file_dumper.h" namespace "hyo":
         _S57File s57file
 
 cdef extern from "s57/s57.h" namespace "hyo":
+    # noinspection pep8-naming
     cdef cppclass _S57 "hyo::S57":
         _S57()
 
